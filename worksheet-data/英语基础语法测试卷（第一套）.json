@@ -1,0 +1,1553 @@
+{
+  "schema_version": "1.0",
+  "title": "英语基础语法测试卷（第一套）",
+  "set_label": "第一套",
+  "rendering": {
+    "fontsize": "11pt",
+    "geometry": "margin=1.65cm",
+    "linestretch": 1.28,
+    "option_layout": "two_per_line"
+  },
+  "generation_rules": {
+    "mcq_option_order": "fixed_within_knowledge_point",
+    "notes": "Keep option ordering stable within each knowledge point; do not rotate correct-answer positions just for variation."
+  },
+  "knowledge_points": [
+    {
+      "point_number": 1,
+      "title": "Do you / Are you",
+      "mcq": [
+        {
+          "number": 1,
+          "question": "______ you speak English?",
+          "options": [
+            "Do",
+            "Are",
+            "Is",
+            "Am"
+          ],
+          "answer_index": 0,
+          "answer_text": "Do",
+          "answer_sentence": "Do you speak English?"
+        },
+        {
+          "number": 2,
+          "question": "______ you a student?",
+          "options": [
+            "Do",
+            "Are",
+            "Does",
+            "Be"
+          ],
+          "answer_index": 1,
+          "answer_text": "Are",
+          "answer_sentence": "Are you a student?"
+        },
+        {
+          "number": 3,
+          "question": "______ you like apples?",
+          "options": [
+            "Is",
+            "Am",
+            "Do",
+            "Are"
+          ],
+          "answer_index": 2,
+          "answer_text": "Do",
+          "answer_sentence": "Do you like apples?"
+        },
+        {
+          "number": 4,
+          "question": "______ you from China?",
+          "options": [
+            "Do",
+            "Are",
+            "Does",
+            "Did"
+          ],
+          "answer_index": 1,
+          "answer_text": "Are",
+          "answer_sentence": "Are you from China?"
+        },
+        {
+          "number": 5,
+          "question": "______ you reading a book now?",
+          "options": [
+            "Do",
+            "Are",
+            "Is",
+            "Be"
+          ],
+          "answer_index": 1,
+          "answer_text": "Are",
+          "answer_sentence": "Are you reading a book now?"
+        }
+      ],
+      "either_or": [
+        {
+          "number": 61,
+          "question": "(Do / Are) you play football after school?",
+          "choices": [
+            "Do",
+            "Are"
+          ],
+          "answer_index": 0,
+          "answer_text": "Do",
+          "answer_sentence": "Do you play football after school?"
+        },
+        {
+          "number": 62,
+          "question": "(Do / Are) you busy now?",
+          "choices": [
+            "Do",
+            "Are"
+          ],
+          "answer_index": 1,
+          "answer_text": "Are",
+          "answer_sentence": "Are you busy now?"
+        },
+        {
+          "number": 63,
+          "question": "(Do / Are) you like bananas?",
+          "choices": [
+            "Do",
+            "Are"
+          ],
+          "answer_index": 0,
+          "answer_text": "Do",
+          "answer_sentence": "Do you like bananas?"
+        },
+        {
+          "number": 64,
+          "question": "(Do / Are) you a new student?",
+          "choices": [
+            "Do",
+            "Are"
+          ],
+          "answer_index": 1,
+          "answer_text": "Are",
+          "answer_sentence": "Are you a new student?"
+        },
+        {
+          "number": 65,
+          "question": "(Do / Are) you watching TV now?",
+          "choices": [
+            "Do",
+            "Are"
+          ],
+          "answer_index": 1,
+          "answer_text": "Are",
+          "answer_sentence": "Are you watching TV now?"
+        }
+      ]
+    },
+    {
+      "point_number": 2,
+      "title": "some / any",
+      "mcq": [
+        {
+          "number": 6,
+          "question": "I have ______ books at home.",
+          "options": [
+            "any",
+            "some",
+            "much",
+            "a"
+          ],
+          "answer_index": 1,
+          "answer_text": "some",
+          "answer_sentence": "I have some books at home."
+        },
+        {
+          "number": 7,
+          "question": "I don't have ______ juice.",
+          "options": [
+            "some",
+            "many",
+            "any",
+            "an"
+          ],
+          "answer_index": 2,
+          "answer_text": "any",
+          "answer_sentence": "I don't have any juice."
+        },
+        {
+          "number": 8,
+          "question": "Do you have ______ crayons?",
+          "options": [
+            "some",
+            "any",
+            "a",
+            "the"
+          ],
+          "answer_index": 1,
+          "answer_text": "any",
+          "answer_sentence": "Do you have any crayons?"
+        },
+        {
+          "number": 9,
+          "question": "Could you give me ______ water?",
+          "options": [
+            "any",
+            "some",
+            "many",
+            "lot"
+          ],
+          "answer_index": 1,
+          "answer_text": "some",
+          "answer_sentence": "Could you give me some water?"
+        },
+        {
+          "number": 10,
+          "question": "There aren't ______ students in the classroom.",
+          "options": [
+            "some",
+            "an",
+            "any",
+            "much"
+          ],
+          "answer_index": 2,
+          "answer_text": "any",
+          "answer_sentence": "There aren't any students in the classroom."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 66,
+          "question": "I have (some / any) bread at home.",
+          "choices": [
+            "some",
+            "any"
+          ],
+          "answer_index": 0,
+          "answer_text": "some",
+          "answer_sentence": "I have some bread at home."
+        },
+        {
+          "number": 67,
+          "question": "We don't have (some / any) milk.",
+          "choices": [
+            "some",
+            "any"
+          ],
+          "answer_index": 1,
+          "answer_text": "any",
+          "answer_sentence": "We don't have any milk."
+        },
+        {
+          "number": 68,
+          "question": "Do they have (some / any) toys?",
+          "choices": [
+            "some",
+            "any"
+          ],
+          "answer_index": 1,
+          "answer_text": "any",
+          "answer_sentence": "Do they have any toys?"
+        },
+        {
+          "number": 69,
+          "question": "Would you like (some / any) tea?",
+          "choices": [
+            "some",
+            "any"
+          ],
+          "answer_index": 0,
+          "answer_text": "some",
+          "answer_sentence": "Would you like some tea?"
+        },
+        {
+          "number": 70,
+          "question": "There aren't (some / any) boys in the room.",
+          "choices": [
+            "some",
+            "any"
+          ],
+          "answer_index": 1,
+          "answer_text": "any",
+          "answer_sentence": "There aren't any boys in the room."
+        }
+      ]
+    },
+    {
+      "point_number": 3,
+      "title": "open / turn on",
+      "mcq": [
+        {
+          "number": 11,
+          "question": "Please ______ the door.",
+          "options": [
+            "turn on",
+            "open",
+            "opens",
+            "turning on"
+          ],
+          "answer_index": 1,
+          "answer_text": "open",
+          "answer_sentence": "Please open the door."
+        },
+        {
+          "number": 12,
+          "question": "Please ______ the computer.",
+          "options": [
+            "open",
+            "turn on",
+            "opening",
+            "turned on"
+          ],
+          "answer_index": 1,
+          "answer_text": "turn on",
+          "answer_sentence": "Please turn on the computer."
+        },
+        {
+          "number": 13,
+          "question": "He ______ the box and finds a toy.",
+          "options": [
+            "turns on",
+            "open",
+            "opens",
+            "turn on"
+          ],
+          "answer_index": 2,
+          "answer_text": "opens",
+          "answer_sentence": "He opens the box and finds a toy."
+        },
+        {
+          "number": 14,
+          "question": "Please ______ the light. It is dark.",
+          "options": [
+            "open",
+            "turn on",
+            "opens",
+            "opening"
+          ],
+          "answer_index": 1,
+          "answer_text": "turn on",
+          "answer_sentence": "Please turn on the light. It is dark."
+        },
+        {
+          "number": 15,
+          "question": "Can you ______ the window?",
+          "options": [
+            "turn on",
+            "open",
+            "turned on",
+            "turns on"
+          ],
+          "answer_index": 1,
+          "answer_text": "open",
+          "answer_sentence": "Can you open the window?"
+        }
+      ],
+      "either_or": [
+        {
+          "number": 71,
+          "question": "Please (open / turn on) the book.",
+          "choices": [
+            "open",
+            "turn on"
+          ],
+          "answer_index": 0,
+          "answer_text": "open",
+          "answer_sentence": "Please open the book."
+        },
+        {
+          "number": 72,
+          "question": "Please (open / turn on) the radio.",
+          "choices": [
+            "open",
+            "turn on"
+          ],
+          "answer_index": 1,
+          "answer_text": "turn on",
+          "answer_sentence": "Please turn on the radio."
+        },
+        {
+          "number": 73,
+          "question": "Can you (open / turn on) the box?",
+          "choices": [
+            "open",
+            "turn on"
+          ],
+          "answer_index": 0,
+          "answer_text": "open",
+          "answer_sentence": "Can you open the box?"
+        },
+        {
+          "number": 74,
+          "question": "Please (open / turn on) the fan.",
+          "choices": [
+            "open",
+            "turn on"
+          ],
+          "answer_index": 1,
+          "answer_text": "turn on",
+          "answer_sentence": "Please turn on the fan."
+        },
+        {
+          "number": 75,
+          "question": "He (opens / turns on) the door and comes in.",
+          "choices": [
+            "opens",
+            "turns on"
+          ],
+          "answer_index": 0,
+          "answer_text": "opens",
+          "answer_sentence": "He opens the door and comes in."
+        }
+      ]
+    },
+    {
+      "point_number": 4,
+      "title": "in / on / at + 时间",
+      "mcq": [
+        {
+          "number": 16,
+          "question": "We go swimming ______ summer.",
+          "options": [
+            "on",
+            "at",
+            "in",
+            "to"
+          ],
+          "answer_index": 2,
+          "answer_text": "in",
+          "answer_sentence": "We go swimming in summer."
+        },
+        {
+          "number": 17,
+          "question": "My class starts ______ 8 o'clock.",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "for"
+          ],
+          "answer_index": 2,
+          "answer_text": "at",
+          "answer_sentence": "My class starts at 8 o'clock."
+        },
+        {
+          "number": 18,
+          "question": "I play football ______ Sunday.",
+          "options": [
+            "on",
+            "in",
+            "at",
+            "by"
+          ],
+          "answer_index": 0,
+          "answer_text": "on",
+          "answer_sentence": "I play football on Sunday."
+        },
+        {
+          "number": 19,
+          "question": "Children's Day is ______ June 1st.",
+          "options": [
+            "at",
+            "in",
+            "on",
+            "from"
+          ],
+          "answer_index": 2,
+          "answer_text": "on",
+          "answer_sentence": "Children's Day is on June 1st."
+        },
+        {
+          "number": 20,
+          "question": "I do my homework ______ the evening.",
+          "options": [
+            "at",
+            "in",
+            "on",
+            "to"
+          ],
+          "answer_index": 1,
+          "answer_text": "in",
+          "answer_sentence": "I do my homework in the evening."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 76,
+          "question": "We have art class (in / on) Friday.",
+          "choices": [
+            "in",
+            "on"
+          ],
+          "answer_index": 1,
+          "answer_text": "on",
+          "answer_sentence": "We have art class on Friday."
+        },
+        {
+          "number": 77,
+          "question": "My father gets up (at / on) 6:30.",
+          "choices": [
+            "at",
+            "on"
+          ],
+          "answer_index": 0,
+          "answer_text": "at",
+          "answer_sentence": "My father gets up at 6:30."
+        },
+        {
+          "number": 78,
+          "question": "They often travel (in / at) winter.",
+          "choices": [
+            "in",
+            "at"
+          ],
+          "answer_index": 0,
+          "answer_text": "in",
+          "answer_sentence": "They often travel in winter."
+        },
+        {
+          "number": 79,
+          "question": "The party is (on / in) May 1st.",
+          "choices": [
+            "on",
+            "in"
+          ],
+          "answer_index": 0,
+          "answer_text": "on",
+          "answer_sentence": "The party is on May 1st."
+        },
+        {
+          "number": 80,
+          "question": "I read English (in / on) the morning.",
+          "choices": [
+            "in",
+            "on"
+          ],
+          "answer_index": 0,
+          "answer_text": "in",
+          "answer_sentence": "I read English in the morning."
+        }
+      ]
+    },
+    {
+      "point_number": 5,
+      "title": "九大词性",
+      "mcq": [
+        {
+          "number": 21,
+          "question": "In the sentence \"I have a red bag.\", \"bag\" is a ______.",
+          "options": [
+            "verb",
+            "noun",
+            "adjective",
+            "adverb"
+          ],
+          "answer_index": 1,
+          "answer_text": "noun",
+          "answer_sentence": "In the sentence \"I have a red bag.\", \"bag\" is a noun."
+        },
+        {
+          "number": 22,
+          "question": "In the sentence \"She is happy.\", \"happy\" is a ______.",
+          "options": [
+            "pronoun",
+            "noun",
+            "adjective",
+            "conjunction"
+          ],
+          "answer_index": 2,
+          "answer_text": "adjective",
+          "answer_sentence": "In the sentence \"She is happy.\", \"happy\" is an adjective."
+        },
+        {
+          "number": 23,
+          "question": "In the sentence \"They run fast.\", \"run\" is a ______.",
+          "options": [
+            "verb",
+            "article",
+            "preposition",
+            "numeral"
+          ],
+          "answer_index": 0,
+          "answer_text": "verb",
+          "answer_sentence": "In the sentence \"They run fast.\", \"run\" is a verb."
+        },
+        {
+          "number": 24,
+          "question": "In the sentence \"He writes carefully.\", \"carefully\" is an ______.",
+          "options": [
+            "adjective",
+            "adverb",
+            "noun",
+            "pronoun"
+          ],
+          "answer_index": 1,
+          "answer_text": "adverb",
+          "answer_sentence": "In the sentence \"He writes carefully.\", \"carefully\" is an adverb."
+        },
+        {
+          "number": 25,
+          "question": "In the sentence \"Tom and Jim are friends.\", \"and\" is a ______.",
+          "options": [
+            "conjunction",
+            "preposition",
+            "article",
+            "noun"
+          ],
+          "answer_index": 0,
+          "answer_text": "conjunction",
+          "answer_sentence": "In the sentence \"Tom and Jim are friends.\", \"and\" is a conjunction."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 81,
+          "question": "In \"This is a big apple.\", \"big\" is an (adjective / adverb).",
+          "choices": [
+            "adjective",
+            "adverb"
+          ],
+          "answer_index": 0,
+          "answer_text": "adjective",
+          "answer_sentence": "In \"This is a big apple.\", \"big\" is an adjective."
+        },
+        {
+          "number": 82,
+          "question": "In \"They sing well.\", \"well\" is an (adverb / noun).",
+          "choices": [
+            "adverb",
+            "noun"
+          ],
+          "answer_index": 0,
+          "answer_text": "adverb",
+          "answer_sentence": "In \"They sing well.\", \"well\" is an adverb."
+        },
+        {
+          "number": 83,
+          "question": "In \"He is my brother.\", \"my\" is a (pronoun / verb).",
+          "choices": [
+            "pronoun",
+            "verb"
+          ],
+          "answer_index": 0,
+          "answer_text": "pronoun",
+          "answer_sentence": "In \"He is my brother.\", \"my\" is a pronoun."
+        },
+        {
+          "number": 84,
+          "question": "In \"Three birds are in the tree.\", \"three\" is a (numeral / conjunction).",
+          "choices": [
+            "numeral",
+            "conjunction"
+          ],
+          "answer_index": 0,
+          "answer_text": "numeral",
+          "answer_sentence": "In \"Three birds are in the tree.\", \"three\" is a numeral."
+        },
+        {
+          "number": 85,
+          "question": "In \"The cat is under the chair.\", \"under\" is a (preposition / article).",
+          "choices": [
+            "preposition",
+            "article"
+          ],
+          "answer_index": 0,
+          "answer_text": "preposition",
+          "answer_sentence": "In \"The cat is under the chair.\", \"under\" is a preposition."
+        }
+      ]
+    },
+    {
+      "point_number": 6,
+      "title": "on / above / over",
+      "mcq": [
+        {
+          "number": 26,
+          "question": "The book is ______ the desk.",
+          "options": [
+            "over",
+            "above",
+            "on",
+            "under"
+          ],
+          "answer_index": 2,
+          "answer_text": "on",
+          "answer_sentence": "The book is on the desk."
+        },
+        {
+          "number": 27,
+          "question": "The lamp is ______ the table.",
+          "options": [
+            "on",
+            "above",
+            "in",
+            "at"
+          ],
+          "answer_index": 1,
+          "answer_text": "above",
+          "answer_sentence": "The lamp is above the table."
+        },
+        {
+          "number": 28,
+          "question": "The bridge is ______ the river.",
+          "options": [
+            "over",
+            "on",
+            "in",
+            "under"
+          ],
+          "answer_index": 0,
+          "answer_text": "over",
+          "answer_sentence": "The bridge is over the river."
+        },
+        {
+          "number": 29,
+          "question": "The picture is ______ the bed, but not touching it.",
+          "options": [
+            "on",
+            "above",
+            "under",
+            "beside"
+          ],
+          "answer_index": 1,
+          "answer_text": "above",
+          "answer_sentence": "The picture is above the bed, but not touching it."
+        },
+        {
+          "number": 30,
+          "question": "The plane is flying ______ the clouds.",
+          "options": [
+            "on",
+            "at",
+            "over",
+            "in"
+          ],
+          "answer_index": 2,
+          "answer_text": "over",
+          "answer_sentence": "The plane is flying over the clouds."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 86,
+          "question": "The pencil is (on / above) the desk.",
+          "choices": [
+            "on",
+            "above"
+          ],
+          "answer_index": 0,
+          "answer_text": "on",
+          "answer_sentence": "The pencil is on the desk."
+        },
+        {
+          "number": 87,
+          "question": "The light is (above / on) my head.",
+          "choices": [
+            "above",
+            "on"
+          ],
+          "answer_index": 0,
+          "answer_text": "above",
+          "answer_sentence": "The light is above my head."
+        },
+        {
+          "number": 88,
+          "question": "The bridge is (over / on) the river.",
+          "choices": [
+            "over",
+            "on"
+          ],
+          "answer_index": 0,
+          "answer_text": "over",
+          "answer_sentence": "The bridge is over the river."
+        },
+        {
+          "number": 89,
+          "question": "The clock is (above / on) the blackboard, not touching it.",
+          "choices": [
+            "above",
+            "on"
+          ],
+          "answer_index": 0,
+          "answer_text": "above",
+          "answer_sentence": "The clock is above the blackboard, not touching it."
+        },
+        {
+          "number": 90,
+          "question": "The bird is flying (over / on) the lake.",
+          "choices": [
+            "over",
+            "on"
+          ],
+          "answer_index": 0,
+          "answer_text": "over",
+          "answer_sentence": "The bird is flying over the lake."
+        }
+      ]
+    },
+    {
+      "point_number": 7,
+      "title": "英语中的 4 种“的”表达",
+      "mcq": [
+        {
+          "number": 31,
+          "question": "This is ______ cat.",
+          "options": [
+            "Lucy",
+            "Lucy's",
+            "Lucys",
+            "Lucy of"
+          ],
+          "answer_index": 1,
+          "answer_text": "Lucy's",
+          "answer_sentence": "This is Lucy's cat."
+        },
+        {
+          "number": 32,
+          "question": "The cover ______ the book is blue.",
+          "options": [
+            "to",
+            "of",
+            "'s",
+            "in"
+          ],
+          "answer_index": 1,
+          "answer_text": "of",
+          "answer_sentence": "The cover of the book is blue."
+        },
+        {
+          "number": 33,
+          "question": "This key is ______ the classroom.",
+          "options": [
+            "of",
+            "'s",
+            "to",
+            "on"
+          ],
+          "answer_index": 2,
+          "answer_text": "to",
+          "answer_sentence": "This key is to the classroom."
+        },
+        {
+          "number": 34,
+          "question": "This is ______ schoolbag.",
+          "options": [
+            "I",
+            "me",
+            "my",
+            "mine's"
+          ],
+          "answer_index": 2,
+          "answer_text": "my",
+          "answer_sentence": "This is my schoolbag."
+        },
+        {
+          "number": 35,
+          "question": "The name ______ my dog is Coco.",
+          "options": [
+            "of",
+            "to",
+            "on",
+            "at"
+          ],
+          "answer_index": 0,
+          "answer_text": "of",
+          "answer_sentence": "The name of my dog is Coco."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 91,
+          "question": "This is (Tom's / Tom) bike.",
+          "choices": [
+            "Tom's",
+            "Tom"
+          ],
+          "answer_index": 0,
+          "answer_text": "Tom's",
+          "answer_sentence": "This is Tom's bike."
+        },
+        {
+          "number": 92,
+          "question": "The door (of / to) the classroom is open.",
+          "choices": [
+            "of",
+            "to"
+          ],
+          "answer_index": 1,
+          "answer_text": "to",
+          "answer_sentence": "The door to the classroom is open."
+        },
+        {
+          "number": 93,
+          "question": "The answer is (to / of) the question.",
+          "choices": [
+            "to",
+            "of"
+          ],
+          "answer_index": 0,
+          "answer_text": "to",
+          "answer_sentence": "The answer is to the question."
+        },
+        {
+          "number": 94,
+          "question": "This is (my / me) pencil.",
+          "choices": [
+            "my",
+            "me"
+          ],
+          "answer_index": 0,
+          "answer_text": "my",
+          "answer_sentence": "This is my pencil."
+        },
+        {
+          "number": 95,
+          "question": "The color (of / to) the flower is red.",
+          "choices": [
+            "of",
+            "to"
+          ],
+          "answer_index": 0,
+          "answer_text": "of",
+          "answer_sentence": "The color of the flower is red."
+        }
+      ]
+    },
+    {
+      "point_number": 8,
+      "title": "There is / There are",
+      "mcq": [
+        {
+          "number": 36,
+          "question": "There ______ a bird in the tree.",
+          "options": [
+            "are",
+            "is",
+            "am",
+            "be"
+          ],
+          "answer_index": 1,
+          "answer_text": "is",
+          "answer_sentence": "There is a bird in the tree."
+        },
+        {
+          "number": 37,
+          "question": "There ______ three pencils in the box.",
+          "options": [
+            "is",
+            "are",
+            "am",
+            "be"
+          ],
+          "answer_index": 1,
+          "answer_text": "are",
+          "answer_sentence": "There are three pencils in the box."
+        },
+        {
+          "number": 38,
+          "question": "There ______ a teacher and two students in the room.",
+          "options": [
+            "are",
+            "is",
+            "am",
+            "be"
+          ],
+          "answer_index": 1,
+          "answer_text": "is",
+          "answer_sentence": "There is a teacher and two students in the room."
+        },
+        {
+          "number": 39,
+          "question": "There ______ two boys and a girl on the playground.",
+          "options": [
+            "is",
+            "are",
+            "am",
+            "be"
+          ],
+          "answer_index": 1,
+          "answer_text": "are",
+          "answer_sentence": "There are two boys and a girl on the playground."
+        },
+        {
+          "number": 40,
+          "question": "There ______ some milk in the bottle.",
+          "options": [
+            "are",
+            "is",
+            "am",
+            "be"
+          ],
+          "answer_index": 1,
+          "answer_text": "is",
+          "answer_sentence": "There is some milk in the bottle."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 96,
+          "question": "There (is / are) a pen in the bag.",
+          "choices": [
+            "is",
+            "are"
+          ],
+          "answer_index": 0,
+          "answer_text": "is",
+          "answer_sentence": "There is a pen in the bag."
+        },
+        {
+          "number": 97,
+          "question": "There (is / are) four books on the desk.",
+          "choices": [
+            "is",
+            "are"
+          ],
+          "answer_index": 1,
+          "answer_text": "are",
+          "answer_sentence": "There are four books on the desk."
+        },
+        {
+          "number": 98,
+          "question": "There (is / are) an apple and two oranges on the plate.",
+          "choices": [
+            "is",
+            "are"
+          ],
+          "answer_index": 0,
+          "answer_text": "is",
+          "answer_sentence": "There is an apple and two oranges on the plate."
+        },
+        {
+          "number": 99,
+          "question": "There (is / are) two dogs and a cat in the yard.",
+          "choices": [
+            "is",
+            "are"
+          ],
+          "answer_index": 1,
+          "answer_text": "are",
+          "answer_sentence": "There are two dogs and a cat in the yard."
+        },
+        {
+          "number": 100,
+          "question": "There (is / are) some water in the cup.",
+          "choices": [
+            "is",
+            "are"
+          ],
+          "answer_index": 0,
+          "answer_text": "is",
+          "answer_sentence": "There is some water in the cup."
+        }
+      ]
+    },
+    {
+      "point_number": 9,
+      "title": "两种“有”：have 与 there be",
+      "mcq": [
+        {
+          "number": 41,
+          "question": "I ______ a new ruler.",
+          "options": [
+            "there is",
+            "have",
+            "has",
+            "there are"
+          ],
+          "answer_index": 1,
+          "answer_text": "have",
+          "answer_sentence": "I have a new ruler."
+        },
+        {
+          "number": 42,
+          "question": "______ a dog under the chair.",
+          "options": [
+            "I have",
+            "Have",
+            "There is",
+            "There have"
+          ],
+          "answer_index": 2,
+          "answer_text": "There is",
+          "answer_sentence": "There is a dog under the chair."
+        },
+        {
+          "number": 43,
+          "question": "We ______ two basketballs.",
+          "options": [
+            "has",
+            "there are",
+            "have",
+            "there is"
+          ],
+          "answer_index": 2,
+          "answer_text": "have",
+          "answer_sentence": "We have two basketballs."
+        },
+        {
+          "number": 44,
+          "question": "______ many books on the desk.",
+          "options": [
+            "I have",
+            "There are",
+            "Have",
+            "Has"
+          ],
+          "answer_index": 1,
+          "answer_text": "There are",
+          "answer_sentence": "There are many books on the desk."
+        },
+        {
+          "number": 45,
+          "question": "She ______ a nice dress.",
+          "options": [
+            "have",
+            "there is",
+            "has",
+            "there are"
+          ],
+          "answer_index": 2,
+          "answer_text": "has",
+          "answer_sentence": "She has a nice dress."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 101,
+          "question": "I (have / there is) a red cap.",
+          "choices": [
+            "have",
+            "there is"
+          ],
+          "answer_index": 0,
+          "answer_text": "have",
+          "answer_sentence": "I have a red cap."
+        },
+        {
+          "number": 102,
+          "question": "(There is / Have) a ruler on the table.",
+          "choices": [
+            "There is",
+            "Have"
+          ],
+          "answer_index": 0,
+          "answer_text": "There is",
+          "answer_sentence": "There is a ruler on the table."
+        },
+        {
+          "number": 103,
+          "question": "They (have / there are) a small garden.",
+          "choices": [
+            "have",
+            "there are"
+          ],
+          "answer_index": 0,
+          "answer_text": "have",
+          "answer_sentence": "They have a small garden."
+        },
+        {
+          "number": 104,
+          "question": "(There are / Have) three students in the library.",
+          "choices": [
+            "There are",
+            "Have"
+          ],
+          "answer_index": 0,
+          "answer_text": "There are",
+          "answer_sentence": "There are three students in the library."
+        },
+        {
+          "number": 105,
+          "question": "She (has / there is) a new watch.",
+          "choices": [
+            "has",
+            "there is"
+          ],
+          "answer_index": 0,
+          "answer_text": "has",
+          "answer_sentence": "She has a new watch."
+        }
+      ]
+    },
+    {
+      "point_number": 10,
+      "title": "be 动词用法",
+      "mcq": [
+        {
+          "number": 46,
+          "question": "I ______ a student.",
+          "options": [
+            "are",
+            "is",
+            "am",
+            "be"
+          ],
+          "answer_index": 2,
+          "answer_text": "am",
+          "answer_sentence": "I am a student."
+        },
+        {
+          "number": 47,
+          "question": "They ______ my friends.",
+          "options": [
+            "am",
+            "is",
+            "are",
+            "be"
+          ],
+          "answer_index": 2,
+          "answer_text": "are",
+          "answer_sentence": "They are my friends."
+        },
+        {
+          "number": 48,
+          "question": "The cake ______ very sweet.",
+          "options": [
+            "are",
+            "is",
+            "am",
+            "be"
+          ],
+          "answer_index": 1,
+          "answer_text": "is",
+          "answer_sentence": "The cake is very sweet."
+        },
+        {
+          "number": 49,
+          "question": "You ______ a good boy.",
+          "options": [
+            "is",
+            "am",
+            "are",
+            "be"
+          ],
+          "answer_index": 2,
+          "answer_text": "are",
+          "answer_sentence": "You are a good boy."
+        },
+        {
+          "number": 50,
+          "question": "The shoes ______ black.",
+          "options": [
+            "is",
+            "am",
+            "are",
+            "be"
+          ],
+          "answer_index": 2,
+          "answer_text": "are",
+          "answer_sentence": "The shoes are black."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 106,
+          "question": "He (is / are) my brother.",
+          "choices": [
+            "is",
+            "are"
+          ],
+          "answer_index": 0,
+          "answer_text": "is",
+          "answer_sentence": "He is my brother."
+        },
+        {
+          "number": 107,
+          "question": "We (am / are) in Class 2.",
+          "choices": [
+            "am",
+            "are"
+          ],
+          "answer_index": 1,
+          "answer_text": "are",
+          "answer_sentence": "We are in Class 2."
+        },
+        {
+          "number": 108,
+          "question": "The milk (is / are) white.",
+          "choices": [
+            "is",
+            "are"
+          ],
+          "answer_index": 0,
+          "answer_text": "is",
+          "answer_sentence": "The milk is white."
+        },
+        {
+          "number": 109,
+          "question": "You (am / are) very kind.",
+          "choices": [
+            "am",
+            "are"
+          ],
+          "answer_index": 1,
+          "answer_text": "are",
+          "answer_sentence": "You are very kind."
+        },
+        {
+          "number": 110,
+          "question": "This pair of shoes (is / are) mine.",
+          "choices": [
+            "is",
+            "are"
+          ],
+          "answer_index": 0,
+          "answer_text": "is",
+          "answer_sentence": "This pair of shoes is mine."
+        }
+      ]
+    },
+    {
+      "point_number": 11,
+      "title": "in the tree / on the tree",
+      "mcq": [
+        {
+          "number": 51,
+          "question": "The apples are ______ the tree.",
+          "options": [
+            "in",
+            "on",
+            "under",
+            "at"
+          ],
+          "answer_index": 1,
+          "answer_text": "on",
+          "answer_sentence": "The apples are on the tree."
+        },
+        {
+          "number": 52,
+          "question": "The bird is ______ the tree.",
+          "options": [
+            "on",
+            "in",
+            "over",
+            "of"
+          ],
+          "answer_index": 1,
+          "answer_text": "in",
+          "answer_sentence": "The bird is in the tree."
+        },
+        {
+          "number": 53,
+          "question": "The leaves are ______ the tree.",
+          "options": [
+            "in",
+            "on",
+            "under",
+            "behind"
+          ],
+          "answer_index": 1,
+          "answer_text": "on",
+          "answer_sentence": "The leaves are on the tree."
+        },
+        {
+          "number": 54,
+          "question": "The kite is ______ the tree.",
+          "options": [
+            "on",
+            "in",
+            "to",
+            "from"
+          ],
+          "answer_index": 1,
+          "answer_text": "in",
+          "answer_sentence": "The kite is in the tree."
+        },
+        {
+          "number": 55,
+          "question": "The cat is ______ the tree.",
+          "options": [
+            "on",
+            "in",
+            "by",
+            "of"
+          ],
+          "answer_index": 1,
+          "answer_text": "in",
+          "answer_sentence": "The cat is in the tree."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 111,
+          "question": "The oranges are (on / in) the tree.",
+          "choices": [
+            "on",
+            "in"
+          ],
+          "answer_index": 0,
+          "answer_text": "on",
+          "answer_sentence": "The oranges are on the tree."
+        },
+        {
+          "number": 112,
+          "question": "The monkey is (in / on) the tree.",
+          "choices": [
+            "in",
+            "on"
+          ],
+          "answer_index": 0,
+          "answer_text": "in",
+          "answer_sentence": "The monkey is in the tree."
+        },
+        {
+          "number": 113,
+          "question": "The flowers are (on / in) the tree.",
+          "choices": [
+            "on",
+            "in"
+          ],
+          "answer_index": 0,
+          "answer_text": "on",
+          "answer_sentence": "The flowers are on the tree."
+        },
+        {
+          "number": 114,
+          "question": "The ball is (in / on) the tree.",
+          "choices": [
+            "in",
+            "on"
+          ],
+          "answer_index": 0,
+          "answer_text": "in",
+          "answer_sentence": "The ball is in the tree."
+        },
+        {
+          "number": 115,
+          "question": "The birds are (in / on) the tree.",
+          "choices": [
+            "in",
+            "on"
+          ],
+          "answer_index": 0,
+          "answer_text": "in",
+          "answer_sentence": "The birds are in the tree."
+        }
+      ]
+    },
+    {
+      "point_number": 12,
+      "title": "in / on + 交通工具",
+      "mcq": [
+        {
+          "number": 56,
+          "question": "My father is ______ the bus now.",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "to"
+          ],
+          "answer_index": 1,
+          "answer_text": "on",
+          "answer_sentence": "My father is on the bus now."
+        },
+        {
+          "number": 57,
+          "question": "The boy is ______ the car with his mother.",
+          "options": [
+            "on",
+            "in",
+            "at",
+            "under"
+          ],
+          "answer_index": 1,
+          "answer_text": "in",
+          "answer_sentence": "The boy is in the car with his mother."
+        },
+        {
+          "number": 58,
+          "question": "We are ______ the plane to Beijing.",
+          "options": [
+            "on",
+            "in",
+            "at",
+            "from"
+          ],
+          "answer_index": 0,
+          "answer_text": "on",
+          "answer_sentence": "We are on the plane to Beijing."
+        },
+        {
+          "number": 59,
+          "question": "She is ______ the taxi.",
+          "options": [
+            "on",
+            "in",
+            "by",
+            "for"
+          ],
+          "answer_index": 1,
+          "answer_text": "in",
+          "answer_sentence": "She is in the taxi."
+        },
+        {
+          "number": 60,
+          "question": "The sailors are ______ the ship.",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "with"
+          ],
+          "answer_index": 1,
+          "answer_text": "on",
+          "answer_sentence": "The sailors are on the ship."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 116,
+          "question": "The children are (on / in) the bus.",
+          "choices": [
+            "on",
+            "in"
+          ],
+          "answer_index": 0,
+          "answer_text": "on",
+          "answer_sentence": "The children are on the bus."
+        },
+        {
+          "number": 117,
+          "question": "My mother is (in / on) the car.",
+          "choices": [
+            "in",
+            "on"
+          ],
+          "answer_index": 0,
+          "answer_text": "in",
+          "answer_sentence": "My mother is in the car."
+        },
+        {
+          "number": 118,
+          "question": "We are (on / in) the plane now.",
+          "choices": [
+            "on",
+            "in"
+          ],
+          "answer_index": 0,
+          "answer_text": "on",
+          "answer_sentence": "We are on the plane now."
+        },
+        {
+          "number": 119,
+          "question": "The driver is (in / on) the taxi.",
+          "choices": [
+            "in",
+            "on"
+          ],
+          "answer_index": 0,
+          "answer_text": "in",
+          "answer_sentence": "The driver is in the taxi."
+        },
+        {
+          "number": 120,
+          "question": "The workers are (on / in) the ship.",
+          "choices": [
+            "on",
+            "in"
+          ],
+          "answer_index": 0,
+          "answer_text": "on",
+          "answer_sentence": "The workers are on the ship."
+        }
+      ]
+    }
+  ]
+}

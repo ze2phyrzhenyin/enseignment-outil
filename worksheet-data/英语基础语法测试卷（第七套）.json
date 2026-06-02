@@ -1,0 +1,1681 @@
+{
+  "schema_version": "1.0",
+  "title": "英语基础语法测试卷（第七套）",
+  "set_label": "第七套",
+  "rendering": {
+    "fontsize": "11pt",
+    "geometry": "margin=1.65cm",
+    "linestretch": 1.28,
+    "option_layout": "two_per_line"
+  },
+  "generation_rules": {
+    "mcq_option_order": "fixed_within_knowledge_point",
+    "notes": "Keep option ordering stable within each knowledge point; do not rotate correct-answer positions just for variation."
+  },
+  "knowledge_points": [
+    {
+      "point_number": 83,
+      "title": "so / such",
+      "mcq": [
+        {
+          "number": 1,
+          "question": "It is ______ heavy box that he can't carry it.",
+          "options": [
+            "so",
+            "such a",
+            "very",
+            "too"
+          ],
+          "answer_index": 1,
+          "answer_text": "such a",
+          "answer_sentence": "It is such a heavy box that he can't carry it."
+        },
+        {
+          "number": 2,
+          "question": "The little girl is ______ kind that everyone likes her.",
+          "options": [
+            "such",
+            "such a",
+            "so",
+            "very a"
+          ],
+          "answer_index": 2,
+          "answer_text": "so",
+          "answer_sentence": "The little girl is so kind that everyone likes her."
+        },
+        {
+          "number": 3,
+          "question": "I had ______ much work to do that I slept very late last night.",
+          "options": [
+            "so",
+            "such",
+            "such a",
+            "very"
+          ],
+          "answer_index": 0,
+          "answer_text": "so",
+          "answer_sentence": "We had so much work to do yesterday."
+        },
+        {
+          "number": 4,
+          "question": "He ran ______ fast that I couldn't catch him.",
+          "options": [
+            "such",
+            "so",
+            "such a",
+            "too"
+          ],
+          "answer_index": 1,
+          "answer_text": "so",
+          "answer_sentence": "He ran so fast that I couldn't catch him."
+        },
+        {
+          "number": 5,
+          "question": "She is ______ honest student that all the teachers like her.",
+          "options": [
+            "so",
+            "such",
+            "so an",
+            "such an"
+          ],
+          "answer_index": 3,
+          "answer_text": "such an",
+          "answer_sentence": "She is such an honest student that all the teachers like her."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 66,
+          "question": "It is (so / such) a beautiful flower.",
+          "choices": [
+            "so",
+            "such"
+          ],
+          "answer_index": 1,
+          "answer_text": "such",
+          "answer_sentence": "It is such a beautiful flower."
+        },
+        {
+          "number": 67,
+          "question": "The box is (so / such) heavy that I can't carry it.",
+          "choices": [
+            "so",
+            "such"
+          ],
+          "answer_index": 0,
+          "answer_text": "so",
+          "answer_sentence": "The box is so heavy that I can't carry it."
+        },
+        {
+          "number": 68,
+          "question": "We had (so / such) much homework yesterday.",
+          "choices": [
+            "so",
+            "such"
+          ],
+          "answer_index": 0,
+          "answer_text": "so",
+          "answer_sentence": "We had so much homework yesterday."
+        },
+        {
+          "number": 69,
+          "question": "She is (so / such) careful a girl.",
+          "choices": [
+            "so",
+            "such"
+          ],
+          "answer_index": 0,
+          "answer_text": "so",
+          "answer_sentence": "She is so careful a girl."
+        },
+        {
+          "number": 70,
+          "question": "It was (so / such) interesting a story.",
+          "choices": [
+            "so",
+            "such"
+          ],
+          "answer_index": 0,
+          "answer_text": "so",
+          "answer_sentence": "It was so interesting a story."
+        }
+      ]
+    },
+    {
+      "point_number": 84,
+      "title": "join / take part in",
+      "mcq": [
+        {
+          "number": 6,
+          "question": "Would you like to ______ our school football team?",
+          "options": [
+            "join",
+            "take part in",
+            "join in",
+            "attend"
+          ],
+          "answer_index": 0,
+          "answer_text": "join",
+          "answer_sentence": "Would you like to join our school football team?"
+        },
+        {
+          "number": 7,
+          "question": "Many students ______ the sports meeting yesterday.",
+          "options": [
+            "joined",
+            "took part in",
+            "joined to",
+            "took part"
+          ],
+          "answer_index": 1,
+          "answer_text": "took part in",
+          "answer_sentence": "Many students took part in the sports meeting yesterday."
+        },
+        {
+          "number": 8,
+          "question": "My father ______ the Party ten years ago.",
+          "options": [
+            "took part in",
+            "joined",
+            "joined in",
+            "took part"
+          ],
+          "answer_index": 1,
+          "answer_text": "joined",
+          "answer_sentence": "My father joined the Party ten years ago."
+        },
+        {
+          "number": 9,
+          "question": "We all want to ______ the English Evening.",
+          "options": [
+            "join",
+            "join to",
+            "take part in",
+            "take part"
+          ],
+          "answer_index": 2,
+          "answer_text": "take part in",
+          "answer_sentence": "We all want to take part in the English Evening."
+        },
+        {
+          "number": 10,
+          "question": "When did your brother ______ the army?",
+          "options": [
+            "take part in",
+            "join",
+            "take part",
+            "join in"
+          ],
+          "answer_index": 1,
+          "answer_text": "join",
+          "answer_sentence": "When did your brother join the army?"
+        }
+      ],
+      "either_or": [
+        {
+          "number": 71,
+          "question": "My uncle (joined / took part in) the army many years ago.",
+          "choices": [
+            "joined",
+            "took part in"
+          ],
+          "answer_index": 0,
+          "answer_text": "joined",
+          "answer_sentence": "My uncle joined the army many years ago."
+        },
+        {
+          "number": 72,
+          "question": "Many students (joined / took part in) the sports meeting.",
+          "choices": [
+            "joined",
+            "took part in"
+          ],
+          "answer_index": 1,
+          "answer_text": "took part in",
+          "answer_sentence": "Many students took part in the sports meeting."
+        },
+        {
+          "number": 73,
+          "question": "Would you like to (join / take part in) our music club?",
+          "choices": [
+            "join",
+            "take part in"
+          ],
+          "answer_index": 0,
+          "answer_text": "join",
+          "answer_sentence": "Would you like to join our music club?"
+        },
+        {
+          "number": 74,
+          "question": "We all want to (join / take part in) the school party.",
+          "choices": [
+            "join",
+            "take part in"
+          ],
+          "answer_index": 1,
+          "answer_text": "take part in",
+          "answer_sentence": "We all want to take part in the school party."
+        },
+        {
+          "number": 75,
+          "question": "When did your father (join / take part in) the Party?",
+          "choices": [
+            "join",
+            "take part in"
+          ],
+          "answer_index": 0,
+          "answer_text": "join",
+          "answer_sentence": "When did your father join the Party?"
+        }
+      ]
+    },
+    {
+      "point_number": 85,
+      "title": "except / besides",
+      "mcq": [
+        {
+          "number": 11,
+          "question": "We all like PE ______ Tom.",
+          "options": [
+            "except",
+            "besides",
+            "and",
+            "with"
+          ],
+          "answer_index": 0,
+          "answer_text": "except",
+          "answer_sentence": "We all like PE except Tom."
+        },
+        {
+          "number": 12,
+          "question": "I can speak English, and ______, I can speak a little French.",
+          "options": [
+            "except",
+            "too",
+            "besides",
+            "but"
+          ],
+          "answer_index": 2,
+          "answer_text": "besides",
+          "answer_sentence": "I can speak English, and besides, I can speak a little French."
+        },
+        {
+          "number": 13,
+          "question": "Everyone went to the park ______ Jim because he was ill.",
+          "options": [
+            "besides",
+            "except",
+            "with",
+            "and"
+          ],
+          "answer_index": 1,
+          "answer_text": "except",
+          "answer_sentence": "Everyone went to the park except Jim because he was ill."
+        },
+        {
+          "number": 14,
+          "question": "______ maths, she is also good at Chinese.",
+          "options": [
+            "Except",
+            "Beside",
+            "Besides",
+            "But"
+          ],
+          "answer_index": 2,
+          "answer_text": "Besides",
+          "answer_sentence": "Besides maths, she is also good at Chinese."
+        },
+        {
+          "number": 15,
+          "question": "The shop is open every day ______ Sunday.",
+          "options": [
+            "besides",
+            "except",
+            "and",
+            "with"
+          ],
+          "answer_index": 1,
+          "answer_text": "except",
+          "answer_sentence": "The shop is open every day except Sunday."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 76,
+          "question": "We all went to the zoo (except / besides) Tom.",
+          "choices": [
+            "except",
+            "besides"
+          ],
+          "answer_index": 0,
+          "answer_text": "except",
+          "answer_sentence": "We all went to the zoo except Tom."
+        },
+        {
+          "number": 77,
+          "question": "(Except / Besides) English, she also studies French.",
+          "choices": [
+            "Except",
+            "Besides"
+          ],
+          "answer_index": 1,
+          "answer_text": "Besides",
+          "answer_sentence": "Besides English, she also studies French."
+        },
+        {
+          "number": 78,
+          "question": "Everyone is here (except / besides) Jim.",
+          "choices": [
+            "except",
+            "besides"
+          ],
+          "answer_index": 0,
+          "answer_text": "except",
+          "answer_sentence": "Everyone is here except Jim."
+        },
+        {
+          "number": 79,
+          "question": "I like many sports, and (except / besides) football, I also like basketball.",
+          "choices": [
+            "except",
+            "besides"
+          ],
+          "answer_index": 1,
+          "answer_text": "besides",
+          "answer_sentence": "I like many sports, and besides football, I also like basketball."
+        },
+        {
+          "number": 80,
+          "question": "The shop is open every day (except / besides) Sunday.",
+          "choices": [
+            "except",
+            "besides"
+          ],
+          "answer_index": 0,
+          "answer_text": "except",
+          "answer_sentence": "The shop is open every day except Sunday."
+        }
+      ]
+    },
+    {
+      "point_number": 86,
+      "title": "die / dead / dying / death",
+      "mcq": [
+        {
+          "number": 16,
+          "question": "His grandfather ______ three years ago.",
+          "options": [
+            "dead",
+            "dying",
+            "died",
+            "death"
+          ],
+          "answer_index": 2,
+          "answer_text": "died",
+          "answer_sentence": "His grandfather died three years ago."
+        },
+        {
+          "number": 17,
+          "question": "The old dog has been ______ for two days.",
+          "options": [
+            "die",
+            "dead",
+            "death",
+            "dying"
+          ],
+          "answer_index": 1,
+          "answer_text": "dead",
+          "answer_sentence": "The old dog has been dead for two days."
+        },
+        {
+          "number": 18,
+          "question": "The doctors are trying to save the ______ man.",
+          "options": [
+            "died",
+            "death",
+            "dead",
+            "dying"
+          ],
+          "answer_index": 3,
+          "answer_text": "dying",
+          "answer_sentence": "The doctors are trying to save the dying man."
+        },
+        {
+          "number": 19,
+          "question": "We were very sad at the news of his ______.",
+          "options": [
+            "die",
+            "dead",
+            "death",
+            "dying"
+          ],
+          "answer_index": 2,
+          "answer_text": "death",
+          "answer_sentence": "We were very sad at the news of his death."
+        },
+        {
+          "number": 20,
+          "question": "The bird is not alive now. It is ______.",
+          "options": [
+            "die",
+            "death",
+            "dead",
+            "dying"
+          ],
+          "answer_index": 2,
+          "answer_text": "dead",
+          "answer_sentence": "The bird is not alive now. It is dead."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 81,
+          "question": "His grandfather (died / dead) five years ago.",
+          "choices": [
+            "died",
+            "dead"
+          ],
+          "answer_index": 0,
+          "answer_text": "died",
+          "answer_sentence": "His grandfather died five years ago."
+        },
+        {
+          "number": 82,
+          "question": "The little bird is (dead / death).",
+          "choices": [
+            "dead",
+            "death"
+          ],
+          "answer_index": 0,
+          "answer_text": "dead",
+          "answer_sentence": "The little bird is dead."
+        },
+        {
+          "number": 83,
+          "question": "The doctors are trying to save the (dying / dead) boy.",
+          "choices": [
+            "dying",
+            "dead"
+          ],
+          "answer_index": 0,
+          "answer_text": "dying",
+          "answer_sentence": "The doctors are trying to save the dying boy."
+        },
+        {
+          "number": 84,
+          "question": "We were sad at the news of his (death / dead).",
+          "choices": [
+            "death",
+            "dead"
+          ],
+          "answer_index": 0,
+          "answer_text": "death",
+          "answer_sentence": "We were sad at the news of his death."
+        },
+        {
+          "number": 85,
+          "question": "His dog has been (dead / died) for two days.",
+          "choices": [
+            "dead",
+            "died"
+          ],
+          "answer_index": 0,
+          "answer_text": "dead",
+          "answer_sentence": "His dog has been dead for two days."
+        }
+      ]
+    },
+    {
+      "point_number": 87,
+      "title": "as / for / since / because",
+      "mcq": [
+        {
+          "number": 21,
+          "question": "______ everyone is ready, let's begin the class.",
+          "options": [
+            "Because",
+            "Since",
+            "For",
+            "But"
+          ],
+          "answer_index": 1,
+          "answer_text": "Since",
+          "answer_sentence": "Since everyone is ready, let's begin the class."
+        },
+        {
+          "number": 22,
+          "question": "He stayed at home ______ he was ill.",
+          "options": [
+            "because",
+            "for",
+            "as if",
+            "though"
+          ],
+          "answer_index": 0,
+          "answer_text": "because",
+          "answer_sentence": "He stayed at home because he was ill."
+        },
+        {
+          "number": 23,
+          "question": "It must be raining, ______ the ground is wet.",
+          "options": [
+            "because",
+            "since",
+            "for",
+            "but"
+          ],
+          "answer_index": 2,
+          "answer_text": "for",
+          "answer_sentence": "It must be raining, for the ground is wet."
+        },
+        {
+          "number": 24,
+          "question": "______ it is getting dark, we should go home now.",
+          "options": [
+            "As",
+            "For",
+            "Because of",
+            "But"
+          ],
+          "answer_index": 0,
+          "answer_text": "As",
+          "answer_sentence": "As it is getting dark, we should go home now."
+        },
+        {
+          "number": 25,
+          "question": "I didn't go out ______ I had too much homework.",
+          "options": [
+            "for",
+            "because",
+            "since of",
+            "as if"
+          ],
+          "answer_index": 1,
+          "answer_text": "because",
+          "answer_sentence": "I didn't go out because I had too much homework."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 86,
+          "question": "He stayed at home (because / for) he was ill.",
+          "choices": [
+            "because",
+            "for"
+          ],
+          "answer_index": 0,
+          "answer_text": "because",
+          "answer_sentence": "He stayed at home because he was ill."
+        },
+        {
+          "number": 87,
+          "question": "(Since / For) everyone is here, let's begin.",
+          "choices": [
+            "Since",
+            "For"
+          ],
+          "answer_index": 0,
+          "answer_text": "Since",
+          "answer_sentence": "Since everyone is here, let's begin."
+        },
+        {
+          "number": 88,
+          "question": "It must be late, (for / because) the lights are off.",
+          "choices": [
+            "for",
+            "because"
+          ],
+          "answer_index": 0,
+          "answer_text": "for",
+          "answer_sentence": "It must be late, for the lights are off."
+        },
+        {
+          "number": 89,
+          "question": "(As / For) it is raining, we will stay at home.",
+          "choices": [
+            "As",
+            "For"
+          ],
+          "answer_index": 0,
+          "answer_text": "As",
+          "answer_sentence": "As it is raining, we will stay at home."
+        },
+        {
+          "number": 90,
+          "question": "I didn't go out (because / since) I was very tired.",
+          "choices": [
+            "because",
+            "since"
+          ],
+          "answer_index": 0,
+          "answer_text": "because",
+          "answer_sentence": "I didn't go out because I was very tired."
+        }
+      ]
+    },
+    {
+      "point_number": 88,
+      "title": "still / already / yet",
+      "mcq": [
+        {
+          "number": 26,
+          "question": "My grandfather is very old, but he is ______ working.",
+          "options": [
+            "already",
+            "yet",
+            "still",
+            "too"
+          ],
+          "answer_index": 2,
+          "answer_text": "still",
+          "answer_sentence": "My grandfather is very old, but he is still working."
+        },
+        {
+          "number": 27,
+          "question": "I haven't finished my homework ______.",
+          "options": [
+            "already",
+            "yet",
+            "still",
+            "too"
+          ],
+          "answer_index": 1,
+          "answer_text": "yet",
+          "answer_sentence": "I haven't finished my homework yet."
+        },
+        {
+          "number": 28,
+          "question": "They have ______ cleaned the classroom.",
+          "options": [
+            "yet",
+            "still",
+            "already",
+            "too"
+          ],
+          "answer_index": 2,
+          "answer_text": "already",
+          "answer_sentence": "They have already cleaned the classroom."
+        },
+        {
+          "number": 29,
+          "question": "Is your mother at home ______?",
+          "options": [
+            "already",
+            "yet",
+            "still",
+            "also"
+          ],
+          "answer_index": 1,
+          "answer_text": "yet",
+          "answer_sentence": "Is your mother at home yet?"
+        },
+        {
+          "number": 30,
+          "question": "The baby is crying. He is ______ awake.",
+          "options": [
+            "still",
+            "already",
+            "yet",
+            "too"
+          ],
+          "answer_index": 0,
+          "answer_text": "still",
+          "answer_sentence": "The baby is crying. He is still awake."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 91,
+          "question": "My grandfather is old, but he is (still / already) working.",
+          "choices": [
+            "still",
+            "already"
+          ],
+          "answer_index": 0,
+          "answer_text": "still",
+          "answer_sentence": "My grandfather is old, but he is still working."
+        },
+        {
+          "number": 92,
+          "question": "I haven't finished my work (already / yet).",
+          "choices": [
+            "already",
+            "yet"
+          ],
+          "answer_index": 1,
+          "answer_text": "yet",
+          "answer_sentence": "I haven't finished my work yet."
+        },
+        {
+          "number": 93,
+          "question": "They have (already / yet) arrived at the station.",
+          "choices": [
+            "already",
+            "yet"
+          ],
+          "answer_index": 0,
+          "answer_text": "already",
+          "answer_sentence": "They have already arrived at the station."
+        },
+        {
+          "number": 94,
+          "question": "Is she here (yet / still)?",
+          "choices": [
+            "yet",
+            "still"
+          ],
+          "answer_index": 0,
+          "answer_text": "yet",
+          "answer_sentence": "Is she here yet?"
+        },
+        {
+          "number": 95,
+          "question": "The baby is (still / already) sleeping.",
+          "choices": [
+            "still",
+            "already"
+          ],
+          "answer_index": 0,
+          "answer_text": "still",
+          "answer_sentence": "The baby is still sleeping."
+        }
+      ]
+    },
+    {
+      "point_number": 89,
+      "title": "be able to / can",
+      "mcq": [
+        {
+          "number": 31,
+          "question": "After you finish your homework, you ______ watch TV.",
+          "options": [
+            "are able to",
+            "can",
+            "be able to",
+            "could to"
+          ],
+          "answer_index": 1,
+          "answer_text": "can",
+          "answer_sentence": "After you finish your homework, you can watch TV."
+        },
+        {
+          "number": 32,
+          "question": "Maybe they ______ win the game this afternoon.",
+          "options": [
+            "can to",
+            "are able",
+            "be able to",
+            "can"
+          ],
+          "answer_index": 3,
+          "answer_text": "can",
+          "answer_sentence": "Maybe they can win the game this afternoon."
+        },
+        {
+          "number": 33,
+          "question": "He practised a lot and at last he was ______ swim across the river.",
+          "options": [
+            "can",
+            "able to",
+            "could to",
+            "can to"
+          ],
+          "answer_index": 1,
+          "answer_text": "able to",
+          "answer_sentence": "He practised a lot and at last he was able to swim across the river."
+        },
+        {
+          "number": 34,
+          "question": "Jim ______ not be in the office now.",
+          "options": [
+            "can",
+            "is able to",
+            "will able to",
+            "be able to"
+          ],
+          "answer_index": 0,
+          "answer_text": "can",
+          "answer_sentence": "Jim can not be in the office now."
+        },
+        {
+          "number": 35,
+          "question": "One day, robots may ______ do many difficult jobs.",
+          "options": [
+            "can",
+            "be able to",
+            "are able to",
+            "could"
+          ],
+          "answer_index": 1,
+          "answer_text": "be able to",
+          "answer_sentence": "One day, robots may be able to do many difficult jobs."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 96,
+          "question": "You (can / are able to) go out after dinner.",
+          "choices": [
+            "can",
+            "are able to"
+          ],
+          "answer_index": 0,
+          "answer_text": "can",
+          "answer_sentence": "You can go out after dinner."
+        },
+        {
+          "number": 97,
+          "question": "Maybe they (can / are able to) win the game.",
+          "choices": [
+            "can",
+            "are able to"
+          ],
+          "answer_index": 0,
+          "answer_text": "can",
+          "answer_sentence": "Maybe they can win the game."
+        },
+        {
+          "number": 98,
+          "question": "One day, people will (can / be able to) live on the moon.",
+          "choices": [
+            "can",
+            "be able to"
+          ],
+          "answer_index": 1,
+          "answer_text": "be able to",
+          "answer_sentence": "One day, people will be able to live on the moon."
+        },
+        {
+          "number": 99,
+          "question": "Jim (can / is able to) not be at home now.",
+          "choices": [
+            "can",
+            "is able to"
+          ],
+          "answer_index": 0,
+          "answer_text": "can",
+          "answer_sentence": "Jim can not be at home now."
+        },
+        {
+          "number": 100,
+          "question": "After years of practice, he was (can / able to) swim well.",
+          "choices": [
+            "can",
+            "able to"
+          ],
+          "answer_index": 1,
+          "answer_text": "able to",
+          "answer_sentence": "After years of practice, he was able to swim well."
+        }
+      ]
+    },
+    {
+      "point_number": 90,
+      "title": "own / have / there be",
+      "mcq": [
+        {
+          "number": 36,
+          "question": "I ______ a new bike.",
+          "options": [
+            "own",
+            "there is",
+            "there are",
+            "is"
+          ],
+          "answer_index": 0,
+          "answer_text": "own",
+          "answer_sentence": "I own a new bike."
+        },
+        {
+          "number": 37,
+          "question": "______ a book on the desk.",
+          "options": [
+            "Have",
+            "There is",
+            "Own",
+            "There have"
+          ],
+          "answer_index": 1,
+          "answer_text": "There is",
+          "answer_sentence": "There is a book on the desk."
+        },
+        {
+          "number": 38,
+          "question": "She has her ______ room.",
+          "options": [
+            "have",
+            "own",
+            "there be",
+            "there is"
+          ],
+          "answer_index": 1,
+          "answer_text": "own",
+          "answer_sentence": "She has her own room."
+        },
+        {
+          "number": 39,
+          "question": "We ______ a small garden behind our house.",
+          "options": [
+            "there are",
+            "own",
+            "there is",
+            "has"
+          ],
+          "answer_index": 1,
+          "answer_text": "own",
+          "answer_sentence": "We own a small garden behind our house."
+        },
+        {
+          "number": 40,
+          "question": "______ many trees in our school.",
+          "options": [
+            "Have",
+            "Own",
+            "There are",
+            "Has"
+          ],
+          "answer_index": 2,
+          "answer_text": "There are",
+          "answer_sentence": "There are many trees in our school."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 101,
+          "question": "I (have / there is) a new watch.",
+          "choices": [
+            "have",
+            "there is"
+          ],
+          "answer_index": 0,
+          "answer_text": "have",
+          "answer_sentence": "I have a new watch."
+        },
+        {
+          "number": 102,
+          "question": "(There is / Have) a ruler in the pencil box.",
+          "choices": [
+            "There is",
+            "Have"
+          ],
+          "answer_index": 0,
+          "answer_text": "There is",
+          "answer_sentence": "There is a ruler in the pencil box."
+        },
+        {
+          "number": 103,
+          "question": "She has her (own / there) room.",
+          "choices": [
+            "own",
+            "there"
+          ],
+          "answer_index": 0,
+          "answer_text": "own",
+          "answer_sentence": "She has her own room."
+        },
+        {
+          "number": 104,
+          "question": "We (have / there are) a small garden.",
+          "choices": [
+            "have",
+            "there are"
+          ],
+          "answer_index": 0,
+          "answer_text": "have",
+          "answer_sentence": "We have a small garden."
+        },
+        {
+          "number": 105,
+          "question": "(There are / Have) many students on the playground.",
+          "choices": [
+            "There are",
+            "Have"
+          ],
+          "answer_index": 0,
+          "answer_text": "There are",
+          "answer_sentence": "There are many students on the playground."
+        }
+      ]
+    },
+    {
+      "point_number": 91,
+      "title": "as well / too / also / either",
+      "mcq": [
+        {
+          "number": 41,
+          "question": "I can sing and I can ______ dance.",
+          "options": [
+            "too",
+            "either",
+            "also",
+            "as well"
+          ],
+          "answer_index": 2,
+          "answer_text": "also",
+          "answer_sentence": "I can sing and I can also dance."
+        },
+        {
+          "number": 42,
+          "question": "She doesn't like fish. I don't like it, ______.",
+          "options": [
+            "too",
+            "either",
+            "also",
+            "as well"
+          ],
+          "answer_index": 1,
+          "answer_text": "either",
+          "answer_sentence": "She doesn't like fish. I don't like it, either."
+        },
+        {
+          "number": 43,
+          "question": "My father is a teacher. My mother is a teacher ______.",
+          "options": [
+            "also",
+            "either",
+            "too",
+            "neither"
+          ],
+          "answer_index": 2,
+          "answer_text": "too",
+          "answer_sentence": "My father is a teacher. My mother is a teacher too."
+        },
+        {
+          "number": 44,
+          "question": "He knows English, and he knows Japanese ______.",
+          "options": [
+            "either",
+            "as well",
+            "also at end",
+            "too much"
+          ],
+          "answer_index": 1,
+          "answer_text": "as well",
+          "answer_sentence": "He knows English, and he knows Japanese as well."
+        },
+        {
+          "number": 45,
+          "question": "Tom can ______ play the piano well.",
+          "options": [
+            "too",
+            "also",
+            "either",
+            "as well"
+          ],
+          "answer_index": 1,
+          "answer_text": "also",
+          "answer_sentence": "Tom can also play the piano well."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 106,
+          "question": "I can (also / too) speak English.",
+          "choices": [
+            "also",
+            "too"
+          ],
+          "answer_index": 0,
+          "answer_text": "also",
+          "answer_sentence": "I can also speak English."
+        },
+        {
+          "number": 107,
+          "question": "She doesn't like bananas, and I don't like them, (too / either).",
+          "choices": [
+            "too",
+            "either"
+          ],
+          "answer_index": 1,
+          "answer_text": "either",
+          "answer_sentence": "She doesn't like bananas, and I don't like them, either."
+        },
+        {
+          "number": 108,
+          "question": "My father is a doctor. My mother is a doctor (too / either).",
+          "choices": [
+            "too",
+            "either"
+          ],
+          "answer_index": 0,
+          "answer_text": "too",
+          "answer_sentence": "My father is a doctor. My mother is a doctor too."
+        },
+        {
+          "number": 109,
+          "question": "He can sing, and he can dance (as well / either).",
+          "choices": [
+            "as well",
+            "either"
+          ],
+          "answer_index": 0,
+          "answer_text": "as well",
+          "answer_sentence": "He can sing, and he can dance as well."
+        },
+        {
+          "number": 110,
+          "question": "I will go there, and my brother will go there (also / too).",
+          "choices": [
+            "also",
+            "too"
+          ],
+          "answer_index": 1,
+          "answer_text": "too",
+          "answer_sentence": "I will go there, and my brother will go there too."
+        }
+      ]
+    },
+    {
+      "point_number": 92,
+      "title": "give up / give in",
+      "mcq": [
+        {
+          "number": 46,
+          "question": "Don't ______ learning English. It's very useful.",
+          "options": [
+            "give in",
+            "give up",
+            "put up",
+            "turn up"
+          ],
+          "answer_index": 1,
+          "answer_text": "give up",
+          "answer_sentence": "Don't give up learning English. It's very useful."
+        },
+        {
+          "number": 47,
+          "question": "At last, the little boy ______ and said sorry.",
+          "options": [
+            "gave up",
+            "gave in",
+            "looked for",
+            "found out"
+          ],
+          "answer_index": 1,
+          "answer_text": "gave in",
+          "answer_sentence": "At last, the little boy gave in and said sorry."
+        },
+        {
+          "number": 48,
+          "question": "You should not ______ to bad habits.",
+          "options": [
+            "give in",
+            "give up",
+            "take part",
+            "join"
+          ],
+          "answer_index": 0,
+          "answer_text": "give in",
+          "answer_sentence": "You should not give in to bad habits."
+        },
+        {
+          "number": 49,
+          "question": "My uncle didn't ______ smoking until last year.",
+          "options": [
+            "give in",
+            "give up",
+            "turn off",
+            "try on"
+          ],
+          "answer_index": 1,
+          "answer_text": "give up",
+          "answer_sentence": "My uncle didn't give up smoking until last year."
+        },
+        {
+          "number": 50,
+          "question": "The enemy would not ______ easily.",
+          "options": [
+            "give up",
+            "give in",
+            "turn up",
+            "hear from"
+          ],
+          "answer_index": 1,
+          "answer_text": "give in",
+          "answer_sentence": "The enemy would not give in easily."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 111,
+          "question": "Don't (give up / give in) your dream.",
+          "choices": [
+            "give up",
+            "give in"
+          ],
+          "answer_index": 0,
+          "answer_text": "give up",
+          "answer_sentence": "Don't give up your dream."
+        },
+        {
+          "number": 112,
+          "question": "At last, he (gave up / gave in) and said yes.",
+          "choices": [
+            "gave up",
+            "gave in"
+          ],
+          "answer_index": 1,
+          "answer_text": "gave in",
+          "answer_sentence": "At last, he gave in and said yes."
+        },
+        {
+          "number": 113,
+          "question": "We should never (give up / give in) learning.",
+          "choices": [
+            "give up",
+            "give in"
+          ],
+          "answer_index": 0,
+          "answer_text": "give up",
+          "answer_sentence": "We should never give up learning."
+        },
+        {
+          "number": 114,
+          "question": "The man refused to (give up / give in) to the enemy.",
+          "choices": [
+            "give up",
+            "give in"
+          ],
+          "answer_index": 1,
+          "answer_text": "give in",
+          "answer_sentence": "The man refused to give in to the enemy."
+        },
+        {
+          "number": 115,
+          "question": "My father (gave up / gave in) smoking last year.",
+          "choices": [
+            "gave up",
+            "gave in"
+          ],
+          "answer_index": 0,
+          "answer_text": "gave up",
+          "answer_sentence": "My father gave up smoking last year."
+        }
+      ]
+    },
+    {
+      "point_number": 93,
+      "title": "turn on / turn off / turn up / turn down",
+      "mcq": [
+        {
+          "number": 51,
+          "question": "Please ______ the TV. The baby is sleeping.",
+          "options": [
+            "turn on",
+            "turn off",
+            "turn up",
+            "turn down"
+          ],
+          "answer_index": 1,
+          "answer_text": "turn off",
+          "answer_sentence": "Please turn off the TV. The baby is sleeping."
+        },
+        {
+          "number": 52,
+          "question": "It's dark here. Please ______ the light.",
+          "options": [
+            "turn on",
+            "turn off",
+            "turn down",
+            "turn over"
+          ],
+          "answer_index": 0,
+          "answer_text": "turn on",
+          "answer_sentence": "It's dark here. Please turn on the light."
+        },
+        {
+          "number": 53,
+          "question": "The radio is too loud. Please ______ it ______.",
+          "options": [
+            "turn on",
+            "turn off",
+            "turn up",
+            "turn down"
+          ],
+          "answer_index": 3,
+          "answer_text": "turn down",
+          "answer_sentence": "The radio is too loud. Please turn it down."
+        },
+        {
+          "number": 54,
+          "question": "I can't hear the music. Please ______ it ______.",
+          "options": [
+            "turn up",
+            "turn down",
+            "turn off",
+            "turn over"
+          ],
+          "answer_index": 0,
+          "answer_text": "turn up",
+          "answer_sentence": "I can't hear the music. Please turn it up."
+        },
+        {
+          "number": 55,
+          "question": "Don't forget to ______ the computer before you leave.",
+          "options": [
+            "turn up",
+            "turn off",
+            "turn on",
+            "turn down"
+          ],
+          "answer_index": 1,
+          "answer_text": "turn off",
+          "answer_sentence": "Don't forget to turn off the computer before you leave."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 116,
+          "question": "It's dark. Please (turn on / turn off) the light.",
+          "choices": [
+            "turn on",
+            "turn off"
+          ],
+          "answer_index": 0,
+          "answer_text": "turn on",
+          "answer_sentence": "It's dark. Please turn on the light."
+        },
+        {
+          "number": 117,
+          "question": "The TV is too loud. Please (turn up / turn down) it.",
+          "choices": [
+            "turn up",
+            "turn down"
+          ],
+          "answer_index": 1,
+          "answer_text": "turn down",
+          "answer_sentence": "The TV is too loud. Please turn it down."
+        },
+        {
+          "number": 118,
+          "question": "I can't hear the radio. Please (turn up / turn down) it.",
+          "choices": [
+            "turn up",
+            "turn down"
+          ],
+          "answer_index": 0,
+          "answer_text": "turn up",
+          "answer_sentence": "I can't hear the radio. Please turn it up."
+        },
+        {
+          "number": 119,
+          "question": "Don't forget to (turn on / turn off) the computer before you leave.",
+          "choices": [
+            "turn on",
+            "turn off"
+          ],
+          "answer_index": 1,
+          "answer_text": "turn off",
+          "answer_sentence": "Don't forget to turn off the computer before you leave."
+        },
+        {
+          "number": 120,
+          "question": "The room is too noisy. Please (turn off / turn on) the radio.",
+          "choices": [
+            "turn off",
+            "turn on"
+          ],
+          "answer_index": 0,
+          "answer_text": "turn off",
+          "answer_sentence": "The room is too noisy. Please turn off the radio."
+        }
+      ]
+    },
+    {
+      "point_number": 94,
+      "title": "try out / try on",
+      "mcq": [
+        {
+          "number": 56,
+          "question": "Please ______ the coat. I think it will look nice on you.",
+          "options": [
+            "try out",
+            "try on",
+            "turn on",
+            "put out"
+          ],
+          "answer_index": 1,
+          "answer_text": "try on",
+          "answer_sentence": "Please try on the coat. I think it will look nice on you."
+        },
+        {
+          "number": 57,
+          "question": "The young player wants to ______ for the school basketball team.",
+          "options": [
+            "try on",
+            "try out",
+            "join",
+            "turn up"
+          ],
+          "answer_index": 1,
+          "answer_text": "try out",
+          "answer_sentence": "The young player wants to try out for the school basketball team."
+        },
+        {
+          "number": 58,
+          "question": "Can I ______ these shoes?",
+          "options": [
+            "try out",
+            "try on",
+            "find out",
+            "hear of"
+          ],
+          "answer_index": 1,
+          "answer_text": "try on",
+          "answer_sentence": "Can I try on these shoes?"
+        },
+        {
+          "number": 59,
+          "question": "He likes to ______ new ideas in class.",
+          "options": [
+            "try out",
+            "try on",
+            "turn off",
+            "give in"
+          ],
+          "answer_index": 0,
+          "answer_text": "try out",
+          "answer_sentence": "He likes to try out new ideas in class."
+        },
+        {
+          "number": 60,
+          "question": "She will ______ for the play tomorrow.",
+          "options": [
+            "try on",
+            "try out",
+            "take off",
+            "hear from"
+          ],
+          "answer_index": 1,
+          "answer_text": "try out",
+          "answer_sentence": "She will try out for the play tomorrow."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 121,
+          "question": "Please (try on / try out) the new shoes.",
+          "choices": [
+            "try on",
+            "try out"
+          ],
+          "answer_index": 0,
+          "answer_text": "try on",
+          "answer_sentence": "Please try on the new shoes."
+        },
+        {
+          "number": 122,
+          "question": "He wants to (try out / try on) for the school team.",
+          "choices": [
+            "try out",
+            "try on"
+          ],
+          "answer_index": 0,
+          "answer_text": "try out",
+          "answer_sentence": "He wants to try out for the school team."
+        },
+        {
+          "number": 123,
+          "question": "Can I (try on / try out) this coat?",
+          "choices": [
+            "try on",
+            "try out"
+          ],
+          "answer_index": 0,
+          "answer_text": "try on",
+          "answer_sentence": "Can I try on this coat?"
+        },
+        {
+          "number": 124,
+          "question": "The clever boy likes to (try out / try on) new ideas.",
+          "choices": [
+            "try out",
+            "try on"
+          ],
+          "answer_index": 0,
+          "answer_text": "try out",
+          "answer_sentence": "The clever boy likes to try out new ideas."
+        },
+        {
+          "number": 125,
+          "question": "She will (try out / try on) for the singing competition.",
+          "choices": [
+            "try out",
+            "try on"
+          ],
+          "answer_index": 0,
+          "answer_text": "try out",
+          "answer_sentence": "She will try out for the singing competition."
+        }
+      ]
+    },
+    {
+      "point_number": 95,
+      "title": "hear of / hear from / hear about",
+      "mcq": [
+        {
+          "number": 61,
+          "question": "I haven't ______ my pen friend for a long time.",
+          "options": [
+            "heard of",
+            "heard from",
+            "heard about",
+            "listened to"
+          ],
+          "answer_index": 1,
+          "answer_text": "heard from",
+          "answer_sentence": "I haven't heard from my pen friend for a long time."
+        },
+        {
+          "number": 62,
+          "question": "Have you ever ______ Lei Feng?",
+          "options": [
+            "heard from",
+            "heard of",
+            "heard with",
+            "heard to"
+          ],
+          "answer_index": 1,
+          "answer_text": "heard of",
+          "answer_sentence": "Have you ever heard of Lei Feng?"
+        },
+        {
+          "number": 63,
+          "question": "I was sorry to ______ the accident.",
+          "options": [
+            "hear from",
+            "hear of",
+            "hear about",
+            "listen"
+          ],
+          "answer_index": 2,
+          "answer_text": "hear about",
+          "answer_sentence": "I was sorry to hear about the accident."
+        },
+        {
+          "number": 64,
+          "question": "We often ______ our English teacher by email.",
+          "options": [
+            "hear from",
+            "hear of",
+            "hear about",
+            "hear with"
+          ],
+          "answer_index": 0,
+          "answer_text": "hear from",
+          "answer_sentence": "We often hear from our English teacher by email."
+        },
+        {
+          "number": 65,
+          "question": "I have never ______ such an interesting story before.",
+          "options": [
+            "heard from",
+            "heard of",
+            "heard about",
+            "listened from"
+          ],
+          "answer_index": 1,
+          "answer_text": "heard of",
+          "answer_sentence": "I have never heard of such an interesting story before."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 126,
+          "question": "I haven't (heard from / heard of) him for a long time.",
+          "choices": [
+            "heard from",
+            "heard of"
+          ],
+          "answer_index": 0,
+          "answer_text": "heard from",
+          "answer_sentence": "I haven't heard from him for a long time."
+        },
+        {
+          "number": 127,
+          "question": "Have you ever (heard of / heard from) this writer?",
+          "choices": [
+            "heard of",
+            "heard from"
+          ],
+          "answer_index": 0,
+          "answer_text": "heard of",
+          "answer_sentence": "Have you ever heard of this writer?"
+        },
+        {
+          "number": 128,
+          "question": "I was sorry to (hear about / hear from) the bad news.",
+          "choices": [
+            "hear about",
+            "hear from"
+          ],
+          "answer_index": 0,
+          "answer_text": "hear about",
+          "answer_sentence": "I was sorry to hear about the bad news."
+        },
+        {
+          "number": 129,
+          "question": "We often (hear from / hear of) our uncle in Beijing.",
+          "choices": [
+            "hear from",
+            "hear of"
+          ],
+          "answer_index": 0,
+          "answer_text": "hear from",
+          "answer_sentence": "We often hear from our uncle in Beijing."
+        },
+        {
+          "number": 130,
+          "question": "I have never (heard of / heard from) such a strange thing.",
+          "choices": [
+            "heard of",
+            "heard from"
+          ],
+          "answer_index": 0,
+          "answer_text": "heard of",
+          "answer_sentence": "I have never heard of such a strange thing."
+        }
+      ]
+    }
+  ]
+}

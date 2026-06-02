@@ -1,0 +1,81 @@
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{titlesec}
+\usepackage{xcolor}
+
+\usetikzlibrary{angles,arrows.meta,calc,intersections,quotes}
+
+\definecolor{WorksheetBlue}{HTML}{1E4D6B}
+\definecolor{WorksheetInk}{HTML}{202124}
+\definecolor{WorksheetRule}{HTML}{CBD5DF}
+\definecolor{WorksheetSoft}{HTML}{F3F7FA}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.42em}
+\renewcommand{\arraystretch}{1.16}
+
+\setlist[enumerate,1]{leftmargin=*, itemsep=0.78em, topsep=0.3em}
+
+\titleformat{\section}{\Large\bfseries\color{WorksheetBlue}}{}{0pt}{}
+\titleformat{\subsection}{\large\bfseries\color{WorksheetBlue}}{}{0pt}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\color{WorksheetBlue}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0.5em}{0.25em}
+\titlespacing*{\subsection}{0pt}{0.42em}{0.2em}
+\titlespacing*{\subsubsection}{0pt}{0.32em}{0.16em}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\textcolor{WorksheetBlue}{\small 数学专项练习}}
+\fancyhead[R]{\textcolor{WorksheetBlue}{\small \leftmark}}
+\fancyfoot[C]{\textcolor{WorksheetBlue}{\small \thepage}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{WorksheetRule}\leaders\hrule height \headrulewidth\hfill}}
+\renewcommand{\footrulewidth}{0pt}
+
+\newcommand{\worksheetoptions}[4]{%
+\vspace{0.12em}%
+\noindent\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X@{}}%
+\textbf{A.}~#1 & \textbf{B.}~#2 \\
+\textbf{C.}~#3 & \textbf{D.}~#4 \\
+\end{tabularx}\vspace{0.12em}%
+}
+
+\newcommand{\worksheettwooptions}[2]{%
+\vspace{0.12em}%
+\noindent\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X@{}}%
+\textbf{A.}~#1 & \textbf{B.}~#2 \\
+\end{tabularx}\vspace{0.12em}%
+}
+
+\newenvironment{worksheetfigure}{%
+  \begin{center}
+  \begin{minipage}{0.92\linewidth}
+  \centering
+}{%
+  \end{minipage}
+  \end{center}
+}
+
+\newcommand{\worksheetcaption}[1]{%
+  \par\vspace{0.15em}{\small\bfseries #1}\par
+}
+
+\newcommand{\worksheetanswerlines}[1]{%
+  \vspace{0.2em}
+  \foreach \n in {1,...,#1}{%
+    \noindent\textcolor{WorksheetRule}{\rule{\linewidth}{0.35pt}}\par\vspace{0.65em}%
+  }%
+}
+
+\tikzset{
+  worksheet line/.style={line width=0.75pt, draw=WorksheetInk},
+  worksheet ray/.style={line width=0.75pt, draw=WorksheetInk, -{Latex[length=2mm]}},
+  worksheet helper/.style={line width=0.55pt, draw=WorksheetInk},
+  worksheet angle/.style={draw=WorksheetInk, line width=0.55pt},
+  worksheet point/.style={circle, fill=WorksheetInk, inner sep=1.1pt}
+}

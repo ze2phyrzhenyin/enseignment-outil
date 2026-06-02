@@ -1,0 +1,56 @@
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{tabularx}
+\usepackage{titlesec}
+\usepackage{xcolor}
+
+\definecolor{WeeklyBlue}{HTML}{1F4E79}
+\definecolor{WeeklyRule}{HTML}{D7E3ED}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.35em}
+\renewcommand{\arraystretch}{1.16}
+
+\setlist[enumerate,1]{leftmargin=*, itemsep=0.58em, topsep=0.18em, parsep=0.08em}
+
+\titleformat{\section}{\Large\bfseries\color{WeeklyBlue}}{}{0pt}{}
+\titleformat{\subsection}{\large\bfseries\color{WeeklyBlue}}{}{0pt}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\color{WeeklyBlue}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0.55em}{0.28em}
+\titlespacing*{\subsection}{0pt}{0.45em}{0.22em}
+\titlespacing*{\subsubsection}{0pt}{0.36em}{0.16em}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\textcolor{WeeklyBlue}{\small 三年级下册英语周练综合卷}}
+\fancyhead[R]{\textcolor{WeeklyBlue}{\small 参考答案}}
+\fancyfoot[C]{\textcolor{WeeklyBlue}{\small \thepage}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{WeeklyRule}\leaders\hrule height \headrulewidth\hfill}}
+\renewcommand{\footrulewidth}{0pt}
+
+\newcommand{\blank}{\rule{2.4cm}{0.4pt}}
+\newcommand{\shortblank}{\rule{1.55cm}{0.4pt}}
+\newcommand{\studentblank}{\rule{3.5cm}{0.4pt}}
+\newcommand{\answerline}{\rule{0.76\linewidth}{0.4pt}}
+
+\newcommand{\worksheetmeta}{%
+\textbf{姓名：}\studentblank\hspace{1.2em}%
+\textbf{日期：}\studentblank\hspace{1.2em}%
+\textbf{用时：}\studentblank%
+}
+
+\newcommand{\worksheetthreeoptions}[3]{%
+\vspace{0.08em}%
+\noindent\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X@{}}%
+\textbf{A.}~#1 & \textbf{B.}~#2 & \textbf{C.}~#3 \\
+\end{tabularx}\vspace{0.05em}%
+}
+
+\newcommand{\answerblock}[1]{%
+\begingroup
+\setlength{\parskip}{0.18em}
+#1
+\endgroup
+}

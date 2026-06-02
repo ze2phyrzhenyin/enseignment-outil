@@ -1,0 +1,48 @@
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{tabularx}
+\usepackage{titlesec}
+\usepackage{xcolor}
+
+\definecolor{WorksheetBlue}{HTML}{214E72}
+\definecolor{WorksheetRule}{HTML}{D4DFE8}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.45em}
+\renewcommand{\arraystretch}{1.18}
+
+\setlist[enumerate,1]{leftmargin=*, itemsep=0.85em, topsep=0.35em}
+
+\titleformat{\section}{\Large\bfseries\color{WorksheetBlue}}{}{0pt}{}
+\titleformat{\subsection}{\large\bfseries\color{WorksheetBlue}}{}{0pt}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\color{WorksheetBlue}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0.5em}{0.35em}
+\titlespacing*{\subsection}{0pt}{0.45em}{0.25em}
+\titlespacing*{\subsubsection}{0pt}{0.35em}{0.2em}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\textcolor{WorksheetBlue}{\small 英语基础语法测试卷}}
+\fancyhead[R]{\textcolor{WorksheetBlue}{\small \leftmark}}
+\fancyfoot[C]{\textcolor{WorksheetBlue}{\small \thepage}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{WorksheetRule}\leaders\hrule height \headrulewidth\hfill}}
+\renewcommand{\footrulewidth}{0pt}
+
+\newcommand{\worksheetoptions}[4]{%
+\vspace{0.15em}%
+\noindent\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X@{}}%
+\textbf{A.}~#1 & \textbf{B.}~#2 \\
+\textbf{C.}~#3 & \textbf{D.}~#4 \\
+\end{tabularx}\vspace{0.15em}%
+}
+
+\newcommand{\worksheettwooptions}[2]{%
+\vspace{0.15em}%
+\noindent\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X@{}}%
+\textbf{A.}~#1 & \textbf{B.}~#2 \\
+\end{tabularx}\vspace{0.15em}%
+}
+
+\newcommand{\worksheetanswerlines}[1]{\vspace{#1\baselineskip}}

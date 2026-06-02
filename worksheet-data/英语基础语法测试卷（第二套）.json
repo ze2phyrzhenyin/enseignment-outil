@@ -1,0 +1,1681 @@
+{
+  "schema_version": "1.0",
+  "title": "英语基础语法测试卷（第二套）",
+  "set_label": "第二套",
+  "rendering": {
+    "fontsize": "11pt",
+    "geometry": "margin=1.65cm",
+    "linestretch": 1.28,
+    "option_layout": "two_per_line"
+  },
+  "generation_rules": {
+    "mcq_option_order": "fixed_within_knowledge_point",
+    "notes": "Keep option ordering stable within each knowledge point; do not rotate correct-answer positions just for variation."
+  },
+  "knowledge_points": [
+    {
+      "point_number": 13,
+      "title": "go to school / the school",
+      "mcq": [
+        {
+          "number": 1,
+          "question": "We go to ______ school from Monday to Friday.",
+          "options": [
+            "a",
+            "an",
+            "the",
+            ""
+          ],
+          "answer_index": 3,
+          "answer_text": "",
+          "answer_sentence": "We go to school from Monday to Friday."
+        },
+        {
+          "number": 2,
+          "question": "My mother goes to ______ school to see my teacher.",
+          "options": [
+            "a",
+            "an",
+            "the",
+            ""
+          ],
+          "answer_index": 2,
+          "answer_text": "the",
+          "answer_sentence": "My mother goes to the school to see my teacher."
+        },
+        {
+          "number": 3,
+          "question": "The old man is still in ______ hospital.",
+          "options": [
+            "a",
+            "an",
+            "the",
+            ""
+          ],
+          "answer_index": 3,
+          "answer_text": "",
+          "answer_sentence": "The old man is still in hospital."
+        },
+        {
+          "number": 4,
+          "question": "My aunt works in ______ hospital near our home.",
+          "options": [
+            "a",
+            "an",
+            "the",
+            ""
+          ],
+          "answer_index": 0,
+          "answer_text": "a",
+          "answer_sentence": "My aunt works in a hospital near our home."
+        },
+        {
+          "number": 5,
+          "question": "It's late. The little boy should go to ______ bed now.",
+          "options": [
+            "a",
+            "an",
+            "the",
+            ""
+          ],
+          "answer_index": 3,
+          "answer_text": "",
+          "answer_sentence": "It's late. The little boy should go to bed now."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 66,
+          "question": "We go to (school / the school) every weekday.",
+          "choices": [
+            "school",
+            "the school"
+          ],
+          "answer_index": 0,
+          "answer_text": "school",
+          "answer_sentence": "We go to school every weekday."
+        },
+        {
+          "number": 67,
+          "question": "My mother is at (table / the table) now.",
+          "choices": [
+            "table",
+            "the table"
+          ],
+          "answer_index": 1,
+          "answer_text": "the table",
+          "answer_sentence": "My mother is at the table now."
+        },
+        {
+          "number": 68,
+          "question": "The girl is in (hospital / the hospital) because she is ill.",
+          "choices": [
+            "hospital",
+            "the hospital"
+          ],
+          "answer_index": 0,
+          "answer_text": "hospital",
+          "answer_sentence": "The girl is in hospital because she is ill."
+        },
+        {
+          "number": 69,
+          "question": "Our head teacher is in (the school / school) now.",
+          "choices": [
+            "the school",
+            "school"
+          ],
+          "answer_index": 0,
+          "answer_text": "the school",
+          "answer_sentence": "Our head teacher is in the school now."
+        },
+        {
+          "number": 70,
+          "question": "It's time to go to (bed / the bed).",
+          "choices": [
+            "bed",
+            "the bed"
+          ],
+          "answer_index": 0,
+          "answer_text": "bed",
+          "answer_sentence": "It's time to go to bed."
+        }
+      ]
+    },
+    {
+      "point_number": 14,
+      "title": "Mr. / Mrs. / Miss / Ms.",
+      "mcq": [
+        {
+          "number": 6,
+          "question": "______ Brown is my father.",
+          "options": [
+            "Mr.",
+            "Mrs.",
+            "Miss",
+            "Ms."
+          ],
+          "answer_index": 0,
+          "answer_text": "Mr.",
+          "answer_sentence": "Mr. Brown is my father."
+        },
+        {
+          "number": 7,
+          "question": "My English teacher is a married woman. We call her ______ Green.",
+          "options": [
+            "Mr.",
+            "Mrs.",
+            "Miss",
+            "Ms."
+          ],
+          "answer_index": 1,
+          "answer_text": "Mrs.",
+          "answer_sentence": "My English teacher is a married woman. We call her Mrs. Green."
+        },
+        {
+          "number": 8,
+          "question": "That young girl is not married. She is ______ White.",
+          "options": [
+            "Mr.",
+            "Mrs.",
+            "Miss",
+            "Ms."
+          ],
+          "answer_index": 2,
+          "answer_text": "Miss",
+          "answer_sentence": "That young girl is not married. She is Miss White."
+        },
+        {
+          "number": 9,
+          "question": "______ Li is a polite way to speak to a woman.",
+          "options": [
+            "Mr.",
+            "Mrs.",
+            "Miss",
+            "Ms."
+          ],
+          "answer_index": 3,
+          "answer_text": "Ms.",
+          "answer_sentence": "Ms. Li is a polite way to speak to a woman."
+        },
+        {
+          "number": 10,
+          "question": "Our head teacher is a man. He is ______ Wang.",
+          "options": [
+            "Mr.",
+            "Mrs.",
+            "Miss",
+            "Ms."
+          ],
+          "answer_index": 0,
+          "answer_text": "Mr.",
+          "answer_sentence": "Our head teacher is a man. He is Mr. Wang."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 71,
+          "question": "My father is (Mr. / Mrs.) Li.",
+          "choices": [
+            "Mr.",
+            "Mrs."
+          ],
+          "answer_index": 0,
+          "answer_text": "Mr.",
+          "answer_sentence": "My father is Mr. Li."
+        },
+        {
+          "number": 72,
+          "question": "That young girl is (Miss / Mr.) Brown.",
+          "choices": [
+            "Miss",
+            "Mr."
+          ],
+          "answer_index": 0,
+          "answer_text": "Miss",
+          "answer_sentence": "That young girl is Miss Brown."
+        },
+        {
+          "number": 73,
+          "question": "Mrs. White is a (man / woman).",
+          "choices": [
+            "man",
+            "woman"
+          ],
+          "answer_index": 1,
+          "answer_text": "woman",
+          "answer_sentence": "Mrs. White is a woman."
+        },
+        {
+          "number": 74,
+          "question": "Ms. Green is talking to a (woman / man) teacher.",
+          "choices": [
+            "woman",
+            "man"
+          ],
+          "answer_index": 0,
+          "answer_text": "woman",
+          "answer_sentence": "Ms. Green is talking to a woman teacher."
+        },
+        {
+          "number": 75,
+          "question": "My mother is (Mrs. / Miss) Wang.",
+          "choices": [
+            "Mrs.",
+            "Miss"
+          ],
+          "answer_index": 0,
+          "answer_text": "Mrs.",
+          "answer_sentence": "My mother is Mrs. Wang."
+        }
+      ]
+    },
+    {
+      "point_number": 15,
+      "title": "everyday / every day",
+      "mcq": [
+        {
+          "number": 11,
+          "question": "Brushing teeth is an ______ habit.",
+          "options": [
+            "everyday",
+            "every day",
+            "day every",
+            "everydays"
+          ],
+          "answer_index": 0,
+          "answer_text": "everyday",
+          "answer_sentence": "Brushing teeth is an everyday habit."
+        },
+        {
+          "number": 12,
+          "question": "I read English ______ after dinner.",
+          "options": [
+            "everyday",
+            "every day",
+            "day every",
+            "everydays"
+          ],
+          "answer_index": 1,
+          "answer_text": "every day",
+          "answer_sentence": "I read English every day after dinner."
+        },
+        {
+          "number": 13,
+          "question": "This is my ______ schoolbag.",
+          "options": [
+            "every day",
+            "everyday",
+            "days every",
+            "everydays"
+          ],
+          "answer_index": 1,
+          "answer_text": "everyday",
+          "answer_sentence": "This is my everyday schoolbag."
+        },
+        {
+          "number": 14,
+          "question": "She waters the flowers ______.",
+          "options": [
+            "everyday",
+            "day every",
+            "every day",
+            "everydays"
+          ],
+          "answer_index": 2,
+          "answer_text": "every day",
+          "answer_sentence": "She waters the flowers every day."
+        },
+        {
+          "number": 15,
+          "question": "Cooking is part of our ______ life.",
+          "options": [
+            "every day",
+            "day every",
+            "everyday",
+            "everydays"
+          ],
+          "answer_index": 2,
+          "answer_text": "everyday",
+          "answer_sentence": "Cooking is part of our everyday life."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 76,
+          "question": "This is an (everyday / every day) story book.",
+          "choices": [
+            "everyday",
+            "every day"
+          ],
+          "answer_index": 0,
+          "answer_text": "everyday",
+          "answer_sentence": "This is an everyday story book."
+        },
+        {
+          "number": 77,
+          "question": "We clean the classroom (everyday / every day).",
+          "choices": [
+            "everyday",
+            "every day"
+          ],
+          "answer_index": 1,
+          "answer_text": "every day",
+          "answer_sentence": "We clean the classroom every day."
+        },
+        {
+          "number": 78,
+          "question": "Running is part of his (every day / everyday) life.",
+          "choices": [
+            "every day",
+            "everyday"
+          ],
+          "answer_index": 1,
+          "answer_text": "everyday",
+          "answer_sentence": "Running is part of his everyday life."
+        },
+        {
+          "number": 79,
+          "question": "She practices the piano (every day / everyday).",
+          "choices": [
+            "every day",
+            "everyday"
+          ],
+          "answer_index": 0,
+          "answer_text": "every day",
+          "answer_sentence": "She practices the piano every day."
+        },
+        {
+          "number": 80,
+          "question": "An (everyday / every day) bag is very useful.",
+          "choices": [
+            "everyday",
+            "every day"
+          ],
+          "answer_index": 0,
+          "answer_text": "everyday",
+          "answer_sentence": "An everyday bag is very useful."
+        }
+      ]
+    },
+    {
+      "point_number": 16,
+      "title": "go / go to + 地点",
+      "mcq": [
+        {
+          "number": 16,
+          "question": "We ______ school at seven every morning.",
+          "options": [
+            "go",
+            "go to",
+            "goes",
+            "goes to"
+          ],
+          "answer_index": 1,
+          "answer_text": "go to",
+          "answer_sentence": "We go to school at seven every morning."
+        },
+        {
+          "number": 17,
+          "question": "After class, I ______ home with my friend.",
+          "options": [
+            "go",
+            "go to",
+            "goes to",
+            "am go"
+          ],
+          "answer_index": 0,
+          "answer_text": "go",
+          "answer_sentence": "After class, I go home with my friend."
+        },
+        {
+          "number": 18,
+          "question": "They want to ______ the zoo this Sunday.",
+          "options": [
+            "go",
+            "go there",
+            "go to",
+            "go to there"
+          ],
+          "answer_index": 2,
+          "answer_text": "go to",
+          "answer_sentence": "They want to go to the zoo this Sunday."
+        },
+        {
+          "number": 19,
+          "question": "Please ______ and sit down.",
+          "options": [
+            "go to here",
+            "go there",
+            "go to there",
+            "go the there"
+          ],
+          "answer_index": 1,
+          "answer_text": "go there",
+          "answer_sentence": "Please go there and sit down."
+        },
+        {
+          "number": 20,
+          "question": "I often ______ my grandma's house on weekends.",
+          "options": [
+            "go",
+            "go to",
+            "go there",
+            "go at"
+          ],
+          "answer_index": 1,
+          "answer_text": "go to",
+          "answer_sentence": "I often go to my grandma's house on weekends."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 81,
+          "question": "I (go / go to) home at five.",
+          "choices": [
+            "go",
+            "go to"
+          ],
+          "answer_index": 0,
+          "answer_text": "go",
+          "answer_sentence": "I go home at five."
+        },
+        {
+          "number": 82,
+          "question": "They (go / go to) school by bus.",
+          "choices": [
+            "go",
+            "go to"
+          ],
+          "answer_index": 1,
+          "answer_text": "go to",
+          "answer_sentence": "They go to school by bus."
+        },
+        {
+          "number": 83,
+          "question": "Please (go / go to) there with your brother.",
+          "choices": [
+            "go",
+            "go to"
+          ],
+          "answer_index": 0,
+          "answer_text": "go",
+          "answer_sentence": "Please go there with your brother."
+        },
+        {
+          "number": 84,
+          "question": "We want to (go / go to) the library after school.",
+          "choices": [
+            "go",
+            "go to"
+          ],
+          "answer_index": 1,
+          "answer_text": "go to",
+          "answer_sentence": "We want to go to the library after school."
+        },
+        {
+          "number": 85,
+          "question": "He often (goes / goes to) home late.",
+          "choices": [
+            "goes",
+            "goes to"
+          ],
+          "answer_index": 0,
+          "answer_text": "goes",
+          "answer_sentence": "He often goes home late."
+        }
+      ]
+    },
+    {
+      "point_number": 17,
+      "title": "eat / take / have",
+      "mcq": [
+        {
+          "number": 21,
+          "question": "We usually ______ breakfast at seven.",
+          "options": [
+            "eat",
+            "take",
+            "have",
+            "drink"
+          ],
+          "answer_index": 2,
+          "answer_text": "have",
+          "answer_sentence": "We usually have breakfast at seven."
+        },
+        {
+          "number": 22,
+          "question": "The sick boy must ______ this medicine after lunch.",
+          "options": [
+            "eat",
+            "take",
+            "have",
+            "make"
+          ],
+          "answer_index": 1,
+          "answer_text": "take",
+          "answer_sentence": "The sick boy must take this medicine after lunch."
+        },
+        {
+          "number": 23,
+          "question": "The girl is ______ an apple now.",
+          "options": [
+            "eating",
+            "taking",
+            "having",
+            "making"
+          ],
+          "answer_index": 0,
+          "answer_text": "eating",
+          "answer_sentence": "The girl is eating an apple now."
+        },
+        {
+          "number": 24,
+          "question": "My grandpa likes to ______ some soup in winter.",
+          "options": [
+            "take",
+            "have",
+            "eat",
+            "do"
+          ],
+          "answer_index": 1,
+          "answer_text": "have",
+          "answer_sentence": "My grandpa likes to have some soup in winter."
+        },
+        {
+          "number": 25,
+          "question": "We ______ dinner together every evening.",
+          "options": [
+            "eat",
+            "take",
+            "have",
+            "carries"
+          ],
+          "answer_index": 2,
+          "answer_text": "have",
+          "answer_sentence": "We have dinner together every evening."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 86,
+          "question": "We usually (have / take) lunch at school.",
+          "choices": [
+            "have",
+            "take"
+          ],
+          "answer_index": 0,
+          "answer_text": "have",
+          "answer_sentence": "We usually have lunch at school."
+        },
+        {
+          "number": 87,
+          "question": "The boy is (eating / taking) an orange.",
+          "choices": [
+            "eating",
+            "taking"
+          ],
+          "answer_index": 0,
+          "answer_text": "eating",
+          "answer_sentence": "The boy is eating an orange."
+        },
+        {
+          "number": 88,
+          "question": "Grandpa must (eat / take) the medicine on time.",
+          "choices": [
+            "eat",
+            "take"
+          ],
+          "answer_index": 1,
+          "answer_text": "take",
+          "answer_sentence": "Grandpa must take the medicine on time."
+        },
+        {
+          "number": 89,
+          "question": "They (have / eat) dinner at six every day.",
+          "choices": [
+            "have",
+            "eat"
+          ],
+          "answer_index": 0,
+          "answer_text": "have",
+          "answer_sentence": "They have dinner at six every day."
+        },
+        {
+          "number": 90,
+          "question": "The baby is (having / eating) some soup.",
+          "choices": [
+            "having",
+            "eating"
+          ],
+          "answer_index": 0,
+          "answer_text": "having",
+          "answer_sentence": "The baby is having some soup."
+        }
+      ]
+    },
+    {
+      "point_number": 18,
+      "title": "no / not",
+      "mcq": [
+        {
+          "number": 26,
+          "question": "I have ______ milk in my cup.",
+          "options": [
+            "not",
+            "no",
+            "don't",
+            "doesn't"
+          ],
+          "answer_index": 1,
+          "answer_text": "no",
+          "answer_sentence": "I have no milk in my cup."
+        },
+        {
+          "number": 27,
+          "question": "She does ______ like bananas.",
+          "options": [
+            "no",
+            "not",
+            "don't",
+            "isn't"
+          ],
+          "answer_index": 1,
+          "answer_text": "not",
+          "answer_sentence": "She does not like bananas."
+        },
+        {
+          "number": 28,
+          "question": "There is ______ water in the bottle.",
+          "options": [
+            "no",
+            "not",
+            "don't",
+            "aren't"
+          ],
+          "answer_index": 0,
+          "answer_text": "no",
+          "answer_sentence": "There is no water in the bottle."
+        },
+        {
+          "number": 29,
+          "question": "We are ______ late for school today.",
+          "options": [
+            "no",
+            "not",
+            "don't",
+            "doesn't"
+          ],
+          "answer_index": 1,
+          "answer_text": "not",
+          "answer_sentence": "We are not late for school today."
+        },
+        {
+          "number": 30,
+          "question": "He has ______ brothers or sisters.",
+          "options": [
+            "not",
+            "don't",
+            "no",
+            "isn't"
+          ],
+          "answer_index": 2,
+          "answer_text": "no",
+          "answer_sentence": "He has no brothers or sisters."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 91,
+          "question": "I have (no / not) time now.",
+          "choices": [
+            "no",
+            "not"
+          ],
+          "answer_index": 0,
+          "answer_text": "no",
+          "answer_sentence": "I have no time now."
+        },
+        {
+          "number": 92,
+          "question": "She does (no / not) like cats.",
+          "choices": [
+            "no",
+            "not"
+          ],
+          "answer_index": 1,
+          "answer_text": "not",
+          "answer_sentence": "She does not like cats."
+        },
+        {
+          "number": 93,
+          "question": "There is (no / not) milk in the fridge.",
+          "choices": [
+            "no",
+            "not"
+          ],
+          "answer_index": 0,
+          "answer_text": "no",
+          "answer_sentence": "There is no milk in the fridge."
+        },
+        {
+          "number": 94,
+          "question": "We are (no / not) at home now.",
+          "choices": [
+            "no",
+            "not"
+          ],
+          "answer_index": 1,
+          "answer_text": "not",
+          "answer_sentence": "We are not at home now."
+        },
+        {
+          "number": 95,
+          "question": "He has (no / not) brothers.",
+          "choices": [
+            "no",
+            "not"
+          ],
+          "answer_index": 0,
+          "answer_text": "no",
+          "answer_sentence": "He has no brothers."
+        }
+      ]
+    },
+    {
+      "point_number": 19,
+      "title": "some time / sometime / some times / sometimes",
+      "mcq": [
+        {
+          "number": 31,
+          "question": "I need ______ to finish my homework.",
+          "options": [
+            "some time",
+            "sometime",
+            "some times",
+            "sometimes"
+          ],
+          "answer_index": 0,
+          "answer_text": "some time",
+          "answer_sentence": "I need some time to finish my homework."
+        },
+        {
+          "number": 32,
+          "question": "Let's go to the park ______ next week.",
+          "options": [
+            "some time",
+            "sometime",
+            "some times",
+            "sometimes"
+          ],
+          "answer_index": 1,
+          "answer_text": "sometime",
+          "answer_sentence": "Let's go to the park sometime next week."
+        },
+        {
+          "number": 33,
+          "question": "My father goes fishing ______.",
+          "options": [
+            "some time",
+            "sometime",
+            "some times",
+            "sometimes"
+          ],
+          "answer_index": 3,
+          "answer_text": "sometimes",
+          "answer_sentence": "My father goes fishing sometimes."
+        },
+        {
+          "number": 34,
+          "question": "I have read this story ______.",
+          "options": [
+            "some time",
+            "sometime",
+            "some times",
+            "sometimes"
+          ],
+          "answer_index": 2,
+          "answer_text": "some times",
+          "answer_sentence": "I have read this story some times."
+        },
+        {
+          "number": 35,
+          "question": "The old man stayed in Beijing for ______.",
+          "options": [
+            "some time",
+            "sometime",
+            "some times",
+            "sometimes"
+          ],
+          "answer_index": 0,
+          "answer_text": "some time",
+          "answer_sentence": "The old man stayed in Beijing for some time."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 96,
+          "question": "I need (some time / sometime) to finish this work.",
+          "choices": [
+            "some time",
+            "sometime"
+          ],
+          "answer_index": 0,
+          "answer_text": "some time",
+          "answer_sentence": "I need some time to finish this work."
+        },
+        {
+          "number": 97,
+          "question": "Let's visit our teacher (sometime / sometimes) next month.",
+          "choices": [
+            "sometime",
+            "sometimes"
+          ],
+          "answer_index": 0,
+          "answer_text": "sometime",
+          "answer_sentence": "Let's visit our teacher sometime next month."
+        },
+        {
+          "number": 98,
+          "question": "My father (sometimes / some times) walks to work.",
+          "choices": [
+            "sometimes",
+            "some times"
+          ],
+          "answer_index": 0,
+          "answer_text": "sometimes",
+          "answer_sentence": "My father sometimes walks to work."
+        },
+        {
+          "number": 99,
+          "question": "I have been to that zoo (some times / sometime).",
+          "choices": [
+            "some times",
+            "sometime"
+          ],
+          "answer_index": 0,
+          "answer_text": "some times",
+          "answer_sentence": "I have been to that zoo some times."
+        },
+        {
+          "number": 100,
+          "question": "She lived in Shanghai for (some time / sometimes).",
+          "choices": [
+            "some time",
+            "sometimes"
+          ],
+          "answer_index": 0,
+          "answer_text": "some time",
+          "answer_sentence": "She lived in Shanghai for some time."
+        }
+      ]
+    },
+    {
+      "point_number": 20,
+      "title": "动词 + to do / doing",
+      "mcq": [
+        {
+          "number": 36,
+          "question": "I want ______ a new kite.",
+          "options": [
+            "fly",
+            "to fly",
+            "flying",
+            "flew"
+          ],
+          "answer_index": 1,
+          "answer_text": "to fly",
+          "answer_sentence": "I want to fly a new kite."
+        },
+        {
+          "number": 37,
+          "question": "The children enjoy ______ games after class.",
+          "options": [
+            "play",
+            "to play",
+            "playing",
+            "played"
+          ],
+          "answer_index": 2,
+          "answer_text": "playing",
+          "answer_sentence": "The children enjoy playing games after class."
+        },
+        {
+          "number": 38,
+          "question": "Don't forget ______ the door before you leave.",
+          "options": [
+            "lock",
+            "locking",
+            "to lock",
+            "locked"
+          ],
+          "answer_index": 2,
+          "answer_text": "to lock",
+          "answer_sentence": "Don't forget to lock the door before you leave."
+        },
+        {
+          "number": 39,
+          "question": "I remember ______ the film with my father last year.",
+          "options": [
+            "see",
+            "seeing",
+            "to see",
+            "saw"
+          ],
+          "answer_index": 1,
+          "answer_text": "seeing",
+          "answer_sentence": "I remember seeing the film with my father last year."
+        },
+        {
+          "number": 40,
+          "question": "He stopped ______ the old woman cross the road.",
+          "options": [
+            "help",
+            "helping",
+            "to help",
+            "helped"
+          ],
+          "answer_index": 2,
+          "answer_text": "to help",
+          "answer_sentence": "He stopped to help the old woman cross the road."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 101,
+          "question": "I want (to buy / buying) a new pencil box.",
+          "choices": [
+            "to buy",
+            "buying"
+          ],
+          "answer_index": 0,
+          "answer_text": "to buy",
+          "answer_sentence": "I want to buy a new pencil box."
+        },
+        {
+          "number": 102,
+          "question": "The children enjoy (to sing / singing) English songs.",
+          "choices": [
+            "to sing",
+            "singing"
+          ],
+          "answer_index": 1,
+          "answer_text": "singing",
+          "answer_sentence": "The children enjoy singing English songs."
+        },
+        {
+          "number": 103,
+          "question": "Don't forget (to close / closing) the window.",
+          "choices": [
+            "to close",
+            "closing"
+          ],
+          "answer_index": 0,
+          "answer_text": "to close",
+          "answer_sentence": "Don't forget to close the window."
+        },
+        {
+          "number": 104,
+          "question": "I remember (meeting / to meet) him before.",
+          "choices": [
+            "meeting",
+            "to meet"
+          ],
+          "answer_index": 0,
+          "answer_text": "meeting",
+          "answer_sentence": "I remember meeting him before."
+        },
+        {
+          "number": 105,
+          "question": "He stopped (to help / helping) the little girl.",
+          "choices": [
+            "to help",
+            "helping"
+          ],
+          "answer_index": 0,
+          "answer_text": "to help",
+          "answer_sentence": "He stopped to help the little girl."
+        }
+      ]
+    },
+    {
+      "point_number": 21,
+      "title": "a / an / the",
+      "mcq": [
+        {
+          "number": 41,
+          "question": "I have ______ apple and ______ banana.",
+          "options": [
+            "a a",
+            "an a",
+            "an an",
+            "the a"
+          ],
+          "answer_index": 1,
+          "answer_text": "an a",
+          "answer_sentence": "I have an apple and a banana."
+        },
+        {
+          "number": 42,
+          "question": "There is ______ \"m\" in the word \"map\".",
+          "options": [
+            "a",
+            "an",
+            "the",
+            ""
+          ],
+          "answer_index": 1,
+          "answer_text": "an",
+          "answer_sentence": "There is an \"m\" in the word \"map\"."
+        },
+        {
+          "number": 43,
+          "question": "______ sun is big and bright.",
+          "options": [
+            "A",
+            "An",
+            "The",
+            ""
+          ],
+          "answer_index": 2,
+          "answer_text": "The",
+          "answer_sentence": "The sun is big and bright."
+        },
+        {
+          "number": 44,
+          "question": "My uncle is ______ doctor in this hospital.",
+          "options": [
+            "a",
+            "an",
+            "the",
+            ""
+          ],
+          "answer_index": 0,
+          "answer_text": "a",
+          "answer_sentence": "My uncle is a doctor in this hospital."
+        },
+        {
+          "number": 45,
+          "question": "This is ______ old bike. ______ bike is mine.",
+          "options": [
+            "a A",
+            "an The",
+            "the The",
+            "an An"
+          ],
+          "answer_index": 1,
+          "answer_text": "an The",
+          "answer_sentence": "This is an old bike. The bike is mine."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 106,
+          "question": "She is (a / an) English teacher.",
+          "choices": [
+            "a",
+            "an"
+          ],
+          "answer_index": 1,
+          "answer_text": "an",
+          "answer_sentence": "She is an English teacher."
+        },
+        {
+          "number": 107,
+          "question": "I can see (a / an) orange on the desk.",
+          "choices": [
+            "a",
+            "an"
+          ],
+          "answer_index": 1,
+          "answer_text": "an",
+          "answer_sentence": "I can see an orange on the desk."
+        },
+        {
+          "number": 108,
+          "question": "(The / A) moon is bright tonight.",
+          "choices": [
+            "The",
+            "A"
+          ],
+          "answer_index": 0,
+          "answer_text": "The",
+          "answer_sentence": "The moon is bright tonight."
+        },
+        {
+          "number": 109,
+          "question": "There is (a / an) \"f\" in the word \"fish\".",
+          "choices": [
+            "a",
+            "an"
+          ],
+          "answer_index": 1,
+          "answer_text": "an",
+          "answer_sentence": "There is an \"f\" in the word \"fish\"."
+        },
+        {
+          "number": 110,
+          "question": "This is (a / the) book on my desk.",
+          "choices": [
+            "a",
+            "the"
+          ],
+          "answer_index": 1,
+          "answer_text": "the",
+          "answer_sentence": "This is the book on my desk."
+        }
+      ]
+    },
+    {
+      "point_number": 22,
+      "title": "one / ones",
+      "mcq": [
+        {
+          "number": 46,
+          "question": "I don't like this pen. Give me the blue ______.",
+          "options": [
+            "one",
+            "ones",
+            "it",
+            "pen"
+          ],
+          "answer_index": 0,
+          "answer_text": "one",
+          "answer_sentence": "I don't like this pen. Give me the blue one."
+        },
+        {
+          "number": 47,
+          "question": "The red apples are sweet, but the green ______ are sour.",
+          "options": [
+            "one",
+            "apple",
+            "ones",
+            "them"
+          ],
+          "answer_index": 2,
+          "answer_text": "ones",
+          "answer_sentence": "The red apples are sweet, but the green ones are sour."
+        },
+        {
+          "number": 48,
+          "question": "This cup is dirty. Please pass me a clean ______.",
+          "options": [
+            "ones",
+            "one",
+            "cups",
+            "it"
+          ],
+          "answer_index": 1,
+          "answer_text": "one",
+          "answer_sentence": "This cup is dirty. Please pass me a clean one."
+        },
+        {
+          "number": 49,
+          "question": "I like the small shoes, not the big ______.",
+          "options": [
+            "one",
+            "shoe",
+            "it",
+            "ones"
+          ],
+          "answer_index": 3,
+          "answer_text": "ones",
+          "answer_sentence": "I like the small shoes, not the big ones."
+        },
+        {
+          "number": 50,
+          "question": "My ruler is short. Her red ______ is long.",
+          "options": [
+            "one",
+            "rulers",
+            "ones",
+            "ruler"
+          ],
+          "answer_index": 0,
+          "answer_text": "one",
+          "answer_sentence": "My ruler is short. Her red one is long."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 111,
+          "question": "I like the red apple, not the green (one / ones).",
+          "choices": [
+            "one",
+            "ones"
+          ],
+          "answer_index": 0,
+          "answer_text": "one",
+          "answer_sentence": "I like the red apple, not the green one."
+        },
+        {
+          "number": 112,
+          "question": "These shoes are too small. Show me the big (one / ones).",
+          "choices": [
+            "one",
+            "ones"
+          ],
+          "answer_index": 1,
+          "answer_text": "ones",
+          "answer_sentence": "These shoes are too small. Show me the big ones."
+        },
+        {
+          "number": 113,
+          "question": "This ruler is new. That (one / ones) is old.",
+          "choices": [
+            "one",
+            "ones"
+          ],
+          "answer_index": 0,
+          "answer_text": "one",
+          "answer_sentence": "This ruler is new. That one is old."
+        },
+        {
+          "number": 114,
+          "question": "The yellow flowers are pretty, but the white (one / ones) are prettier.",
+          "choices": [
+            "one",
+            "ones"
+          ],
+          "answer_index": 1,
+          "answer_text": "ones",
+          "answer_sentence": "The yellow flowers are pretty, but the white ones are prettier."
+        },
+        {
+          "number": 115,
+          "question": "I want a clean cup, not the dirty (one / ones).",
+          "choices": [
+            "one",
+            "ones"
+          ],
+          "answer_index": 0,
+          "answer_text": "one",
+          "answer_sentence": "I want a clean cup, not the dirty one."
+        }
+      ]
+    },
+    {
+      "point_number": 23,
+      "title": "by / with / in / use",
+      "mcq": [
+        {
+          "number": 51,
+          "question": "My father goes to work ______ bus.",
+          "options": [
+            "with",
+            "in",
+            "by",
+            "use"
+          ],
+          "answer_index": 2,
+          "answer_text": "by",
+          "answer_sentence": "My father goes to work by bus."
+        },
+        {
+          "number": 52,
+          "question": "Please write ______ a black pen.",
+          "options": [
+            "by",
+            "with",
+            "in",
+            "use"
+          ],
+          "answer_index": 1,
+          "answer_text": "with",
+          "answer_sentence": "Please write with a black pen."
+        },
+        {
+          "number": 53,
+          "question": "Can you say it ______ English?",
+          "options": [
+            "with",
+            "by",
+            "use",
+            "in"
+          ],
+          "answer_index": 3,
+          "answer_text": "in",
+          "answer_sentence": "Can you say it in English?"
+        },
+        {
+          "number": 54,
+          "question": "We ______ scissors to cut paper.",
+          "options": [
+            "by",
+            "with",
+            "use",
+            "in"
+          ],
+          "answer_index": 2,
+          "answer_text": "use",
+          "answer_sentence": "We use scissors to cut paper."
+        },
+        {
+          "number": 55,
+          "question": "The girl saw the bird ______ her own eyes.",
+          "options": [
+            "in",
+            "with",
+            "by",
+            "use"
+          ],
+          "answer_index": 1,
+          "answer_text": "with",
+          "answer_sentence": "The girl saw the bird with her own eyes."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 116,
+          "question": "My uncle goes to work (by / with) car.",
+          "choices": [
+            "by",
+            "with"
+          ],
+          "answer_index": 0,
+          "answer_text": "by",
+          "answer_sentence": "My uncle goes to work by car."
+        },
+        {
+          "number": 117,
+          "question": "Please write the word (in / with) English.",
+          "choices": [
+            "in",
+            "with"
+          ],
+          "answer_index": 0,
+          "answer_text": "in",
+          "answer_sentence": "Please write the word in English."
+        },
+        {
+          "number": 118,
+          "question": "We (use / by) a knife to cut the apple.",
+          "choices": [
+            "use",
+            "by"
+          ],
+          "answer_index": 0,
+          "answer_text": "use",
+          "answer_sentence": "We use a knife to cut the apple."
+        },
+        {
+          "number": 119,
+          "question": "The little girl saw it (with / by) her own eyes.",
+          "choices": [
+            "with",
+            "by"
+          ],
+          "answer_index": 0,
+          "answer_text": "with",
+          "answer_sentence": "The little girl saw it with her own eyes."
+        },
+        {
+          "number": 120,
+          "question": "He goes to school (by / in) bike every day.",
+          "choices": [
+            "by",
+            "in"
+          ],
+          "answer_index": 0,
+          "answer_text": "by",
+          "answer_sentence": "He goes to school by bike every day."
+        }
+      ]
+    },
+    {
+      "point_number": 24,
+      "title": "put on / wear / in / dress",
+      "mcq": [
+        {
+          "number": 56,
+          "question": "It's cold outside. Please ______ your coat.",
+          "options": [
+            "wear",
+            "put on",
+            "in",
+            "dress"
+          ],
+          "answer_index": 1,
+          "answer_text": "put on",
+          "answer_sentence": "It's cold outside. Please put on your coat."
+        },
+        {
+          "number": 57,
+          "question": "My grandfather often ______ a black hat.",
+          "options": [
+            "puts on",
+            "dresses",
+            "wears",
+            "in"
+          ],
+          "answer_index": 2,
+          "answer_text": "wears",
+          "answer_sentence": "My grandfather often wears a black hat."
+        },
+        {
+          "number": 58,
+          "question": "The girl ______ a yellow skirt is my sister.",
+          "options": [
+            "wear",
+            "dress",
+            "in",
+            "put on"
+          ],
+          "answer_index": 2,
+          "answer_text": "in",
+          "answer_sentence": "The girl in a yellow skirt is my sister."
+        },
+        {
+          "number": 59,
+          "question": "Mom is ______ my little brother now.",
+          "options": [
+            "wearing",
+            "dressing",
+            "putting on",
+            "in"
+          ],
+          "answer_index": 1,
+          "answer_text": "dressing",
+          "answer_sentence": "Mom is dressing my little brother now."
+        },
+        {
+          "number": 60,
+          "question": "The boys usually ______ school uniforms on Monday.",
+          "options": [
+            "wear",
+            "wears",
+            "in",
+            "dress"
+          ],
+          "answer_index": 0,
+          "answer_text": "wear",
+          "answer_sentence": "The boys usually wear school uniforms on Monday."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 121,
+          "question": "Please (put on / wear) your shoes now.",
+          "choices": [
+            "put on",
+            "wear"
+          ],
+          "answer_index": 0,
+          "answer_text": "put on",
+          "answer_sentence": "Please put on your shoes now."
+        },
+        {
+          "number": 122,
+          "question": "My brother often (wears / puts on) a blue cap.",
+          "choices": [
+            "wears",
+            "puts on"
+          ],
+          "answer_index": 0,
+          "answer_text": "wears",
+          "answer_sentence": "My brother often wears a blue cap."
+        },
+        {
+          "number": 123,
+          "question": "The boy (in / wear) black is my cousin.",
+          "choices": [
+            "in",
+            "wear"
+          ],
+          "answer_index": 0,
+          "answer_text": "in",
+          "answer_sentence": "The boy in black is my cousin."
+        },
+        {
+          "number": 124,
+          "question": "Mother is (dressing / wearing) the baby.",
+          "choices": [
+            "dressing",
+            "wearing"
+          ],
+          "answer_index": 0,
+          "answer_text": "dressing",
+          "answer_sentence": "Mother is dressing the baby."
+        },
+        {
+          "number": 125,
+          "question": "They usually (wear / put on) uniforms at school.",
+          "choices": [
+            "wear",
+            "put on"
+          ],
+          "answer_index": 0,
+          "answer_text": "wear",
+          "answer_sentence": "They usually wear uniforms at school."
+        }
+      ]
+    },
+    {
+      "point_number": 25,
+      "title": "a lot / a lot of / many / much",
+      "mcq": [
+        {
+          "number": 61,
+          "question": "There are ______ books in our classroom.",
+          "options": [
+            "much",
+            "many",
+            "a lot",
+            "lot of"
+          ],
+          "answer_index": 1,
+          "answer_text": "many",
+          "answer_sentence": "There are many books in our classroom."
+        },
+        {
+          "number": 62,
+          "question": "I like reading ______.",
+          "options": [
+            "many",
+            "much",
+            "a lot",
+            "a lot of"
+          ],
+          "answer_index": 2,
+          "answer_text": "a lot",
+          "answer_sentence": "I like reading a lot."
+        },
+        {
+          "number": 63,
+          "question": "We have ______ homework today.",
+          "options": [
+            "many",
+            "much",
+            "a lot",
+            "lot"
+          ],
+          "answer_index": 1,
+          "answer_text": "much",
+          "answer_sentence": "We have much homework today."
+        },
+        {
+          "number": 64,
+          "question": "______ students like PE very much.",
+          "options": [
+            "Much",
+            "A lot",
+            "Many",
+            "Lot of"
+          ],
+          "answer_index": 2,
+          "answer_text": "Many",
+          "answer_sentence": "Many students like PE very much."
+        },
+        {
+          "number": 65,
+          "question": "There is ______ water in the bottle.",
+          "options": [
+            "many",
+            "much",
+            "a lot",
+            "lot"
+          ],
+          "answer_index": 1,
+          "answer_text": "much",
+          "answer_sentence": "There is much water in the bottle."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 126,
+          "question": "I like apples (a lot / many).",
+          "choices": [
+            "a lot",
+            "many"
+          ],
+          "answer_index": 0,
+          "answer_text": "a lot",
+          "answer_sentence": "I like apples a lot."
+        },
+        {
+          "number": 127,
+          "question": "There are (many / much) students on the playground.",
+          "choices": [
+            "many",
+            "much"
+          ],
+          "answer_index": 0,
+          "answer_text": "many",
+          "answer_sentence": "There are many students on the playground."
+        },
+        {
+          "number": 128,
+          "question": "We have (many / much) milk at home.",
+          "choices": [
+            "many",
+            "much"
+          ],
+          "answer_index": 1,
+          "answer_text": "much",
+          "answer_sentence": "We have much milk at home."
+        },
+        {
+          "number": 129,
+          "question": "(Many / Much) children love cartoons.",
+          "choices": [
+            "Many",
+            "Much"
+          ],
+          "answer_index": 0,
+          "answer_text": "Many",
+          "answer_sentence": "Many children love cartoons."
+        },
+        {
+          "number": 130,
+          "question": "She has learned (a lot / many) from her teacher.",
+          "choices": [
+            "a lot",
+            "many"
+          ],
+          "answer_index": 0,
+          "answer_text": "a lot",
+          "answer_sentence": "She has learned a lot from her teacher."
+        }
+      ]
+    }
+  ]
+}

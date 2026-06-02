@@ -1,0 +1,192 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.codex/english-worksheet-suite/worksheet.schema.json",
+  "title": "English Worksheet",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "title",
+    "set_label",
+    "rendering",
+    "generation_rules",
+    "knowledge_points"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "title": {
+      "type": "string"
+    },
+    "set_label": {
+      "type": "string"
+    },
+    "rendering": {
+      "type": "object",
+      "required": [
+        "fontsize",
+        "geometry",
+        "linestretch",
+        "option_layout"
+      ],
+      "properties": {
+        "fontsize": {
+          "type": "string"
+        },
+        "geometry": {
+          "type": "string"
+        },
+        "linestretch": {
+          "type": "number"
+        },
+        "option_layout": {
+          "type": "string",
+          "enum": [
+            "two_per_line"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "generation_rules": {
+      "type": "object",
+      "required": [
+        "mcq_option_order"
+      ],
+      "properties": {
+        "mcq_option_order": {
+          "type": "string",
+          "enum": [
+            "fixed_within_knowledge_point"
+          ]
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "knowledge_points": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/knowledgePoint"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "knowledgePoint": {
+      "type": "object",
+      "required": [
+        "point_number",
+        "title",
+        "mcq",
+        "either_or"
+      ],
+      "properties": {
+        "point_number": {
+          "type": "integer"
+        },
+        "title": {
+          "type": "string"
+        },
+        "mcq": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "items": {
+            "$ref": "#/$defs/mcqItem"
+          }
+        },
+        "either_or": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "items": {
+            "$ref": "#/$defs/eitherOrItem"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "mcqItem": {
+      "type": "object",
+      "required": [
+        "number",
+        "question",
+        "options",
+        "answer_index",
+        "answer_text",
+        "answer_sentence"
+      ],
+      "properties": {
+        "number": {
+          "type": "integer"
+        },
+        "question": {
+          "type": "string"
+        },
+        "options": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "string"
+          }
+        },
+        "answer_index": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "answer_text": {
+          "type": "string"
+        },
+        "answer_sentence": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "eitherOrItem": {
+      "type": "object",
+      "required": [
+        "number",
+        "question",
+        "choices",
+        "answer_index",
+        "answer_text",
+        "answer_sentence"
+      ],
+      "properties": {
+        "number": {
+          "type": "integer"
+        },
+        "question": {
+          "type": "string"
+        },
+        "choices": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "string"
+          }
+        },
+        "answer_index": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "answer_text": {
+          "type": "string"
+        },
+        "answer_sentence": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "title": "英语基础语法测试卷（第九套）",
+  "set_label": "第九套",
+  "rendering": {
+    "fontsize": "11pt",
+    "geometry": "margin=1.65cm",
+    "linestretch": 1.28,
+    "option_layout": "two_per_line"
+  },
+  "generation_rules": {
+    "mcq_option_order": "fixed_within_knowledge_point",
+    "notes": "Keep option ordering stable within each knowledge point; do not rotate correct-answer positions just for variation."
+  },
+  "knowledge_points": [
+    {
+      "point_number": 101,
+      "title": "示例：A / B",
+      "mcq": [
+        {
+          "number": 1,
+          "question": "This is a ______ example.",
+          "options": [
+            "bad",
+            "simple",
+            "late",
+            "cold"
+          ],
+          "answer_index": 1,
+          "answer_text": "simple",
+          "answer_sentence": "This is a simple example."
+        },
+        {
+          "number": 2,
+          "question": "That is a ______ example.",
+          "options": [
+            "bad",
+            "simple",
+            "late",
+            "cold"
+          ],
+          "answer_index": 1,
+          "answer_text": "simple",
+          "answer_sentence": "That is a simple example."
+        },
+        {
+          "number": 3,
+          "question": "It looks very ______.",
+          "options": [
+            "bad",
+            "simple",
+            "late",
+            "cold"
+          ],
+          "answer_index": 1,
+          "answer_text": "simple",
+          "answer_sentence": "It looks very simple."
+        },
+        {
+          "number": 4,
+          "question": "We need a ______ sentence here.",
+          "options": [
+            "bad",
+            "simple",
+            "late",
+            "cold"
+          ],
+          "answer_index": 1,
+          "answer_text": "simple",
+          "answer_sentence": "We need a simple sentence here."
+        },
+        {
+          "number": 5,
+          "question": "The teacher gave a ______ task.",
+          "options": [
+            "bad",
+            "simple",
+            "late",
+            "cold"
+          ],
+          "answer_index": 1,
+          "answer_text": "simple",
+          "answer_sentence": "The teacher gave a simple task."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 6,
+          "question": "This is a (simple / cold) example.",
+          "choices": [
+            "simple",
+            "cold"
+          ],
+          "answer_index": 0,
+          "answer_text": "simple",
+          "answer_sentence": "This is a simple example."
+        },
+        {
+          "number": 7,
+          "question": "That is a (simple / late) task.",
+          "choices": [
+            "simple",
+            "late"
+          ],
+          "answer_index": 0,
+          "answer_text": "simple",
+          "answer_sentence": "That is a simple task."
+        },
+        {
+          "number": 8,
+          "question": "The sentence is very (simple / bad).",
+          "choices": [
+            "simple",
+            "bad"
+          ],
+          "answer_index": 0,
+          "answer_text": "simple",
+          "answer_sentence": "The sentence is very simple."
+        },
+        {
+          "number": 9,
+          "question": "We want a (simple / cold) answer.",
+          "choices": [
+            "simple",
+            "cold"
+          ],
+          "answer_index": 0,
+          "answer_text": "simple",
+          "answer_sentence": "We want a simple answer."
+        },
+        {
+          "number": 10,
+          "question": "This exercise is (simple / bad).",
+          "choices": [
+            "simple",
+            "bad"
+          ],
+          "answer_index": 0,
+          "answer_text": "simple",
+          "answer_sentence": "This exercise is simple."
+        }
+      ]
+    }
+  ]
+}

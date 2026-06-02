@@ -1,0 +1,246 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.codex/education-worksheet-suite/education.schema.json",
+  "title": "Multi-subject Education Worksheet",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "subject",
+    "title",
+    "set_label",
+    "rendering",
+    "generation_rules",
+    "sections"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.1"
+    },
+    "subject": {
+      "type": "object",
+      "required": [
+        "code",
+        "name"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "examples": [
+            "english",
+            "math"
+          ]
+        },
+        "name": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "title": {
+      "type": "string"
+    },
+    "worksheet_name": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "set_label": {
+      "type": "string"
+    },
+    "instructions": {
+      "type": "string"
+    },
+    "rendering": {
+      "type": "object",
+      "required": [
+        "fontsize",
+        "geometry",
+        "linestretch",
+        "option_layout",
+        "template"
+      ],
+      "properties": {
+        "fontsize": {
+          "type": "string"
+        },
+        "geometry": {
+          "type": "string"
+        },
+        "linestretch": {
+          "type": "number"
+        },
+        "option_layout": {
+          "type": "string",
+          "enum": [
+            "two_per_line"
+          ]
+        },
+        "template": {
+          "type": "string",
+          "examples": [
+            "worksheet_style",
+            "math_worksheet_style"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "generation_rules": {
+      "type": "object",
+      "required": [
+        "mcq_option_order"
+      ],
+      "properties": {
+        "mcq_option_order": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "sections": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/section"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "section": {
+      "type": "object",
+      "required": [
+        "title",
+        "items"
+      ],
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "instructions": {
+          "type": "string"
+        },
+        "items": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/item"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "item": {
+      "type": "object",
+      "required": [
+        "number",
+        "type",
+        "question",
+        "answer_text",
+        "answer_sentence"
+      ],
+      "properties": {
+        "number": {
+          "type": "integer"
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "mcq",
+            "either_or",
+            "short_answer",
+            "proof"
+          ]
+        },
+        "question": {
+          "type": "string"
+        },
+        "options": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "string"
+          }
+        },
+        "choices": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "string"
+          }
+        },
+        "answer_index": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "answer_text": {
+          "type": "string"
+        },
+        "answer_sentence": {
+          "type": "string"
+        },
+        "answer_space_lines": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 12
+        },
+        "figure": {
+          "$ref": "#/$defs/figure"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "mcq"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "options",
+              "answer_index"
+            ]
+          }
+        }
+      ],
+      "additionalProperties": false
+    },
+    "figure": {
+      "type": "object",
+      "required": [
+        "type"
+      ],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "tikz",
+            "latex",
+            "image"
+          ]
+        },
+        "caption": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        },
+        "width": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,657 @@
+{
+  "schema_version": "1.0",
+  "title": "英语基础语法测试卷（第八套）",
+  "set_label": "第八套",
+  "rendering": {
+    "fontsize": "11pt",
+    "geometry": "margin=1.65cm",
+    "linestretch": 1.28,
+    "option_layout": "two_per_line"
+  },
+  "generation_rules": {
+    "mcq_option_order": "fixed_within_knowledge_point",
+    "notes": "Keep option ordering stable within each knowledge point; do not rotate correct-answer positions just for variation."
+  },
+  "knowledge_points": [
+    {
+      "point_number": 96,
+      "title": "hand in / in hand",
+      "mcq": [
+        {
+          "number": 1,
+          "question": "You must ______ your homework before you leave school.",
+          "options": [
+            "hand in",
+            "in hand",
+            "hand on",
+            "in hands"
+          ],
+          "answer_index": 0,
+          "answer_text": "hand in",
+          "answer_sentence": "You must hand in your homework before you leave school."
+        },
+        {
+          "number": 2,
+          "question": "I have only fifty yuan ______ now.",
+          "options": [
+            "hand in",
+            "on hand",
+            "in hand",
+            "at hand"
+          ],
+          "answer_index": 2,
+          "answer_text": "in hand",
+          "answer_sentence": "I have only fifty yuan in hand now."
+        },
+        {
+          "number": 3,
+          "question": "Please ______ your test papers on time.",
+          "options": [
+            "in hand",
+            "hand in",
+            "hand to",
+            "in hands"
+          ],
+          "answer_index": 1,
+          "answer_text": "hand in",
+          "answer_sentence": "Please hand in your test papers on time."
+        },
+        {
+          "number": 4,
+          "question": "He had no money ______, so he went home.",
+          "options": [
+            "hand in",
+            "in hand",
+            "by hand",
+            "at hand"
+          ],
+          "answer_index": 1,
+          "answer_text": "in hand",
+          "answer_sentence": "He had no money in hand, so he went home."
+        },
+        {
+          "number": 5,
+          "question": "All the students should ______ their work before class is over.",
+          "options": [
+            "hand in",
+            "in hand",
+            "hand with",
+            "in hands"
+          ],
+          "answer_index": 0,
+          "answer_text": "hand in",
+          "answer_sentence": "All the students should hand in their work before class is over."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 26,
+          "question": "Please (hand in / in hand) your exercise books after class.",
+          "choices": [
+            "hand in",
+            "in hand"
+          ],
+          "answer_index": 0,
+          "answer_text": "hand in",
+          "answer_sentence": "Please hand in your exercise books after class."
+        },
+        {
+          "number": 27,
+          "question": "I don't have enough money (hand in / in hand).",
+          "choices": [
+            "hand in",
+            "in hand"
+          ],
+          "answer_index": 1,
+          "answer_text": "in hand",
+          "answer_sentence": "I don't have enough money in hand."
+        },
+        {
+          "number": 28,
+          "question": "All students must (hand in / in hand) their exam papers on time.",
+          "choices": [
+            "hand in",
+            "in hand"
+          ],
+          "answer_index": 0,
+          "answer_text": "hand in",
+          "answer_sentence": "All students must hand in their exam papers on time."
+        },
+        {
+          "number": 29,
+          "question": "He had only twenty yuan (hand in / in hand).",
+          "choices": [
+            "hand in",
+            "in hand"
+          ],
+          "answer_index": 1,
+          "answer_text": "in hand",
+          "answer_sentence": "He had only twenty yuan in hand."
+        },
+        {
+          "number": 30,
+          "question": "You should (hand in / in hand) your homework before eight.",
+          "choices": [
+            "hand in",
+            "in hand"
+          ],
+          "answer_index": 0,
+          "answer_text": "hand in",
+          "answer_sentence": "You should hand in your homework before eight."
+        }
+      ]
+    },
+    {
+      "point_number": 97,
+      "title": "send up / send away / send for",
+      "mcq": [
+        {
+          "number": 6,
+          "question": "The doctor was ill, so they had to ______ another one.",
+          "options": [
+            "send up",
+            "send away",
+            "send for",
+            "send on"
+          ],
+          "answer_index": 2,
+          "answer_text": "send for",
+          "answer_sentence": "The doctor was ill, so they had to send for another one."
+        },
+        {
+          "number": 7,
+          "question": "The boss was angry and ______ the lazy worker.",
+          "options": [
+            "sent up",
+            "sent away",
+            "sent for",
+            "sent off"
+          ],
+          "answer_index": 1,
+          "answer_text": "sent away",
+          "answer_sentence": "The boss was angry and sent away the lazy worker."
+        },
+        {
+          "number": 8,
+          "question": "China ______ a new satellite last year.",
+          "options": [
+            "sent up",
+            "sent away",
+            "sent for",
+            "sent back"
+          ],
+          "answer_index": 0,
+          "answer_text": "sent up",
+          "answer_sentence": "China sent up a new satellite last year."
+        },
+        {
+          "number": 9,
+          "question": "Please ______ a taxi. We are late.",
+          "options": [
+            "send up",
+            "send away",
+            "send for",
+            "send to"
+          ],
+          "answer_index": 2,
+          "answer_text": "send for",
+          "answer_sentence": "Please send for a taxi. We are late."
+        },
+        {
+          "number": 10,
+          "question": "The old man was very sick, so his family ______ a doctor at once.",
+          "options": [
+            "sent up",
+            "sent away",
+            "sent for",
+            "sent back"
+          ],
+          "answer_index": 2,
+          "answer_text": "sent for",
+          "answer_sentence": "The old man was very sick, so his family sent for a doctor at once."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 31,
+          "question": "The family had to (send for / send away) a doctor at once.",
+          "choices": [
+            "send for",
+            "send away"
+          ],
+          "answer_index": 0,
+          "answer_text": "send for",
+          "answer_sentence": "The family had to send for a doctor at once."
+        },
+        {
+          "number": 32,
+          "question": "The boss (sent away / sent up) the careless worker.",
+          "choices": [
+            "sent away",
+            "sent up"
+          ],
+          "answer_index": 0,
+          "answer_text": "sent away",
+          "answer_sentence": "The boss sent away the careless worker."
+        },
+        {
+          "number": 33,
+          "question": "Our country (sent up / sent for) another satellite last year.",
+          "choices": [
+            "sent up",
+            "sent for"
+          ],
+          "answer_index": 0,
+          "answer_text": "sent up",
+          "answer_sentence": "Our country sent up another satellite last year."
+        },
+        {
+          "number": 34,
+          "question": "Please (send for / send away) a bus. We need to leave now.",
+          "choices": [
+            "send for",
+            "send away"
+          ],
+          "answer_index": 0,
+          "answer_text": "send for",
+          "answer_sentence": "Please send for a bus. We need to leave now."
+        },
+        {
+          "number": 35,
+          "question": "They (sent for / sent up) the police when the accident happened.",
+          "choices": [
+            "sent for",
+            "sent up"
+          ],
+          "answer_index": 0,
+          "answer_text": "sent for",
+          "answer_sentence": "They sent for the police when the accident happened."
+        }
+      ]
+    },
+    {
+      "point_number": 98,
+      "title": "thanks for / thanks to",
+      "mcq": [
+        {
+          "number": 11,
+          "question": "______ your help, I can finish the work on time.",
+          "options": [
+            "Thanks for",
+            "Thanks to",
+            "Thank for",
+            "Thank to"
+          ],
+          "answer_index": 1,
+          "answer_text": "Thanks to",
+          "answer_sentence": "Thanks to your help, I can finish the work on time."
+        },
+        {
+          "number": 12,
+          "question": "______ helping me carry the heavy box.",
+          "options": [
+            "Thanks to",
+            "Thanks for",
+            "Thank to",
+            "Thank for"
+          ],
+          "answer_index": 1,
+          "answer_text": "Thanks for",
+          "answer_sentence": "Thanks for helping me carry the heavy box."
+        },
+        {
+          "number": 13,
+          "question": "______ the map, we found the zoo easily.",
+          "options": [
+            "Thanks for",
+            "Thanks to",
+            "Thank for",
+            "Thank with"
+          ],
+          "answer_index": 1,
+          "answer_text": "Thanks to",
+          "answer_sentence": "Thanks to the map, we found the zoo easily."
+        },
+        {
+          "number": 14,
+          "question": "______ your nice gift.",
+          "options": [
+            "Thanks for",
+            "Thanks to",
+            "Thank of",
+            "Thank from"
+          ],
+          "answer_index": 0,
+          "answer_text": "Thanks for",
+          "answer_sentence": "Thanks for your nice gift."
+        },
+        {
+          "number": 15,
+          "question": "______ the teacher, we learned the news early.",
+          "options": [
+            "Thanks for",
+            "Thanks to",
+            "Thank for",
+            "Thank at"
+          ],
+          "answer_index": 1,
+          "answer_text": "Thanks to",
+          "answer_sentence": "Thanks to the teacher, we learned the news early."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 36,
+          "question": "(Thanks to / Thanks for) the rain, the trees are greener now.",
+          "choices": [
+            "Thanks to",
+            "Thanks for"
+          ],
+          "answer_index": 0,
+          "answer_text": "Thanks to",
+          "answer_sentence": "Thanks to the rain, the trees are greener now."
+        },
+        {
+          "number": 37,
+          "question": "(Thanks for / Thanks to) helping me with my math.",
+          "choices": [
+            "Thanks for",
+            "Thanks to"
+          ],
+          "answer_index": 0,
+          "answer_text": "Thanks for",
+          "answer_sentence": "Thanks for helping me with my math."
+        },
+        {
+          "number": 38,
+          "question": "(Thanks to / Thanks for) your map, we got there in time.",
+          "choices": [
+            "Thanks to",
+            "Thanks for"
+          ],
+          "answer_index": 0,
+          "answer_text": "Thanks to",
+          "answer_sentence": "Thanks to your map, we got there in time."
+        },
+        {
+          "number": 39,
+          "question": "(Thanks for / Thanks to) your letter.",
+          "choices": [
+            "Thanks for",
+            "Thanks to"
+          ],
+          "answer_index": 0,
+          "answer_text": "Thanks for",
+          "answer_sentence": "Thanks for your letter."
+        },
+        {
+          "number": 40,
+          "question": "(Thanks to / Thanks for) the doctor, the boy is fine now.",
+          "choices": [
+            "Thanks to",
+            "Thanks for"
+          ],
+          "answer_index": 0,
+          "answer_text": "Thanks to",
+          "answer_sentence": "Thanks to the doctor, the boy is fine now."
+        }
+      ]
+    },
+    {
+      "point_number": 99,
+      "title": "steal / rob",
+      "mcq": [
+        {
+          "number": 16,
+          "question": "Someone ______ my bike yesterday.",
+          "options": [
+            "robbed",
+            "stole",
+            "took",
+            "borrowed"
+          ],
+          "answer_index": 1,
+          "answer_text": "stole",
+          "answer_sentence": "Someone stole my bike yesterday."
+        },
+        {
+          "number": 17,
+          "question": "The man ______ the old woman of her bag.",
+          "options": [
+            "stole",
+            "robbed",
+            "took",
+            "borrowed"
+          ],
+          "answer_index": 1,
+          "answer_text": "robbed",
+          "answer_sentence": "The man robbed the old woman of her bag."
+        },
+        {
+          "number": 18,
+          "question": "A thief ______ some money from the shop.",
+          "options": [
+            "robbed",
+            "stole",
+            "lent",
+            "brought"
+          ],
+          "answer_index": 1,
+          "answer_text": "stole",
+          "answer_sentence": "A thief stole some money from the shop."
+        },
+        {
+          "number": 19,
+          "question": "The bad man tried to ______ the bank.",
+          "options": [
+            "steal",
+            "rob",
+            "take",
+            "borrow"
+          ],
+          "answer_index": 1,
+          "answer_text": "rob",
+          "answer_sentence": "The bad man tried to rob the bank."
+        },
+        {
+          "number": 20,
+          "question": "They ______ my watch from my desk.",
+          "options": [
+            "robbed",
+            "stole",
+            "borrowed",
+            "gave"
+          ],
+          "answer_index": 1,
+          "answer_text": "stole",
+          "answer_sentence": "They stole my watch from my desk."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 41,
+          "question": "The thief tried to (steal / rob) my bike.",
+          "choices": [
+            "steal",
+            "rob"
+          ],
+          "answer_index": 0,
+          "answer_text": "steal",
+          "answer_sentence": "The thief tried to steal my bike."
+        },
+        {
+          "number": 42,
+          "question": "The man wanted to (rob / steal) the bank.",
+          "choices": [
+            "rob",
+            "steal"
+          ],
+          "answer_index": 0,
+          "answer_text": "rob",
+          "answer_sentence": "The man wanted to rob the bank."
+        },
+        {
+          "number": 43,
+          "question": "Someone (stole / robbed) my phone from my bag.",
+          "choices": [
+            "stole",
+            "robbed"
+          ],
+          "answer_index": 0,
+          "answer_text": "stole",
+          "answer_sentence": "Someone stole my phone from my bag."
+        },
+        {
+          "number": 44,
+          "question": "The bad man (robbed / stole) the old woman of her money.",
+          "choices": [
+            "robbed",
+            "stole"
+          ],
+          "answer_index": 0,
+          "answer_text": "robbed",
+          "answer_sentence": "The bad man robbed the old woman of her money."
+        },
+        {
+          "number": 45,
+          "question": "A thief (stole / robbed) some money from the shop.",
+          "choices": [
+            "stole",
+            "robbed"
+          ],
+          "answer_index": 0,
+          "answer_text": "stole",
+          "answer_sentence": "A thief stole some money from the shop."
+        }
+      ]
+    },
+    {
+      "point_number": 100,
+      "title": "listen / hear / sound",
+      "mcq": [
+        {
+          "number": 21,
+          "question": "This song ______ beautiful.",
+          "options": [
+            "listens",
+            "hears",
+            "sounds",
+            "soundly"
+          ],
+          "answer_index": 2,
+          "answer_text": "sounds",
+          "answer_sentence": "This song sounds beautiful."
+        },
+        {
+          "number": 22,
+          "question": "Please ______ to the teacher carefully.",
+          "options": [
+            "hear",
+            "listen",
+            "sound",
+            "listened"
+          ],
+          "answer_index": 1,
+          "answer_text": "listen",
+          "answer_sentence": "Please listen to the teacher carefully."
+        },
+        {
+          "number": 23,
+          "question": "I can ______ someone singing in the room.",
+          "options": [
+            "listen",
+            "sound",
+            "hear",
+            "hearing"
+          ],
+          "answer_index": 2,
+          "answer_text": "hear",
+          "answer_sentence": "I can hear someone singing in the room."
+        },
+        {
+          "number": 24,
+          "question": "That idea ______ great to me.",
+          "options": [
+            "listens",
+            "hears",
+            "sounds",
+            "hears to"
+          ],
+          "answer_index": 2,
+          "answer_text": "sounds",
+          "answer_sentence": "That idea sounds great to me."
+        },
+        {
+          "number": 25,
+          "question": "Can you ______ me clearly?",
+          "options": [
+            "listen",
+            "hear",
+            "sound",
+            "hearing"
+          ],
+          "answer_index": 1,
+          "answer_text": "hear",
+          "answer_sentence": "Can you hear me clearly?"
+        }
+      ],
+      "either_or": [
+        {
+          "number": 46,
+          "question": "Please (listen / hear) to the radio.",
+          "choices": [
+            "listen",
+            "hear"
+          ],
+          "answer_index": 0,
+          "answer_text": "listen",
+          "answer_sentence": "Please listen to the radio."
+        },
+        {
+          "number": 47,
+          "question": "I can (hear / listen) the birds in the tree.",
+          "choices": [
+            "hear",
+            "listen"
+          ],
+          "answer_index": 0,
+          "answer_text": "hear",
+          "answer_sentence": "I can hear the birds in the tree."
+        },
+        {
+          "number": 48,
+          "question": "Your idea (sounds / listens) very good.",
+          "choices": [
+            "sounds",
+            "listens"
+          ],
+          "answer_index": 0,
+          "answer_text": "sounds",
+          "answer_sentence": "Your idea sounds very good."
+        },
+        {
+          "number": 49,
+          "question": "Can you (hear / listen) me at the back?",
+          "choices": [
+            "hear",
+            "listen"
+          ],
+          "answer_index": 0,
+          "answer_text": "hear",
+          "answer_sentence": "Can you hear me at the back?"
+        },
+        {
+          "number": 50,
+          "question": "The music (sounds / hears) wonderful.",
+          "choices": [
+            "sounds",
+            "hears"
+          ],
+          "answer_index": 0,
+          "answer_text": "sounds",
+          "answer_sentence": "The music sounds wonderful."
+        }
+      ]
+    }
+  ]
+}

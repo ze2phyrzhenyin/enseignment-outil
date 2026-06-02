@@ -1,0 +1,1937 @@
+{
+  "schema_version": "1.0",
+  "title": "英语基础语法测试卷（第六套）",
+  "set_label": "第六套",
+  "rendering": {
+    "fontsize": "11pt",
+    "geometry": "margin=1.65cm",
+    "linestretch": 1.28,
+    "option_layout": "two_per_line"
+  },
+  "generation_rules": {
+    "mcq_option_order": "fixed_within_knowledge_point",
+    "notes": "Keep option ordering stable within each knowledge point; do not rotate correct-answer positions just for variation."
+  },
+  "knowledge_points": [
+    {
+      "point_number": 68,
+      "title": "be asleep / fall asleep / go to sleep / go to bed",
+      "mcq": [
+        {
+          "number": 1,
+          "question": "My little sister usually ______ at nine o'clock.",
+          "options": [
+            "is asleep",
+            "goes to bed",
+            "fell asleep",
+            "sleeps"
+          ],
+          "answer_index": 1,
+          "answer_text": "goes to bed",
+          "answer_sentence": "My little sister usually goes to bed at nine o'clock."
+        },
+        {
+          "number": 2,
+          "question": "The baby was very tired and soon ______ in her mother's arms.",
+          "options": [
+            "fell asleep",
+            "went to bed",
+            "was asleep",
+            "slept"
+          ],
+          "answer_index": 0,
+          "answer_text": "fell asleep",
+          "answer_sentence": "The baby was very tired and soon fell asleep in her mother's arms."
+        },
+        {
+          "number": 3,
+          "question": "Be quiet. Grandpa is ______ in the chair.",
+          "options": [
+            "going to bed",
+            "falling asleep",
+            "asleep",
+            "sleeping to"
+          ],
+          "answer_index": 2,
+          "answer_text": "asleep",
+          "answer_sentence": "Be quiet. Grandpa is asleep in the chair."
+        },
+        {
+          "number": 4,
+          "question": "I am very tired. I want to ______ early tonight.",
+          "options": [
+            "be asleep",
+            "go to sleep",
+            "fall asleep",
+            "asleep"
+          ],
+          "answer_index": 1,
+          "answer_text": "go to sleep",
+          "answer_sentence": "I am very tired. I want to go to sleep early tonight."
+        },
+        {
+          "number": 5,
+          "question": "He didn't ______ until after eleven, so he got up late.",
+          "options": [
+            "go to bed",
+            "be asleep",
+            "is asleep",
+            "asleep"
+          ],
+          "answer_index": 0,
+          "answer_text": "go to bed",
+          "answer_sentence": "He didn't go to bed until after eleven, so he got up late."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 76,
+          "question": "I usually (go to bed / am asleep) at about ten.",
+          "choices": [
+            "go to bed",
+            "am asleep"
+          ],
+          "answer_index": 0,
+          "answer_text": "go to bed",
+          "answer_sentence": "I usually go to bed at about ten."
+        },
+        {
+          "number": 77,
+          "question": "The child was tired and soon (fell asleep / was asleep).",
+          "choices": [
+            "fell asleep",
+            "was asleep"
+          ],
+          "answer_index": 0,
+          "answer_text": "fell asleep",
+          "answer_sentence": "The child was tired and soon fell asleep."
+        },
+        {
+          "number": 78,
+          "question": "Please be quiet. The dog is (asleep / going to bed).",
+          "choices": [
+            "asleep",
+            "going to bed"
+          ],
+          "answer_index": 0,
+          "answer_text": "asleep",
+          "answer_sentence": "Please be quiet. The dog is asleep."
+        },
+        {
+          "number": 79,
+          "question": "I listened to soft music and soon (went to sleep / was asleep).",
+          "choices": [
+            "went to sleep",
+            "was asleep"
+          ],
+          "answer_index": 0,
+          "answer_text": "went to sleep",
+          "answer_sentence": "I listened to soft music and soon went to sleep."
+        },
+        {
+          "number": 80,
+          "question": "Dad didn't (go to bed / fall asleep) until midnight.",
+          "choices": [
+            "go to bed",
+            "fall asleep"
+          ],
+          "answer_index": 0,
+          "answer_text": "go to bed",
+          "answer_sentence": "Dad didn't go to bed until midnight."
+        }
+      ]
+    },
+    {
+      "point_number": 69,
+      "title": "pardon / sorry / excuse me",
+      "mcq": [
+        {
+          "number": 6,
+          "question": "\"______? I can't hear you clearly.\"",
+          "options": [
+            "Sorry",
+            "Excuse me",
+            "Pardon",
+            "Thanks"
+          ],
+          "answer_index": 2,
+          "answer_text": "Pardon",
+          "answer_sentence": "\"Pardon? I can't hear you clearly.\""
+        },
+        {
+          "number": 7,
+          "question": "\"______ for being late,\" said the boy.",
+          "options": [
+            "Pardon",
+            "Sorry",
+            "Excuse me",
+            "Hello"
+          ],
+          "answer_index": 1,
+          "answer_text": "Sorry",
+          "answer_sentence": "\"Sorry for being late,\" said the boy."
+        },
+        {
+          "number": 8,
+          "question": "\"______, could you tell me the way to the library?\"",
+          "options": [
+            "Sorry",
+            "Pardon",
+            "Excuse me",
+            "Fine"
+          ],
+          "answer_index": 2,
+          "answer_text": "Excuse me",
+          "answer_sentence": "\"Excuse me, could you tell me the way to the library?\""
+        },
+        {
+          "number": 9,
+          "question": "I beg your ______ for making so much noise.",
+          "options": [
+            "sorry",
+            "excuse me",
+            "pardon",
+            "excuse"
+          ],
+          "answer_index": 2,
+          "answer_text": "pardon",
+          "answer_sentence": "I beg your pardon for making so much noise."
+        },
+        {
+          "number": 10,
+          "question": "\"______, Sir. May I ask you a question?\"",
+          "options": [
+            "Excuse me",
+            "Sorry",
+            "Pardon",
+            "Goodbye"
+          ],
+          "answer_index": 0,
+          "answer_text": "Excuse me",
+          "answer_sentence": "\"Excuse me, Sir. May I ask you a question?\""
+        }
+      ],
+      "either_or": [
+        {
+          "number": 81,
+          "question": "(Sorry / Pardon), I'm late for class.",
+          "choices": [
+            "Sorry",
+            "Pardon"
+          ],
+          "answer_index": 0,
+          "answer_text": "Sorry",
+          "answer_sentence": "Sorry, I'm late for class."
+        },
+        {
+          "number": 82,
+          "question": "(Pardon / Excuse me)? Could you say that again?",
+          "choices": [
+            "Pardon",
+            "Excuse me"
+          ],
+          "answer_index": 0,
+          "answer_text": "Pardon",
+          "answer_sentence": "Pardon? Could you say that again?"
+        },
+        {
+          "number": 83,
+          "question": "(Excuse me / Sorry), where is the bank?",
+          "choices": [
+            "Excuse me",
+            "Sorry"
+          ],
+          "answer_index": 0,
+          "answer_text": "Excuse me",
+          "answer_sentence": "Excuse me, where is the bank?"
+        },
+        {
+          "number": 84,
+          "question": "I beg your (pardon / sorry), Mr. Brown.",
+          "choices": [
+            "pardon",
+            "sorry"
+          ],
+          "answer_index": 0,
+          "answer_text": "pardon",
+          "answer_sentence": "I beg your pardon, Mr. Brown."
+        },
+        {
+          "number": 85,
+          "question": "(Excuse me / Pardon), may I use your phone?",
+          "choices": [
+            "Excuse me",
+            "Pardon"
+          ],
+          "answer_index": 0,
+          "answer_text": "Excuse me",
+          "answer_sentence": "Excuse me, may I use your phone?"
+        }
+      ]
+    },
+    {
+      "point_number": 70,
+      "title": "spend / take / pay / cost",
+      "mcq": [
+        {
+          "number": 11,
+          "question": "It ______ me half an hour to walk to school every day.",
+          "options": [
+            "spends",
+            "costs",
+            "takes",
+            "pays"
+          ],
+          "answer_index": 2,
+          "answer_text": "takes",
+          "answer_sentence": "It takes me half an hour to walk to school every day."
+        },
+        {
+          "number": 12,
+          "question": "My father ______ fifty yuan for this book yesterday.",
+          "options": [
+            "spent",
+            "paid",
+            "took",
+            "cost"
+          ],
+          "answer_index": 1,
+          "answer_text": "paid",
+          "answer_sentence": "My father paid fifty yuan for this book yesterday."
+        },
+        {
+          "number": 13,
+          "question": "The new bike ______ me 600 yuan.",
+          "options": [
+            "spent",
+            "took",
+            "paid",
+            "cost"
+          ],
+          "answer_index": 3,
+          "answer_text": "cost",
+          "answer_sentence": "The new bike cost me 600 yuan."
+        },
+        {
+          "number": 14,
+          "question": "She often ______ two hours on her homework in the evening.",
+          "options": [
+            "spends",
+            "takes",
+            "pays",
+            "costs"
+          ],
+          "answer_index": 0,
+          "answer_text": "spends",
+          "answer_sentence": "She often spends two hours on her homework in the evening."
+        },
+        {
+          "number": 15,
+          "question": "How long does it ______ you to finish the work?",
+          "options": [
+            "spend",
+            "pay",
+            "take",
+            "cost"
+          ],
+          "answer_index": 2,
+          "answer_text": "take",
+          "answer_sentence": "How long does it take you to finish the work?"
+        }
+      ],
+      "either_or": [
+        {
+          "number": 86,
+          "question": "It (takes / spends) me twenty minutes to get home.",
+          "choices": [
+            "takes",
+            "spends"
+          ],
+          "answer_index": 0,
+          "answer_text": "takes",
+          "answer_sentence": "It takes me twenty minutes to get home."
+        },
+        {
+          "number": 87,
+          "question": "I (spent / paid) fifty yuan on the bag yesterday.",
+          "choices": [
+            "spent",
+            "paid"
+          ],
+          "answer_index": 0,
+          "answer_text": "spent",
+          "answer_sentence": "I spent fifty yuan on the bag yesterday."
+        },
+        {
+          "number": 88,
+          "question": "The new coat (cost / paid) her 200 yuan.",
+          "choices": [
+            "cost",
+            "paid"
+          ],
+          "answer_index": 0,
+          "answer_text": "cost",
+          "answer_sentence": "The new coat cost her 200 yuan."
+        },
+        {
+          "number": 89,
+          "question": "My sister often (spends / takes) a lot of time reading.",
+          "choices": [
+            "spends",
+            "takes"
+          ],
+          "answer_index": 0,
+          "answer_text": "spends",
+          "answer_sentence": "My sister often spends a lot of time reading."
+        },
+        {
+          "number": 90,
+          "question": "How long does it (take / cost) you to do your homework?",
+          "choices": [
+            "take",
+            "cost"
+          ],
+          "answer_index": 0,
+          "answer_text": "take",
+          "answer_sentence": "How long does it take you to do your homework?"
+        }
+      ]
+    },
+    {
+      "point_number": 71,
+      "title": "interest / interested / interesting",
+      "mcq": [
+        {
+          "number": 16,
+          "question": "The children are very ______ in this ______ game.",
+          "options": [
+            "interesting interested",
+            "interested interesting",
+            "interest interesting",
+            "interested interest"
+          ],
+          "answer_index": 1,
+          "answer_text": "interested interesting",
+          "answer_sentence": "The children are very interested in this interesting game."
+        },
+        {
+          "number": 17,
+          "question": "I have no ______ in playing computer games.",
+          "options": [
+            "interesting",
+            "interested",
+            "interest",
+            "interests"
+          ],
+          "answer_index": 2,
+          "answer_text": "interest",
+          "answer_sentence": "I have no interest in playing computer games."
+        },
+        {
+          "number": 18,
+          "question": "This story is so ______ that everyone likes it.",
+          "options": [
+            "interested",
+            "interest",
+            "interesting",
+            "interests"
+          ],
+          "answer_index": 2,
+          "answer_text": "interesting",
+          "answer_sentence": "This story is so interesting that everyone likes it."
+        },
+        {
+          "number": 19,
+          "question": "He is ______ in visiting old places of ______.",
+          "options": [
+            "interesting interested",
+            "interested interest",
+            "interest interesting",
+            "interested interested"
+          ],
+          "answer_index": 1,
+          "answer_text": "interested interest",
+          "answer_sentence": "He is interested in visiting old places of interest."
+        },
+        {
+          "number": 20,
+          "question": "The teacher told us an ______ story yesterday.",
+          "options": [
+            "interested",
+            "interest",
+            "interesting",
+            "interests"
+          ],
+          "answer_index": 2,
+          "answer_text": "interesting",
+          "answer_sentence": "The teacher told us an interesting story yesterday."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 91,
+          "question": "Are you (interested / interesting) in science?",
+          "choices": [
+            "interested",
+            "interesting"
+          ],
+          "answer_index": 0,
+          "answer_text": "interested",
+          "answer_sentence": "Are you interested in science?"
+        },
+        {
+          "number": 92,
+          "question": "This book is very (interesting / interested).",
+          "choices": [
+            "interesting",
+            "interested"
+          ],
+          "answer_index": 0,
+          "answer_text": "interesting",
+          "answer_sentence": "This book is very interesting."
+        },
+        {
+          "number": 93,
+          "question": "He has no (interest / interested) in fishing.",
+          "choices": [
+            "interest",
+            "interested"
+          ],
+          "answer_index": 0,
+          "answer_text": "interest",
+          "answer_sentence": "He has no interest in fishing."
+        },
+        {
+          "number": 94,
+          "question": "We visited many places of (interest / interesting).",
+          "choices": [
+            "interest",
+            "interesting"
+          ],
+          "answer_index": 0,
+          "answer_text": "interest",
+          "answer_sentence": "We visited many places of interest."
+        },
+        {
+          "number": 95,
+          "question": "The film was so (interesting / interested) that everyone enjoyed it.",
+          "choices": [
+            "interesting",
+            "interested"
+          ],
+          "answer_index": 0,
+          "answer_text": "interesting",
+          "answer_sentence": "The film was so interesting that everyone enjoyed it."
+        }
+      ]
+    },
+    {
+      "point_number": 72,
+      "title": "sleepy / sleep / asleep",
+      "mcq": [
+        {
+          "number": 21,
+          "question": "I was very ______ in class because I went to bed too late.",
+          "options": [
+            "asleep",
+            "sleepy",
+            "sleep",
+            "sleeping"
+          ],
+          "answer_index": 1,
+          "answer_text": "sleepy",
+          "answer_sentence": "I was very sleepy in class because I went to bed too late."
+        },
+        {
+          "number": 22,
+          "question": "The baby is ______ now. Don't wake him up.",
+          "options": [
+            "sleep",
+            "sleepy",
+            "asleep",
+            "sleepingly"
+          ],
+          "answer_index": 2,
+          "answer_text": "asleep",
+          "answer_sentence": "The baby is asleep now. Don't wake him up."
+        },
+        {
+          "number": 23,
+          "question": "I couldn't ______ well because of the noise outside.",
+          "options": [
+            "asleep",
+            "sleepy",
+            "sleep",
+            "sleeping"
+          ],
+          "answer_index": 2,
+          "answer_text": "sleep",
+          "answer_sentence": "I couldn't sleep well because of the noise outside."
+        },
+        {
+          "number": 24,
+          "question": "He fell ______ during the movie.",
+          "options": [
+            "sleep",
+            "sleepy",
+            "asleep",
+            "sleeping"
+          ],
+          "answer_index": 2,
+          "answer_text": "asleep",
+          "answer_sentence": "He fell asleep during the movie."
+        },
+        {
+          "number": 25,
+          "question": "After lunch, I often feel a little ______.",
+          "options": [
+            "sleep",
+            "asleep",
+            "sleepy",
+            "slept"
+          ],
+          "answer_index": 2,
+          "answer_text": "sleepy",
+          "answer_sentence": "After lunch, I often feel a little sleepy."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 96,
+          "question": "I was very (sleepy / asleep) in the afternoon class.",
+          "choices": [
+            "sleepy",
+            "asleep"
+          ],
+          "answer_index": 0,
+          "answer_text": "sleepy",
+          "answer_sentence": "I was very sleepy in the afternoon class."
+        },
+        {
+          "number": 97,
+          "question": "The baby is (sleep / asleep) now.",
+          "choices": [
+            "sleep",
+            "asleep"
+          ],
+          "answer_index": 1,
+          "answer_text": "asleep",
+          "answer_sentence": "The baby is asleep now."
+        },
+        {
+          "number": 98,
+          "question": "I couldn't (sleep / sleepy) well last night.",
+          "choices": [
+            "sleep",
+            "sleepy"
+          ],
+          "answer_index": 0,
+          "answer_text": "sleep",
+          "answer_sentence": "I couldn't sleep well last night."
+        },
+        {
+          "number": 99,
+          "question": "He fell (asleep / sleepy) on the sofa.",
+          "choices": [
+            "asleep",
+            "sleepy"
+          ],
+          "answer_index": 0,
+          "answer_text": "asleep",
+          "answer_sentence": "He fell asleep on the sofa."
+        },
+        {
+          "number": 100,
+          "question": "She felt (sleepy / sleep) after lunch.",
+          "choices": [
+            "sleepy",
+            "sleep"
+          ],
+          "answer_index": 0,
+          "answer_text": "sleepy",
+          "answer_sentence": "She felt sleepy after lunch."
+        }
+      ]
+    },
+    {
+      "point_number": 73,
+      "title": "as / like",
+      "mcq": [
+        {
+          "number": 26,
+          "question": "Basketball is as popular ______ football in our school.",
+          "options": [
+            "like",
+            "as",
+            "for",
+            "to"
+          ],
+          "answer_index": 1,
+          "answer_text": "as",
+          "answer_sentence": "Basketball is as popular as football in our school."
+        },
+        {
+          "number": 27,
+          "question": "Please do ______ I told you.",
+          "options": [
+            "like",
+            "as",
+            "than",
+            "with"
+          ],
+          "answer_index": 1,
+          "answer_text": "as",
+          "answer_sentence": "Please do as I told you."
+        },
+        {
+          "number": 28,
+          "question": "The girl looks ______ her mother.",
+          "options": [
+            "as",
+            "like",
+            "to",
+            "at"
+          ],
+          "answer_index": 1,
+          "answer_text": "like",
+          "answer_sentence": "The girl looks like her mother."
+        },
+        {
+          "number": 29,
+          "question": "You should do it ______ this.",
+          "options": [
+            "as",
+            "like",
+            "from",
+            "at"
+          ],
+          "answer_index": 1,
+          "answer_text": "like",
+          "answer_sentence": "You should do it like this."
+        },
+        {
+          "number": 30,
+          "question": "This box is not so heavy ______ that one.",
+          "options": [
+            "like",
+            "than",
+            "as",
+            "from"
+          ],
+          "answer_index": 2,
+          "answer_text": "as",
+          "answer_sentence": "This box is not so heavy as that one."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 101,
+          "question": "Your bag looks (as / like) mine.",
+          "choices": [
+            "as",
+            "like"
+          ],
+          "answer_index": 1,
+          "answer_text": "like",
+          "answer_sentence": "Your bag looks like mine."
+        },
+        {
+          "number": 102,
+          "question": "Please do (as / like) I say.",
+          "choices": [
+            "as",
+            "like"
+          ],
+          "answer_index": 0,
+          "answer_text": "as",
+          "answer_sentence": "Please do as I say."
+        },
+        {
+          "number": 103,
+          "question": "English is not so easy (as / like) you think.",
+          "choices": [
+            "as",
+            "like"
+          ],
+          "answer_index": 0,
+          "answer_text": "as",
+          "answer_sentence": "English is not so easy as you think."
+        },
+        {
+          "number": 104,
+          "question": "You can draw a cat (as / like) this.",
+          "choices": [
+            "as",
+            "like"
+          ],
+          "answer_index": 1,
+          "answer_text": "like",
+          "answer_sentence": "You can draw a cat like this."
+        },
+        {
+          "number": 105,
+          "question": "He works (as / like) hard as his brother.",
+          "choices": [
+            "as",
+            "like"
+          ],
+          "answer_index": 0,
+          "answer_text": "as",
+          "answer_sentence": "He works as hard as his brother."
+        }
+      ]
+    },
+    {
+      "point_number": 74,
+      "title": "fall / drop",
+      "mcq": [
+        {
+          "number": 31,
+          "question": "Be careful not to ______ the cup.",
+          "options": [
+            "fall",
+            "drop",
+            "fell",
+            "falling"
+          ],
+          "answer_index": 1,
+          "answer_text": "drop",
+          "answer_sentence": "Be careful not to drop the cup."
+        },
+        {
+          "number": 32,
+          "question": "The little boy ______ from the bike and cried.",
+          "options": [
+            "dropped",
+            "fell",
+            "put",
+            "carried"
+          ],
+          "answer_index": 1,
+          "answer_text": "fell",
+          "answer_sentence": "The little boy fell from the bike and cried."
+        },
+        {
+          "number": 33,
+          "question": "She ______ her pen on the floor just now.",
+          "options": [
+            "fell",
+            "drop",
+            "dropped",
+            "falling"
+          ],
+          "answer_index": 2,
+          "answer_text": "dropped",
+          "answer_sentence": "She dropped her pen on the floor just now."
+        },
+        {
+          "number": 34,
+          "question": "Leaves ______ from the trees in autumn.",
+          "options": [
+            "droped",
+            "dropped",
+            "fall",
+            "put"
+          ],
+          "answer_index": 2,
+          "answer_text": "fall",
+          "answer_sentence": "Leaves fall from the trees in autumn."
+        },
+        {
+          "number": 35,
+          "question": "The glass ______ out of his hand.",
+          "options": [
+            "fell",
+            "dropped it",
+            "was drop",
+            "is falling downed"
+          ],
+          "answer_index": 0,
+          "answer_text": "fell",
+          "answer_sentence": "The glass fell out of his hand."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 106,
+          "question": "Be careful not to (fall / drop) the glass.",
+          "choices": [
+            "fall",
+            "drop"
+          ],
+          "answer_index": 1,
+          "answer_text": "drop",
+          "answer_sentence": "Be careful not to drop the glass."
+        },
+        {
+          "number": 107,
+          "question": "The leaves (fall / drop) from the trees in autumn.",
+          "choices": [
+            "fall",
+            "drop"
+          ],
+          "answer_index": 0,
+          "answer_text": "fall",
+          "answer_sentence": "The leaves fall from the trees in autumn."
+        },
+        {
+          "number": 108,
+          "question": "She (fell / dropped) her ruler on the floor.",
+          "choices": [
+            "fell",
+            "dropped"
+          ],
+          "answer_index": 1,
+          "answer_text": "dropped",
+          "answer_sentence": "She dropped her ruler on the floor."
+        },
+        {
+          "number": 109,
+          "question": "The boy (fell / dropped) off the bike yesterday.",
+          "choices": [
+            "fell",
+            "dropped"
+          ],
+          "answer_index": 0,
+          "answer_text": "fell",
+          "answer_sentence": "The boy fell off the bike yesterday."
+        },
+        {
+          "number": 110,
+          "question": "Don't (fall / drop) your books in the water.",
+          "choices": [
+            "fall",
+            "drop"
+          ],
+          "answer_index": 1,
+          "answer_text": "drop",
+          "answer_sentence": "Don't drop your books in the water."
+        }
+      ]
+    },
+    {
+      "point_number": 75,
+      "title": "miss / lose",
+      "mcq": [
+        {
+          "number": 36,
+          "question": "I ______ my grandparents very much when I am away from home.",
+          "options": [
+            "lose",
+            "miss",
+            "find",
+            "pass"
+          ],
+          "answer_index": 1,
+          "answer_text": "miss",
+          "answer_sentence": "I miss my grandparents very much when I am away from home."
+        },
+        {
+          "number": 37,
+          "question": "She was late because she ______ the early bus.",
+          "options": [
+            "missed",
+            "lost",
+            "found",
+            "caught"
+          ],
+          "answer_index": 0,
+          "answer_text": "missed",
+          "answer_sentence": "She was late because she missed the early bus."
+        },
+        {
+          "number": 38,
+          "question": "Tom can't find his schoolbag. He may ______ it.",
+          "options": [
+            "miss",
+            "lose",
+            "have lost",
+            "missed"
+          ],
+          "answer_index": 2,
+          "answer_text": "have lost",
+          "answer_sentence": "Tom can't find his schoolbag. He may have lost it."
+        },
+        {
+          "number": 39,
+          "question": "We were sad because our team ______ the game.",
+          "options": [
+            "missed",
+            "lost",
+            "passed",
+            "found"
+          ],
+          "answer_index": 1,
+          "answer_text": "lost",
+          "answer_sentence": "We were sad because our team lost the game."
+        },
+        {
+          "number": 40,
+          "question": "I'll ______ you all if I move to another city.",
+          "options": [
+            "lose",
+            "miss",
+            "lost",
+            "missing"
+          ],
+          "answer_index": 1,
+          "answer_text": "miss",
+          "answer_sentence": "I'll miss you all if I move to another city."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 111,
+          "question": "We all (miss / lose) our English teacher very much.",
+          "choices": [
+            "miss",
+            "lose"
+          ],
+          "answer_index": 0,
+          "answer_text": "miss",
+          "answer_sentence": "We all miss our English teacher very much."
+        },
+        {
+          "number": 112,
+          "question": "He got up late and (missed / lost) the bus.",
+          "choices": [
+            "missed",
+            "lost"
+          ],
+          "answer_index": 0,
+          "answer_text": "missed",
+          "answer_sentence": "He got up late and missed the bus."
+        },
+        {
+          "number": 113,
+          "question": "I can't find my watch. I may have (missed / lost) it.",
+          "choices": [
+            "missed",
+            "lost"
+          ],
+          "answer_index": 1,
+          "answer_text": "lost",
+          "answer_sentence": "I can't find my watch. I may have lost it."
+        },
+        {
+          "number": 114,
+          "question": "Our team (missed / lost) the football game.",
+          "choices": [
+            "missed",
+            "lost"
+          ],
+          "answer_index": 1,
+          "answer_text": "lost",
+          "answer_sentence": "Our team lost the football game."
+        },
+        {
+          "number": 115,
+          "question": "She will (miss / lose) her friends when she leaves.",
+          "choices": [
+            "miss",
+            "lose"
+          ],
+          "answer_index": 0,
+          "answer_text": "miss",
+          "answer_sentence": "She will miss her friends when she leaves."
+        }
+      ]
+    },
+    {
+      "point_number": 76,
+      "title": "much too / too much / too many",
+      "mcq": [
+        {
+          "number": 41,
+          "question": "There are ______ people in the small room.",
+          "options": [
+            "much too",
+            "too many",
+            "too much",
+            "many too"
+          ],
+          "answer_index": 1,
+          "answer_text": "too many",
+          "answer_sentence": "There are too many people in the small room."
+        },
+        {
+          "number": 42,
+          "question": "The soup is ______ hot. I can't drink it now.",
+          "options": [
+            "too much",
+            "too many",
+            "much too",
+            "many too"
+          ],
+          "answer_index": 2,
+          "answer_text": "much too",
+          "answer_sentence": "The soup is much too hot. I can't drink it now."
+        },
+        {
+          "number": 43,
+          "question": "He watches TV ______ every day.",
+          "options": [
+            "too many",
+            "too much",
+            "much too",
+            "many much"
+          ],
+          "answer_index": 1,
+          "answer_text": "too much",
+          "answer_sentence": "He watches TV too much every day."
+        },
+        {
+          "number": 44,
+          "question": "I have ______ homework to do this evening.",
+          "options": [
+            "too much",
+            "much too",
+            "too many",
+            "many too"
+          ],
+          "answer_index": 0,
+          "answer_text": "too much",
+          "answer_sentence": "I have too much homework to do this evening."
+        },
+        {
+          "number": 45,
+          "question": "The little boy is ______ fat because he eats ______ meat.",
+          "options": [
+            "too much much too",
+            "much too too much",
+            "too many too much",
+            "much too too many"
+          ],
+          "answer_index": 1,
+          "answer_text": "much too too much",
+          "answer_sentence": "The little boy is much too fat because he eats too much meat."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 116,
+          "question": "There are (too many / too much) cars in the street.",
+          "choices": [
+            "too many",
+            "too much"
+          ],
+          "answer_index": 0,
+          "answer_text": "too many",
+          "answer_sentence": "There are too many cars in the street."
+        },
+        {
+          "number": 117,
+          "question": "The box is (much too / too much) heavy for me.",
+          "choices": [
+            "much too",
+            "too much"
+          ],
+          "answer_index": 0,
+          "answer_text": "much too",
+          "answer_sentence": "The box is much too heavy for me."
+        },
+        {
+          "number": 118,
+          "question": "I drank (too much / too many) water after running.",
+          "choices": [
+            "too much",
+            "too many"
+          ],
+          "answer_index": 0,
+          "answer_text": "too much",
+          "answer_sentence": "I drank too much water after running."
+        },
+        {
+          "number": 119,
+          "question": "He watches TV (too much / much too) every day.",
+          "choices": [
+            "too much",
+            "much too"
+          ],
+          "answer_index": 0,
+          "answer_text": "too much",
+          "answer_sentence": "He watches TV too much every day."
+        },
+        {
+          "number": 120,
+          "question": "She is (much too / too many) young to go there alone.",
+          "choices": [
+            "much too",
+            "too many"
+          ],
+          "answer_index": 0,
+          "answer_text": "much too",
+          "answer_sentence": "She is much too young to go there alone."
+        }
+      ]
+    },
+    {
+      "point_number": 77,
+      "title": "be famous for / be famous as",
+      "mcq": [
+        {
+          "number": 46,
+          "question": "Lu Xun is famous ______ a great writer.",
+          "options": [
+            "for",
+            "as",
+            "at",
+            "with"
+          ],
+          "answer_index": 1,
+          "answer_text": "as",
+          "answer_sentence": "Lu Xun is famous as a great writer."
+        },
+        {
+          "number": 47,
+          "question": "Hangzhou is famous ______ the West Lake.",
+          "options": [
+            "as",
+            "for",
+            "to",
+            "with"
+          ],
+          "answer_index": 1,
+          "answer_text": "for",
+          "answer_sentence": "Hangzhou is famous for the West Lake."
+        },
+        {
+          "number": 48,
+          "question": "The city is famous ______ its beautiful flowers.",
+          "options": [
+            "as",
+            "for",
+            "from",
+            "about"
+          ],
+          "answer_index": 1,
+          "answer_text": "for",
+          "answer_sentence": "The city is famous for its beautiful flowers."
+        },
+        {
+          "number": 49,
+          "question": "He became famous ______ an actor when he was young.",
+          "options": [
+            "for",
+            "as",
+            "to",
+            "of"
+          ],
+          "answer_index": 1,
+          "answer_text": "as",
+          "answer_sentence": "He became famous as an actor when he was young."
+        },
+        {
+          "number": 50,
+          "question": "China is famous ______ tea around the world.",
+          "options": [
+            "as",
+            "for",
+            "to",
+            "at"
+          ],
+          "answer_index": 1,
+          "answer_text": "for",
+          "answer_sentence": "China is famous for tea around the world."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 121,
+          "question": "Mo Yan is famous (for / as) a writer.",
+          "choices": [
+            "for",
+            "as"
+          ],
+          "answer_index": 1,
+          "answer_text": "as",
+          "answer_sentence": "Mo Yan is famous as a writer."
+        },
+        {
+          "number": 122,
+          "question": "France is famous (for / as) its wine.",
+          "choices": [
+            "for",
+            "as"
+          ],
+          "answer_index": 0,
+          "answer_text": "for",
+          "answer_sentence": "France is famous for its wine."
+        },
+        {
+          "number": 123,
+          "question": "The city is famous (for / as) its old buildings.",
+          "choices": [
+            "for",
+            "as"
+          ],
+          "answer_index": 0,
+          "answer_text": "for",
+          "answer_sentence": "The city is famous for its old buildings."
+        },
+        {
+          "number": 124,
+          "question": "She is famous (for / as) a singer.",
+          "choices": [
+            "for",
+            "as"
+          ],
+          "answer_index": 1,
+          "answer_text": "as",
+          "answer_sentence": "She is famous as a singer."
+        },
+        {
+          "number": 125,
+          "question": "Beijing is famous (for / as) the Great Wall.",
+          "choices": [
+            "for",
+            "as"
+          ],
+          "answer_index": 0,
+          "answer_text": "for",
+          "answer_sentence": "Beijing is famous for the Great Wall."
+        }
+      ]
+    },
+    {
+      "point_number": 78,
+      "title": "look over / look up / look for / find / find out",
+      "mcq": [
+        {
+          "number": 51,
+          "question": "If you don't know the word, please ______ it ______ in a dictionary.",
+          "options": [
+            "look for",
+            "look up",
+            "find out",
+            "look over"
+          ],
+          "answer_index": 1,
+          "answer_text": "look up",
+          "answer_sentence": "If you don't know the word, please look it up in a dictionary."
+        },
+        {
+          "number": 52,
+          "question": "The police are trying to ______ who broke the window.",
+          "options": [
+            "find",
+            "look over",
+            "find out",
+            "look up"
+          ],
+          "answer_index": 2,
+          "answer_text": "find out",
+          "answer_sentence": "The police are trying to find out who broke the window."
+        },
+        {
+          "number": 53,
+          "question": "I can't ______ my ruler. Have you seen it?",
+          "options": [
+            "find",
+            "look over",
+            "find out",
+            "look up"
+          ],
+          "answer_index": 0,
+          "answer_text": "find",
+          "answer_sentence": "I can't find my ruler. Have you seen it?"
+        },
+        {
+          "number": 54,
+          "question": "The doctor ______ the patient carefully before giving advice.",
+          "options": [
+            "looked over",
+            "looked up",
+            "found out",
+            "looked for"
+          ],
+          "answer_index": 0,
+          "answer_text": "looked over",
+          "answer_sentence": "The doctor looked over the patient carefully before giving advice."
+        },
+        {
+          "number": 55,
+          "question": "My mother is ______ her keys everywhere.",
+          "options": [
+            "finding",
+            "looking for",
+            "looking up",
+            "looking over"
+          ],
+          "answer_index": 1,
+          "answer_text": "looking for",
+          "answer_sentence": "My mother is looking for her keys everywhere."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 126,
+          "question": "Please (look up / look over) the new word in the dictionary.",
+          "choices": [
+            "look up",
+            "look over"
+          ],
+          "answer_index": 0,
+          "answer_text": "look up",
+          "answer_sentence": "Please look up the new word in the dictionary."
+        },
+        {
+          "number": 127,
+          "question": "I am (looking for / finding) my pen now.",
+          "choices": [
+            "looking for",
+            "finding"
+          ],
+          "answer_index": 0,
+          "answer_text": "looking for",
+          "answer_sentence": "I am looking for my pen now."
+        },
+        {
+          "number": 128,
+          "question": "Can you (find out / find) who took my book?",
+          "choices": [
+            "find out",
+            "find"
+          ],
+          "answer_index": 0,
+          "answer_text": "find out",
+          "answer_sentence": "Can you find out who took my book?"
+        },
+        {
+          "number": 129,
+          "question": "The doctor (looked over / looked up) the child carefully.",
+          "choices": [
+            "looked over",
+            "looked up"
+          ],
+          "answer_index": 0,
+          "answer_text": "looked over",
+          "answer_sentence": "The doctor looked over the child carefully."
+        },
+        {
+          "number": 130,
+          "question": "At last, we (found / looked for) the lost key.",
+          "choices": [
+            "found",
+            "looked for"
+          ],
+          "answer_index": 0,
+          "answer_text": "found",
+          "answer_sentence": "At last, we found the lost key."
+        }
+      ]
+    },
+    {
+      "point_number": 79,
+      "title": "used to / be used to / would",
+      "mcq": [
+        {
+          "number": 56,
+          "question": "My grandfather ______ take a walk after supper, but now he doesn't.",
+          "options": [
+            "is used to",
+            "used to",
+            "would",
+            "be used to"
+          ],
+          "answer_index": 1,
+          "answer_text": "used to",
+          "answer_sentence": "My grandfather used to take a walk after supper, but now he doesn't."
+        },
+        {
+          "number": 57,
+          "question": "She is used to ______ up early now.",
+          "options": [
+            "get",
+            "got",
+            "getting",
+            "gets"
+          ],
+          "answer_index": 2,
+          "answer_text": "getting",
+          "answer_sentence": "She is used to getting up early now."
+        },
+        {
+          "number": 58,
+          "question": "Bamboo can ______ make paper.",
+          "options": [
+            "be used to",
+            "used to",
+            "would",
+            "is used to"
+          ],
+          "answer_index": 0,
+          "answer_text": "be used to",
+          "answer_sentence": "Bamboo can be used to make paper."
+        },
+        {
+          "number": 59,
+          "question": "He said he ______ come to see me the next day.",
+          "options": [
+            "used to",
+            "would",
+            "is used to",
+            "be used to"
+          ],
+          "answer_index": 1,
+          "answer_text": "would",
+          "answer_sentence": "He said he would come to see me the next day."
+        },
+        {
+          "number": 60,
+          "question": "I ______ live in the countryside when I was a child.",
+          "options": [
+            "used to",
+            "am used to",
+            "would to",
+            "be used to"
+          ],
+          "answer_index": 0,
+          "answer_text": "used to",
+          "answer_sentence": "I used to live in the countryside when I was a child."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 131,
+          "question": "My father (used to / is used to) smoke, but he doesn't now.",
+          "choices": [
+            "used to",
+            "is used to"
+          ],
+          "answer_index": 0,
+          "answer_text": "used to",
+          "answer_sentence": "My father used to smoke, but he doesn't now."
+        },
+        {
+          "number": 132,
+          "question": "I am used to (get up / getting up) early.",
+          "choices": [
+            "get up",
+            "getting up"
+          ],
+          "answer_index": 1,
+          "answer_text": "getting up",
+          "answer_sentence": "I am used to getting up early."
+        },
+        {
+          "number": 133,
+          "question": "Wood can (be used to / used to) make desks.",
+          "choices": [
+            "be used to",
+            "used to"
+          ],
+          "answer_index": 0,
+          "answer_text": "be used to",
+          "answer_sentence": "Wood can be used to make desks."
+        },
+        {
+          "number": 134,
+          "question": "He said he (would / used to) help me with my English.",
+          "choices": [
+            "would",
+            "used to"
+          ],
+          "answer_index": 0,
+          "answer_text": "would",
+          "answer_sentence": "He said he would help me with my English."
+        },
+        {
+          "number": 135,
+          "question": "We (used to / would to) live near the river.",
+          "choices": [
+            "used to",
+            "would to"
+          ],
+          "answer_index": 0,
+          "answer_text": "used to",
+          "answer_sentence": "We used to live near the river."
+        }
+      ]
+    },
+    {
+      "point_number": 80,
+      "title": "search / search for / find",
+      "mcq": [
+        {
+          "number": 61,
+          "question": "The police ______ the missing boy everywhere, but they still couldn't ______ him.",
+          "options": [
+            "searched for find",
+            "searched search for",
+            "found search for",
+            "searched for searched"
+          ],
+          "answer_index": 0,
+          "answer_text": "searched for find",
+          "answer_sentence": "The police searched for the missing boy everywhere, but they still couldn't find him."
+        },
+        {
+          "number": 62,
+          "question": "They ______ the room for the lost watch.",
+          "options": [
+            "found",
+            "searched",
+            "search for",
+            "finding"
+          ],
+          "answer_index": 1,
+          "answer_text": "searched",
+          "answer_sentence": "They searched the room for the lost watch."
+        },
+        {
+          "number": 63,
+          "question": "We are ______ our cat. Have you seen it?",
+          "options": [
+            "finding",
+            "searching",
+            "searching for",
+            "found"
+          ],
+          "answer_index": 2,
+          "answer_text": "searching for",
+          "answer_sentence": "We are searching for our cat. Have you seen it?"
+        },
+        {
+          "number": 64,
+          "question": "The policeman ______ the thief carefully.",
+          "options": [
+            "searched",
+            "found",
+            "searched for",
+            "find"
+          ],
+          "answer_index": 0,
+          "answer_text": "searched",
+          "answer_sentence": "The policeman searched the thief carefully."
+        },
+        {
+          "number": 65,
+          "question": "At last, I ______ my English book under the bed.",
+          "options": [
+            "searched",
+            "searched for",
+            "found",
+            "looked"
+          ],
+          "answer_index": 2,
+          "answer_text": "found",
+          "answer_sentence": "At last, I found my English book under the bed."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 136,
+          "question": "The police are (searching for / finding) the lost child.",
+          "choices": [
+            "searching for",
+            "finding"
+          ],
+          "answer_index": 0,
+          "answer_text": "searching for",
+          "answer_sentence": "The police are searching for the lost child."
+        },
+        {
+          "number": 137,
+          "question": "They (searched / found) the room for the money.",
+          "choices": [
+            "searched",
+            "found"
+          ],
+          "answer_index": 0,
+          "answer_text": "searched",
+          "answer_sentence": "They searched the room for the money."
+        },
+        {
+          "number": 138,
+          "question": "At last, I (searched / found) my bike behind the house.",
+          "choices": [
+            "searched",
+            "found"
+          ],
+          "answer_index": 1,
+          "answer_text": "found",
+          "answer_sentence": "At last, I found my bike behind the house."
+        },
+        {
+          "number": 139,
+          "question": "The policeman (searched / found) the man carefully.",
+          "choices": [
+            "searched",
+            "found"
+          ],
+          "answer_index": 0,
+          "answer_text": "searched",
+          "answer_sentence": "The policeman searched the man carefully."
+        },
+        {
+          "number": 140,
+          "question": "We are (searching for / finding) our cat everywhere.",
+          "choices": [
+            "searching for",
+            "finding"
+          ],
+          "answer_index": 0,
+          "answer_text": "searching for",
+          "answer_sentence": "We are searching for our cat everywhere."
+        }
+      ]
+    },
+    {
+      "point_number": 81,
+      "title": "none / no one",
+      "mcq": [
+        {
+          "number": 66,
+          "question": "______ of the students was late today.",
+          "options": [
+            "No one",
+            "None",
+            "Someone",
+            "Anyone"
+          ],
+          "answer_index": 1,
+          "answer_text": "None",
+          "answer_sentence": "None of the students was late today."
+        },
+        {
+          "number": 67,
+          "question": "\"How many apples are left?\" \"______.\"",
+          "options": [
+            "No one",
+            "None",
+            "Someone",
+            "Anyone"
+          ],
+          "answer_index": 1,
+          "answer_text": "None",
+          "answer_sentence": "\"How many apples are left?\" \"None.\""
+        },
+        {
+          "number": 68,
+          "question": "______ knows the answer to this question.",
+          "options": [
+            "None of",
+            "None",
+            "No one",
+            "No"
+          ],
+          "answer_index": 2,
+          "answer_text": "No one",
+          "answer_sentence": "No one knows the answer to this question."
+        },
+        {
+          "number": 69,
+          "question": "None of the milk ______ left in the bottle.",
+          "options": [
+            "are",
+            "were",
+            "is",
+            "be"
+          ],
+          "answer_index": 2,
+          "answer_text": "is",
+          "answer_sentence": "None of the milk is left in the bottle."
+        },
+        {
+          "number": 70,
+          "question": "\"Who cleaned the classroom?\" \"______.\"",
+          "options": [
+            "None",
+            "No one",
+            "Nothing",
+            "No"
+          ],
+          "answer_index": 1,
+          "answer_text": "No one",
+          "answer_sentence": "\"Who cleaned the classroom?\" \"No one.\""
+        }
+      ],
+      "either_or": [
+        {
+          "number": 141,
+          "question": "(None / No one) of us is afraid of difficulties.",
+          "choices": [
+            "None",
+            "No one"
+          ],
+          "answer_index": 0,
+          "answer_text": "None",
+          "answer_sentence": "None of us is afraid of difficulties."
+        },
+        {
+          "number": 142,
+          "question": "\"Who is in the classroom?\" \"(No one / None).\"",
+          "choices": [
+            "No one",
+            "None"
+          ],
+          "answer_index": 0,
+          "answer_text": "No one",
+          "answer_sentence": "\"Who is in the classroom?\" \"No one.\""
+        },
+        {
+          "number": 143,
+          "question": "\"How many students are absent today?\" \"(None / No one).\"",
+          "choices": [
+            "None",
+            "No one"
+          ],
+          "answer_index": 0,
+          "answer_text": "None",
+          "answer_sentence": "\"How many students are absent today?\" \"None.\""
+        },
+        {
+          "number": 144,
+          "question": "(No one / None) knows where Mr. Green lives.",
+          "choices": [
+            "No one",
+            "None"
+          ],
+          "answer_index": 0,
+          "answer_text": "No one",
+          "answer_sentence": "No one knows where Mr. Green lives."
+        },
+        {
+          "number": 145,
+          "question": "(None / No one) of the water in the bottle is clean.",
+          "choices": [
+            "None",
+            "No one"
+          ],
+          "answer_index": 0,
+          "answer_text": "None",
+          "answer_sentence": "None of the water in the bottle is clean."
+        }
+      ]
+    },
+    {
+      "point_number": 82,
+      "title": "have been to / have been in / have gone to",
+      "mcq": [
+        {
+          "number": 71,
+          "question": "They ______ Beijing three times.",
+          "options": [
+            "have gone to",
+            "have been to",
+            "have been in",
+            "has gone to"
+          ],
+          "answer_index": 1,
+          "answer_text": "have been to",
+          "answer_sentence": "They have been to Beijing three times."
+        },
+        {
+          "number": 72,
+          "question": "My aunt ______ Shanghai for ten years.",
+          "options": [
+            "has been in",
+            "has gone to",
+            "has been to",
+            "went to"
+          ],
+          "answer_index": 0,
+          "answer_text": "has been in",
+          "answer_sentence": "My aunt has been in Shanghai for ten years."
+        },
+        {
+          "number": 73,
+          "question": "\"Where is Tom?\" \"He ______ the library.\"",
+          "options": [
+            "has been in",
+            "has been to",
+            "has gone to",
+            "went"
+          ],
+          "answer_index": 2,
+          "answer_text": "has gone to",
+          "answer_sentence": "\"Where is Tom?\" \"He has gone to the library.\""
+        },
+        {
+          "number": 74,
+          "question": "We ______ this city since 2018.",
+          "options": [
+            "have gone to",
+            "have been in",
+            "have been to",
+            "go to"
+          ],
+          "answer_index": 1,
+          "answer_text": "have been in",
+          "answer_sentence": "We have been in this city since 2018."
+        },
+        {
+          "number": 75,
+          "question": "She isn't here. She ______ the shop.",
+          "options": [
+            "has been to",
+            "has been in",
+            "has gone to",
+            "goes to"
+          ],
+          "answer_index": 2,
+          "answer_text": "has gone to",
+          "answer_sentence": "She isn't here. She has gone to the shop."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 146,
+          "question": "They have (been to / gone to) London twice.",
+          "choices": [
+            "been to",
+            "gone to"
+          ],
+          "answer_index": 0,
+          "answer_text": "been to",
+          "answer_sentence": "They have been to London twice."
+        },
+        {
+          "number": 147,
+          "question": "My uncle has (been in / been to) Shenzhen for six years.",
+          "choices": [
+            "been in",
+            "been to"
+          ],
+          "answer_index": 0,
+          "answer_text": "been in",
+          "answer_sentence": "My uncle has been in Shenzhen for six years."
+        },
+        {
+          "number": 148,
+          "question": "Tom isn't here. He has (gone to / been to) the shop.",
+          "choices": [
+            "gone to",
+            "been to"
+          ],
+          "answer_index": 0,
+          "answer_text": "gone to",
+          "answer_sentence": "Tom isn't here. He has gone to the shop."
+        },
+        {
+          "number": 149,
+          "question": "We have (been in / gone to) this school since 2022.",
+          "choices": [
+            "been in",
+            "gone to"
+          ],
+          "answer_index": 0,
+          "answer_text": "been in",
+          "answer_sentence": "We have been in this school since 2022."
+        },
+        {
+          "number": 150,
+          "question": "She has (been to / gone to) Beijing three times.",
+          "choices": [
+            "been to",
+            "gone to"
+          ],
+          "answer_index": 0,
+          "answer_text": "been to",
+          "answer_sentence": "She has been to Beijing three times."
+        }
+      ]
+    }
+  ]
+}
