@@ -1,0 +1,331 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,landscape,margin=10mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,shapes.geometric,fit}
+\renewcommand{\familydefault}{\sfdefault}
+\pagestyle{empty}
+
+\definecolor{umlborder}{HTML}{000000}
+\definecolor{umlfill}{HTML}{FFFFFF}
+\definecolor{umllight}{HTML}{F8F8F8}
+
+\tikzset{
+  box/.style={draw=umlborder,line width=0.75pt,fill=umlfill,align=center,inner sep=2mm,font=\fontsize{9.2}{11}\selectfont},
+  smallbox/.style={draw=umlborder,line width=0.65pt,fill=umlfill,align=center,inner sep=1.4mm,font=\fontsize{8.1}{9.4}\selectfont},
+  pkg/.style={draw=umlborder,line width=0.75pt,fill=umlfill,align=center,inner sep=2mm,font=\fontsize{8.8}{10.5}\selectfont},
+  pkgclass/.style={draw=umlborder,line width=0.75pt,fill=umlfill,align=left,inner sep=2mm,font=\fontsize{7.9}{9.2}\selectfont},
+  note/.style={draw=umlborder,line width=0.65pt,fill=umlfill,align=left,inner sep=1.5mm,font=\fontsize{7.8}{9.0}\selectfont},
+  assoc/.style={-{Latex[length=2.4mm,width=1.8mm]},draw=umlborder,line width=0.75pt},
+  dep/.style={-{Latex[length=2.2mm,width=1.6mm]},draw=umlborder,line width=0.65pt,dashed},
+  realize/.style={-{Triangle[open,length=3.0mm,width=3.0mm]},draw=umlborder,line width=0.65pt,dashed},
+  comp/.style={-{Diamond[length=3.0mm,width=2.2mm,fill=umlborder]},draw=umlborder,line width=0.75pt},
+  plain/.style={draw=umlborder,line width=0.75pt},
+  ret/.style={-{Latex[length=2.2mm,width=1.6mm]},draw=umlborder,line width=0.65pt,dashed},
+  lifeline/.style={draw=umlborder,line width=0.5pt,dashed},
+  msg/.style={font=\fontsize{7.4}{8.8}\selectfont,fill=white,inner sep=0.8mm,align=center},
+  mult/.style={font=\fontsize{10.5}{12}\selectfont,fill=white,inner sep=0.6mm,align=center}
+}
+
+\newcommand{\diagramtitle}[1]{%
+  \begin{center}
+    {\fontsize{18}{22}\selectfont\bfseries #1}
+  \end{center}
+  \vspace{-2mm}
+}
+
+\newcommand{\pkgname}[1]{#1}
+\newcommand{\interfacename}[1]{<<interface>>\\#1}
+\newcommand{\enumname}[1]{<<enum>>\\#1}
+\newcommand{\recordname}[1]{<<record>>\\#1}
+\newcommand{\umlclass}[4]{%
+  \begin{minipage}{#1}
+  \centering{\bfseries #2}\par
+  \vspace{0.6mm}\rule{\linewidth}{0.4pt}\vspace{0.7mm}
+  \raggedright\scriptsize #3\par
+  \vspace{0.6mm}\rule{\linewidth}{0.4pt}\vspace{0.7mm}
+  \raggedright\scriptsize #4
+  \end{minipage}
+}
+\newcommand{\pkgclassbox}[2]{%
+  \begin{minipage}{#1}
+  \centering{\bfseries #2}\par
+  \vspace{0.6mm}\rule{\linewidth}{0.4pt}\vspace{0.7mm}
+  \raggedright
+}
+\newcommand{\pkgclassend}{\end{minipage}}
+
+\begin{document}
+
+% ---------------------------------------------------------------------------
+\diagramtitle{Package Diagram}
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\path[use as bounding box] (0,0) rectangle (27.4,16.0);
+
+\node[pkg,minimum width=4.25cm,minimum height=0.95cm] (ground) at (13.7,13.6) {newability.ground};
+
+\node[pkg,minimum width=5.05cm,minimum height=0.95cm] (panelpkg) at (4.2,11.1) {newability.ground.ui.panel};
+\node[pkg,minimum width=4.75cm,minimum height=0.95cm] (model) at (13.7,11.1) {newability.ground.model};
+\node[pkg,minimum width=6.15cm,minimum height=0.95cm] (comm) at (22.6,11.1) {newability.ground.communication};
+
+\node[pkg,minimum width=5.05cm,minimum height=0.95cm] (guidancepkg) at (4.2,8.25) {newability.ground.guidance};
+\node[pkg,minimum width=4.65cm,minimum height=0.95cm] (ndpkg) at (11.0,8.25) {newability.ground.ui.nd};
+\node[pkg,minimum width=6.85cm,minimum height=0.95cm] (airborne) at (22.6,8.25) {newability.ground.communication.airborne};
+
+\node[pkg,minimum width=5.0cm,minimum height=0.95cm] (compasspkg) at (8.15,5.1) {newability.ground.ui.nd.compass};
+\node[pkg,minimum width=4.55cm,minimum height=0.95cm] (mappkg) at (13.65,5.1) {newability.ground.ui.nd.map};
+
+\draw[dep] (ground.south west) -- (panelpkg.north);
+\draw[dep] (ground.south) -- (model.north);
+\draw[dep] (ground.south east) -- (comm.north);
+\draw[dep] (ground.south west) -- (ndpkg.north west);
+
+\draw[dep] (panelpkg.south) -- (guidancepkg.north);
+\draw[dep] (panelpkg.east) -- (model.west);
+
+\draw[dep] (comm.west) -- (model.east);
+\draw[dep] (comm.south) -- (airborne.north);
+\draw[dep] (airborne.west) -- ++(-1.1,0) |- (model.south east);
+
+\draw[dep] (ndpkg.north east) -- (model.south west);
+\draw[dep] (ndpkg.south west) -- (compasspkg.north);
+\draw[dep] (ndpkg.south east) -- (mappkg.north);
+\end{tikzpicture}
+\end{center}
+\newpage
+
+% ---------------------------------------------------------------------------
+\diagramtitle{Command Uplink Sequence Diagram}
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\path[use as bounding box] (0,0) rectangle (27.4,16.0);
+
+\node[smallbox,minimum width=2.2cm] (op) at (1.05,14.25) {Operator};
+\node[smallbox,minimum width=2.65cm] (opv) at (4.05,14.25) {OrderPanelsView};
+\node[smallbox,minimum width=2.65cm] (gov) at (7.45,14.25) {GuidanceOrder};
+\node[smallbox,minimum width=3.05cm] (cm) at (11.25,14.25) {CommunicationManager};
+\node[smallbox,minimum width=2.95cm] (tr) at (15.05,14.25) {AirborneIvy\\Transport};
+\node[smallbox,minimum width=3.25cm] (builder) at (18.75,14.25) {AirborneOrder\\FrameBuilder};
+\node[smallbox,minimum width=2.9cm] (bus) at (22.35,14.25) {Ivy Bus\\Airborne Bridge};
+\node[smallbox,minimum width=2.35cm] (ext) at (25.9,14.25) {Rejeu\\WUCAM};
+
+\foreach \n in {op,opv,gov,cm,tr,builder,bus,ext} {
+  \draw[lifeline] (\n.south) -- ++(0,-12.3);
+}
+
+\draw[assoc] (1.05,13.2) -- node[msg,above] {DIRECT / HEADING / SPEED / LEVEL\\WUCAM PAUSE / RESUME} (4.05,13.2);
+\draw[assoc] (4.05,12.35) -- node[msg,above] {GuidanceOrderDraft} (7.45,12.35);
+\draw[assoc] (7.45,11.5) -- node[msg,above] {validate} (7.45,10.8);
+\draw[assoc] (7.45,10.1) -- node[msg,above] {confirm} (1.05,10.1);
+\draw[assoc] (1.05,9.25) -- node[msg,above] {Yes} (7.45,9.25);
+\draw[assoc] (7.45,8.4) -- node[msg,above] {send(UplinkOrder)} (11.25,8.4);
+\draw[assoc] (11.25,7.55) -- node[msg,above] {sendOrder(order, route)} (15.05,7.55);
+\draw[assoc] (15.05,6.7) -- node[msg,above] {build(order, route)} (18.75,6.7);
+\draw[ret] (18.75,5.85) -- node[msg,above] {ORDER frame} (15.05,5.85);
+\draw[assoc] (15.05,5.0) -- node[msg,above] {GroundToAir} (22.35,5.0);
+\draw[assoc] (22.35,4.15) -- node[msg,above] {route} (25.9,4.15);
+\draw[ret] (25.9,3.3) -- node[msg,above] {ACK / timeout / status} (22.35,3.3);
+\draw[ret] (22.35,2.45) -- node[msg,above] {AirToGround} (15.05,2.45);
+\draw[ret] (15.05,1.6) -- node[msg,above] {publishStatus} (11.25,1.6);
+\draw[ret] (11.25,0.85) -- node[msg,above] {refresh UI} (4.05,0.85);
+
+\draw[dashed,line width=0.65pt] (17.0,8.95) rectangle (26.95,10.95);
+\node[msg,anchor=west] at (17.25,10.35) {Rejeu route: target display can update after send};
+\node[msg,anchor=west] at (17.25,9.45) {WUCAM route: target update waits for wucam wilco};
+\end{tikzpicture}
+\end{center}
+\newpage
+
+% ---------------------------------------------------------------------------
+\diagramtitle{Communication Class Diagram}
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\path[use as bounding box] (0,0) rectangle (27.4,16.0);
+
+\node[box] (gt) at (4.4,9.15)
+  {\umlclass{3.85cm}{<<interface>>\\GroundTransport}
+  { }
+  {+ start()\\+ stop()\\+ sendOrder(order, route)\\+ modeDisplayName()\\+ setStatusListener(listener)}};
+
+\node[box] (cmclass) at (13.7,13.8)
+  {\umlclass{4.65cm}{CommunicationManager}
+  {- transport : AirborneIvyTransport\\- displayMode : TransportMode\\- pendingWucamTargetOrder : UplinkOrder}
+  {+ start()\\+ stop()\\+ sendOrder(order)}};
+
+\node[box] (tmclass) at (22.7,13.8)
+  {\umlclass{3.35cm}{<<enum>>\\TransportMode}
+  {IVY\\ARDUINO}
+  { }};
+
+\node[box] (crclass) at (22.7,9.15)
+  {\umlclass{3.35cm}{<<enum>>\\CommandRoute}
+  {IVY\\ARDUINO}
+  { }};
+
+\node[box] (aitclass) at (13.7,9.15)
+  {\umlclass{4.55cm}{AirborneIvyTransport}
+  {- orderFrameBuilder\\- frameHandler}
+  {+ start()\\+ stop()\\+ sendOrder(order, route)\\+ modeDisplayName()}};
+
+\node[box] (builderclass) at (5.25,5.15)
+  {\umlclass{5.15cm}{AirborneOrderFrameBuilder}
+  { }
+  {\textasciitilde{} build(order, route)}};
+
+\node[box] (pfhclass) at (13.7,5.15)
+  {\umlclass{4.45cm}{AirborneProxyFrameHandler}
+  {- eventHandler : AirborneEventHandler}
+  {\textasciitilde{} handleLine(line)}};
+
+\node[box] (aehclass) at (22.7,5.15)
+  {\umlclass{4.05cm}{AirborneEventHandler}
+  { }
+  {\textasciitilde{} handle(fields)}};
+
+\node[box] (orderclass) at (5.4,1.5)
+  {\umlclass{3.85cm}{<<record>>\\UplinkOrder}
+  {- kind\\- fields}
+  {+ value()}};
+
+\node[box] (proxyclass) at (13.7,1.5)
+  {\umlclass{3.85cm}{<<record>>\\ProxyFrame}
+  {- name\\- fields}
+  {\textasciitilde{} parse(line)\\\textasciitilde{} encode(value)}};
+
+\draw[realize] (aitclass.west) -- (gt.east);
+
+\draw[comp] (aitclass.north) -- (cmclass.south);
+\node[mult] at (16.55,12.05) {1};
+\node[mult] at (16.55,10.65) {1};
+
+\draw[dep] (cmclass.east) -- (tmclass.west);
+\draw[dep] (cmclass.east) -- (crclass.west);
+
+\draw[comp] (builderclass.north east) -- (aitclass.south west);
+\node[mult] at (10.35,7.35) {1};
+\node[mult] at (8.25,6.0) {1};
+
+\draw[comp] (pfhclass.north) -- (aitclass.south);
+\node[mult] at (16.55,7.35) {1};
+\node[mult] at (16.55,6.25) {1};
+
+\draw[plain] (pfhclass.east) -- (aehclass.west);
+\node[mult] at (16.55,5.55) {1};
+\node[mult] at (20.15,5.55) {1};
+
+\draw[dep] (builderclass.south) -- (orderclass.north);
+\draw[dep] (pfhclass.south) -- (proxyclass.north);
+\draw[dep] (aehclass.east) -- ++(1.0,0) |- (tmclass.east);
+
+\end{tikzpicture}
+\end{center}
+\newpage
+
+% ---------------------------------------------------------------------------
+\diagramtitle{Code Organization / Package-Level Class Diagram}
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\path[use as bounding box] (0,0) rectangle (27.4,16.0);
+
+\node[pkgclass,minimum width=3.6cm] (groundc) at (13.7,14.0)
+  {\pkgclassbox{3.25cm}{newability.ground}
+  MainView
+  \pkgclassend};
+
+\node[pkgclass,minimum width=4.45cm] (commc) at (20.55,11.35)
+  {\pkgclassbox{4.05cm}{communication}
+  CommunicationManager\\
+  GroundTransport\\
+  UplinkOrder\\
+  TransportMode\\
+  CommandRoute\\
+  CommunicationStatusModel
+  \pkgclassend};
+
+\node[pkgclass,minimum width=4.65cm] (airc) at (20.55,7.35)
+  {\pkgclassbox{4.25cm}{communication.airborne}
+  AirborneIvyTransport\\
+  AirborneProxyFrameHandler\\
+  AirborneEventHandler\\
+  AirborneOrderFrameBuilder\\
+  ProxyFrame
+  \pkgclassend};
+
+\node[pkgclass,minimum width=3.75cm] (modelc) at (13.7,10.75)
+  {\pkgclassbox{3.35cm}{model}
+  SelfTraffic\\
+  TargetBeaconModel
+  \pkgclassend};
+
+\node[pkgclass,minimum width=4.1cm] (panelc) at (6.65,11.35)
+  {\pkgclassbox{3.7cm}{ui.panel}
+  FlightParametersView\\
+  OrderPanelsView\\
+  OrderInputRules
+  \pkgclassend};
+
+\node[pkgclass,minimum width=4.1cm] (guidc) at (6.65,7.35)
+  {\pkgclassbox{3.7cm}{guidance}
+  GuidanceOrder\\
+  GuidanceOrderView\\
+  GuidanceOrderDraft\\
+  GuidanceEvents
+  \pkgclassend};
+
+\node[pkgclass,minimum width=3.55cm] (ndc) at (8.4,4.0)
+  {\pkgclassbox{3.15cm}{ui.nd}
+  RadarView
+  \pkgclassend};
+
+\node[pkgclass,minimum width=4.35cm] (mapc) at (13.7,4.0)
+  {\pkgclassbox{3.95cm}{ui.nd.map}
+  HeadingUpMapLayer\\
+  BaseMapView\\
+  BeaconView\\
+  SelfTrafficMarker\\
+  AircraftCenteredZoomController
+  \pkgclassend};
+
+\node[pkgclass,minimum width=4.75cm] (compc) at (4.05,3.85)
+  {\pkgclassbox{4.35cm}{ui.nd.compass}
+  CompassRoseOverlay\\
+  CompassHeadingCommandSlider
+  \pkgclassend};
+
+\node[pkgclass,minimum width=4.55cm] (visuc) at (20.55,3.65)
+  {\pkgclassbox{4.15cm}{fr.enac.sita.visuradar}
+  Airspace\\
+  ICartographyManager\\
+  IBaseMap\\
+  IBeacon / ISector / IZone\\
+  IPoint
+  \pkgclassend};
+
+\node[pkgclass,minimum width=4.6cm] (dragc) at (13.7,1.25)
+  {\pkgclassbox{4.2cm}{fr.enac.sita.dragzoom}
+  TranslatableHomotheticPane\\
+  IHomothetic / ITranslatable\\
+  IDiffZoom
+  \pkgclassend};
+
+\draw[dep] (groundc) -- (panelc);
+\draw[dep] (groundc) -- (modelc);
+\draw[dep] (groundc) -- (commc);
+\draw[dep] (groundc) -- (ndc);
+\draw[dep] (panelc) -- (guidc);
+\draw[dep] (panelc) -- (modelc);
+\draw[dep] (commc) -- (airc);
+\draw[dep] (commc) -- (modelc);
+\draw[dep] (airc.west) -- ++(-0.8,0) |- (modelc.east);
+\draw[dep] (ndc) -- (mapc);
+\draw[dep] (ndc) -- (compc);
+\draw[dep] (ndc) -- (modelc);
+\draw[dep] (mapc) -- (visuc);
+\draw[dep] (mapc) -- (dragc);
+\end{tikzpicture}
+\end{center}
+
+\end{document}

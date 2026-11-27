@@ -7,15 +7,11 @@ if [[ $# -ne 1 ]]; then
 fi
 
 json_file="$1"
-json_dir="$(cd "$(dirname "$json_file")" && pwd)"
 json_base="$(basename "$json_file" .json)"
 workdir="${PWD}"
 script_dir="$(cd "$(dirname "$0")" && pwd)"
 
-question_md="$workdir/${json_base}.md"
-answer_md="$workdir/${json_base/）/·答案版）}.md"
-overview_md="$workdir/${json_base/）/·答案总览）}.md"
-pdf_template="$(
+json_meta="$(
   python3 - "$json_file" <<'PY'
 import json
 import sys
@@ -29,8 +25,27 @@ subject_code = subject.get("code") if isinstance(subject, dict) else subject
 if not template:
     template = "math_worksheet_style" if subject_code == "math" else "worksheet_style"
 print(template)
+print(subject_code or "english")
 PY
 )"
+pdf_template="$(printf '%s\n' "$json_meta" | sed -n '1p')"
+subject_code="$(printf '%s\n' "$json_meta" | sed -n '2p')"
+
+case "$subject_code" in
+  math)
+    default_output_dir="$workdir/outputs/worksheets/math"
+    ;;
+  *)
+    default_output_dir="$workdir/outputs/worksheets/english/grammar"
+    ;;
+esac
+
+output_dir="${WORKSHEET_OUTPUT_DIR:-$default_output_dir}"
+mkdir -p "$output_dir"
+
+question_md="$output_dir/${json_base}.md"
+answer_md="$output_dir/${json_base/）/·答案版）}.md"
+overview_md="$output_dir/${json_base/）/·答案总览）}.md"
 
 python3 "$script_dir/generate_worksheet.py" "$json_file" "$question_md" "$answer_md"
 python3 "$script_dir/generate_answer_overview.py" "$json_file" "$overview_md"

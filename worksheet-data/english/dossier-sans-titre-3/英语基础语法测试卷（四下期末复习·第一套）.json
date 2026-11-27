@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.0",
+  "title": "英语基础语法测试卷（四下期末复习·第一套）",
+  "set_label": "第一套",
+  "rendering": {
+    "fontsize": "11pt",
+    "geometry": "margin=1.65cm",
+    "linestretch": 1.28,
+    "option_layout": "two_per_line"
+  },
+  "generation_rules": {
+    "mcq_option_order": "fixed_within_knowledge_point",
+    "notes": "Based on the available pages 1-5 and 9-10 from source-materials/english/dossier-sans-titre-3."
+  },
+  "knowledge_points": [
+    {
+      "title": "There be 句型的陈述句",
+      "mcq": [
+        {
+          "number": 1,
+          "question": "There ______ a cat under the chair.",
+          "options": [
+            "are",
+            "is",
+            "am",
+            "be"
+          ],
+          "answer_index": 1,
+          "answer_text": "is",
+          "answer_sentence": "There is a cat under the chair."
+        },
+        {
+          "number": 2,
+          "question": "There ______ two books on the desk.",
+          "options": [
+            "is",
+            "am",
+            "are",
+            "be"
+          ],
+          "answer_index": 2,
+          "answer_text": "are",
+          "answer_sentence": "There are two books on the desk."
+        },
+        {
+          "number": 3,
+          "question": "There ______ some milk in the bottle.",
+          "options": [
+            "are",
+            "is",
+            "be",
+            "am"
+          ],
+          "answer_index": 1,
+          "answer_text": "is",
+          "answer_sentence": "There is some milk in the bottle."
+        },
+        {
+          "number": 4,
+          "question": "There ______ a pen and three pencils in the box.",
+          "options": [
+            "is",
+            "are",
+            "am",
+            "be"
+          ],
+          "answer_index": 0,
+          "answer_text": "is",
+          "answer_sentence": "There is a pen and three pencils in the box."
+        },
+        {
+          "number": 5,
+          "question": "There ______ five apples and some juice on the table.",
+          "options": [
+            "is",
+            "are",
+            "am",
+            "be"
+          ],
+          "answer_index": 1,
+          "answer_text": "are",
+          "answer_sentence": "There are five apples and some juice on the table."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 11,
+          "question": "There (is / are) a rabbit in the garden.",
+          "choices": [
+            "is",
+            "are"
+          ],
+          "answer_index": 0,
+          "answer_text": "is",
+          "answer_sentence": "There is a rabbit in the garden."
+        },
+        {
+          "number": 12,
+          "question": "There (is / are) many flowers near the house.",
+          "choices": [
+            "is",
+            "are"
+          ],
+          "answer_index": 1,
+          "answer_text": "are",
+          "answer_sentence": "There are many flowers near the house."
+        },
+        {
+          "number": 13,
+          "question": "There (is / are) some soup in the bowl.",
+          "choices": [
+            "is",
+            "are"
+          ],
+          "answer_index": 0,
+          "answer_text": "is",
+          "answer_sentence": "There is some soup in the bowl."
+        },
+        {
+          "number": 14,
+          "question": "There (is / are) a fridge and two cupboards in the kitchen.",
+          "choices": [
+            "is",
+            "are"
+          ],
+          "answer_index": 0,
+          "answer_text": "is",
+          "answer_sentence": "There is a fridge and two cupboards in the kitchen."
+        },
+        {
+          "number": 15,
+          "question": "There (is / are) six eggs and some bread in the bag.",
+          "choices": [
+            "is",
+            "are"
+          ],
+          "answer_index": 1,
+          "answer_text": "are",
+          "answer_sentence": "There are six eggs and some bread in the bag."
+        }
+      ],
+      "point_number": 1
+    },
+    {
+      "title": "There be 句型的一般疑问句及回答",
+      "mcq": [
+        {
+          "number": 6,
+          "question": "______ there any water in the glass?",
+          "options": [
+            "Are",
+            "Is",
+            "Do",
+            "Does"
+          ],
+          "answer_index": 1,
+          "answer_text": "Is",
+          "answer_sentence": "Is there any water in the glass?"
+        },
+        {
+          "number": 7,
+          "question": "______ there any students in the classroom?",
+          "options": [
+            "Is",
+            "Are",
+            "Do",
+            "Does"
+          ],
+          "answer_index": 1,
+          "answer_text": "Are",
+          "answer_sentence": "Are there any students in the classroom?"
+        },
+        {
+          "number": 8,
+          "question": "Is there a playground in your school? Yes, ______ is.",
+          "options": [
+            "it",
+            "there",
+            "that",
+            "this"
+          ],
+          "answer_index": 1,
+          "answer_text": "there",
+          "answer_sentence": "Is there a playground in your school? Yes, there is."
+        },
+        {
+          "number": 9,
+          "question": "Are there any oranges on the tree? No, there ______.",
+          "options": [
+            "isn't",
+            "aren't",
+            "don't",
+            "doesn't"
+          ],
+          "answer_index": 1,
+          "answer_text": "aren't",
+          "answer_sentence": "Are there any oranges on the tree? No, there aren't."
+        },
+        {
+          "number": 10,
+          "question": "How many ducks ______ there on the lake?",
+          "options": [
+            "is",
+            "are",
+            "am",
+            "be"
+          ],
+          "answer_index": 1,
+          "answer_text": "are",
+          "answer_sentence": "How many ducks are there on the lake?"
+        }
+      ],
+      "either_or": [
+        {
+          "number": 16,
+          "question": "(Is / Are) there a library in your school?",
+          "choices": [
+            "Is",
+            "Are"
+          ],
+          "answer_index": 0,
+          "answer_text": "Is",
+          "answer_sentence": "Is there a library in your school?"
+        },
+        {
+          "number": 17,
+          "question": "(Is / Are) there any chairs in the room?",
+          "choices": [
+            "Is",
+            "Are"
+          ],
+          "answer_index": 1,
+          "answer_text": "Are",
+          "answer_sentence": "Are there any chairs in the room?"
+        },
+        {
+          "number": 18,
+          "question": "(Is / Are) there any milk in the fridge?",
+          "choices": [
+            "Is",
+            "Are"
+          ],
+          "answer_index": 0,
+          "answer_text": "Is",
+          "answer_sentence": "Is there any milk in the fridge?"
+        },
+        {
+          "number": 19,
+          "question": "Are there any toys on the floor? Yes, there (are / is).",
+          "choices": [
+            "are",
+            "is"
+          ],
+          "answer_index": 0,
+          "answer_text": "are",
+          "answer_sentence": "Are there any toys on the floor? Yes, there are."
+        },
+        {
+          "number": 20,
+          "question": "Is there a map on the wall? No, there (isn't / aren't).",
+          "choices": [
+            "isn't",
+            "aren't"
+          ],
+          "answer_index": 0,
+          "answer_text": "isn't",
+          "answer_sentence": "Is there a map on the wall? No, there isn't."
+        }
+      ],
+      "point_number": 2
+    }
+  ]
+}

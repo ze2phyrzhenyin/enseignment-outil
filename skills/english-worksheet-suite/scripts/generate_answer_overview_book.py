@@ -231,12 +231,12 @@ def build_book(data_dir: Path) -> str:
 
 
 def main() -> int:
-    if len(sys.argv) != 2:
-        print("usage: generate_answer_overview_book.py <output.md>", file=sys.stderr)
+    if len(sys.argv) not in {2, 3}:
+        print("usage: generate_answer_overview_book.py <output.md> [data-dir]", file=sys.stderr)
         return 1
 
     output = Path(sys.argv[1])
-    data_dir = Path.cwd() / "worksheet-data"
+    data_dir = Path(sys.argv[2]) if len(sys.argv) == 3 else Path.cwd() / "worksheet-data"
     output.write_text(build_book(data_dir), encoding="utf-8")
     return 0
 

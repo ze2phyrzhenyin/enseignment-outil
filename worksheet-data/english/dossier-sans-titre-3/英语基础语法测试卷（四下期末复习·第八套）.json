@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.0",
+  "title": "英语基础语法测试卷（四下期末复习·第八套）",
+  "set_label": "第八套",
+  "rendering": {
+    "fontsize": "11pt",
+    "geometry": "margin=1.65cm",
+    "linestretch": 1.28,
+    "option_layout": "two_per_line"
+  },
+  "generation_rules": {
+    "mcq_option_order": "fixed_within_knowledge_point",
+    "notes": "Based on the available pages 1-5 and 9-10 from source-materials/english/dossier-sans-titre-3."
+  },
+  "knowledge_points": [
+    {
+      "title": "介词 for 的用法",
+      "mcq": [
+        {
+          "number": 1,
+          "question": "I cook soup ______ my family.",
+          "options": [
+            "to",
+            "for",
+            "with",
+            "at"
+          ],
+          "answer_index": 1,
+          "answer_text": "for",
+          "answer_sentence": "I cook soup for my family."
+        },
+        {
+          "number": 2,
+          "question": "Can you get some apples ______ us?",
+          "options": [
+            "to",
+            "of",
+            "for",
+            "with"
+          ],
+          "answer_index": 2,
+          "answer_text": "for",
+          "answer_sentence": "Can you get some apples for us?"
+        },
+        {
+          "number": 3,
+          "question": "She makes a card ______ her mother.",
+          "options": [
+            "for",
+            "to",
+            "at",
+            "in"
+          ],
+          "answer_index": 0,
+          "answer_text": "for",
+          "answer_sentence": "She makes a card for her mother."
+        },
+        {
+          "number": 4,
+          "question": "They are making a big dinner ______ Dad.",
+          "options": [
+            "to",
+            "with",
+            "for",
+            "at"
+          ],
+          "answer_index": 2,
+          "answer_text": "for",
+          "answer_sentence": "They are making a big dinner for Dad."
+        },
+        {
+          "number": 5,
+          "question": "This gift is ______ you.",
+          "options": [
+            "for",
+            "to",
+            "of",
+            "with"
+          ],
+          "answer_index": 0,
+          "answer_text": "for",
+          "answer_sentence": "This gift is for you."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 11,
+          "question": "I buy a book (for / to) my sister.",
+          "choices": [
+            "for",
+            "to"
+          ],
+          "answer_index": 0,
+          "answer_text": "for",
+          "answer_sentence": "I buy a book for my sister."
+        },
+        {
+          "number": 12,
+          "question": "Please get some water (for / with) Grandma.",
+          "choices": [
+            "for",
+            "with"
+          ],
+          "answer_index": 0,
+          "answer_text": "for",
+          "answer_sentence": "Please get some water for Grandma."
+        },
+        {
+          "number": 13,
+          "question": "She makes a card (for / to) Dad.",
+          "choices": [
+            "for",
+            "to"
+          ],
+          "answer_index": 0,
+          "answer_text": "for",
+          "answer_sentence": "She makes a card for Dad."
+        },
+        {
+          "number": 14,
+          "question": "This cake is (for / to) you.",
+          "choices": [
+            "for",
+            "to"
+          ],
+          "answer_index": 0,
+          "answer_text": "for",
+          "answer_sentence": "This cake is for you."
+        },
+        {
+          "number": 15,
+          "question": "Mum cooks fish soup (for / at) him.",
+          "choices": [
+            "for",
+            "at"
+          ],
+          "answer_index": 0,
+          "answer_text": "for",
+          "answer_sentence": "Mum cooks fish soup for him."
+        }
+      ],
+      "point_number": 1
+    },
+    {
+      "title": "how 引导的特殊疑问句",
+      "mcq": [
+        {
+          "number": 6,
+          "question": "How ______ the soup? It's yummy.",
+          "options": [
+            "are",
+            "is",
+            "do",
+            "does"
+          ],
+          "answer_index": 1,
+          "answer_text": "is",
+          "answer_sentence": "How is the soup? It's yummy."
+        },
+        {
+          "number": 7,
+          "question": "How ______ your parents feel today? They feel excited.",
+          "options": [
+            "do",
+            "does",
+            "is",
+            "are"
+          ],
+          "answer_index": 0,
+          "answer_text": "do",
+          "answer_sentence": "How do your parents feel today? They feel excited."
+        },
+        {
+          "number": 8,
+          "question": "How ______ Lucy help in the kitchen? She cuts the potatoes.",
+          "options": [
+            "do",
+            "is",
+            "does",
+            "are"
+          ],
+          "answer_index": 2,
+          "answer_text": "does",
+          "answer_sentence": "How does Lucy help in the kitchen? She cuts the potatoes."
+        },
+        {
+          "number": 9,
+          "question": "How ______ you feel after dinner? I feel full.",
+          "options": [
+            "do",
+            "does",
+            "is",
+            "are"
+          ],
+          "answer_index": 0,
+          "answer_text": "do",
+          "answer_sentence": "How do you feel after dinner? I feel full."
+        },
+        {
+          "number": 10,
+          "question": "How's the fish? ______ delicious.",
+          "options": [
+            "It's",
+            "They're",
+            "He's",
+            "She's"
+          ],
+          "answer_index": 0,
+          "answer_text": "It's",
+          "answer_sentence": "How's the fish? It's delicious."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 16,
+          "question": "How (is / are) the tomato soup?",
+          "choices": [
+            "is",
+            "are"
+          ],
+          "answer_index": 0,
+          "answer_text": "is",
+          "answer_sentence": "How is the tomato soup?"
+        },
+        {
+          "number": 17,
+          "question": "How (do / does) your father feel?",
+          "choices": [
+            "do",
+            "does"
+          ],
+          "answer_index": 1,
+          "answer_text": "does",
+          "answer_sentence": "How does your father feel?"
+        },
+        {
+          "number": 18,
+          "question": "How (do / does) the children help?",
+          "choices": [
+            "do",
+            "does"
+          ],
+          "answer_index": 0,
+          "answer_text": "do",
+          "answer_sentence": "How do the children help?"
+        },
+        {
+          "number": 19,
+          "question": "How (is / are) the flowers?",
+          "choices": [
+            "is",
+            "are"
+          ],
+          "answer_index": 1,
+          "answer_text": "are",
+          "answer_sentence": "How are the flowers?"
+        },
+        {
+          "number": 20,
+          "question": "How (do / does) you feel?",
+          "choices": [
+            "do",
+            "does"
+          ],
+          "answer_index": 0,
+          "answer_text": "do",
+          "answer_sentence": "How do you feel?"
+        }
+      ],
+      "point_number": 2
+    }
+  ]
+}

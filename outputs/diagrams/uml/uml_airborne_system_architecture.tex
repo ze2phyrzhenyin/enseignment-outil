@@ -1,0 +1,231 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,landscape,margin=10mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,shapes.geometric,fit}
+\renewcommand{\familydefault}{\sfdefault}
+\pagestyle{empty}
+
+\definecolor{umlborder}{HTML}{000000}
+\definecolor{umlfill}{HTML}{FFFFFF}
+
+\tikzset{
+  box/.style={draw=umlborder,line width=0.75pt,fill=umlfill,align=center,inner sep=2mm,font=\fontsize{9.1}{10.8}\selectfont},
+  smallbox/.style={draw=umlborder,line width=0.65pt,fill=umlfill,align=center,inner sep=1.35mm,font=\fontsize{7.4}{8.8}\selectfont},
+  flowbox/.style={draw=umlborder,line width=0.75pt,fill=umlfill,align=center,inner sep=1.7mm,font=\fontsize{8.3}{9.8}\selectfont},
+  decision/.style={diamond,draw=umlborder,line width=0.75pt,fill=umlfill,align=center,inner sep=1.0mm,aspect=2.1,font=\fontsize{8.1}{9.5}\selectfont},
+  pkg/.style={draw=umlborder,line width=0.75pt,fill=umlfill,align=center,inner sep=2mm,font=\fontsize{8.6}{10.2}\selectfont},
+  dep/.style={-{Latex[length=2.2mm,width=1.6mm]},draw=umlborder,line width=0.65pt,dashed},
+  assoc/.style={-{Latex[length=2.4mm,width=1.8mm]},draw=umlborder,line width=0.75pt},
+  ret/.style={-{Latex[length=2.2mm,width=1.6mm]},draw=umlborder,line width=0.65pt,dashed},
+  realize/.style={-{Triangle[open,length=3.0mm,width=3.0mm]},draw=umlborder,line width=0.65pt,dashed},
+  plain/.style={draw=umlborder,line width=0.75pt},
+  lifeline/.style={draw=umlborder,line width=0.5pt,dashed},
+  msg/.style={font=\fontsize{7.1}{8.4}\selectfont,fill=white,inner sep=0.65mm,align=center},
+  mult/.style={font=\fontsize{10.2}{12}\selectfont,fill=white,inner sep=0.5mm,align=center}
+}
+
+\newcommand{\diagramtitle}[1]{%
+  \begin{center}
+    {\fontsize{18}{22}\selectfont\bfseries #1}
+  \end{center}
+  \vspace{-2mm}
+}
+
+\newcommand{\umlclass}[4]{%
+  \begin{minipage}{#1}
+  \centering{\bfseries #2}\par
+  \vspace{0.6mm}\rule{\linewidth}{0.4pt}\vspace{0.7mm}
+  \raggedright\scriptsize #3\par
+  \vspace{0.6mm}\rule{\linewidth}{0.4pt}\vspace{0.7mm}
+  \raggedright\scriptsize #4
+  \end{minipage}
+}
+
+\begin{document}
+
+% ---------------------------------------------------------------------------
+\diagramtitle{Package Diagram}
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\path[use as bounding box] (0,0) rectangle (27.4,16.0);
+
+\node[pkg,minimum width=4.2cm,minimum height=0.95cm] (root) at (13.7,13.75) {newability.airborne};
+
+\node[pkg,minimum width=4.7cm,minimum height=0.95cm] (arduino) at (4.2,11.2) {newability.airborne.arduino};
+\node[pkg,minimum width=4.45cm,minimum height=0.95cm] (proxy) at (12.75,11.2) {newability.airborne.proxy};
+\node[pkg,minimum width=4.45cm,minimum height=0.95cm] (rejeu) at (21.55,11.2) {newability.airborne.rejeu};
+
+\node[pkg,minimum width=4.1cm,minimum height=0.95cm] (ivy) at (13.2,7.65) {newability.airborne.ivy};
+\node[pkg,minimum width=5.0cm,minimum height=0.95cm] (codec) at (19.25,7.65) {newability.airborne.rejeu.codec};
+\node[pkg,minimum width=4.9cm,minimum height=0.95cm] (order) at (24.85,7.65) {newability.airborne.rejeu.order};
+\node[pkg,minimum width=5.05cm,minimum height=0.95cm] (model) at (19.25,4.45) {newability.airborne.rejeu.model};
+
+\draw[dep] (root.south west) -- ++(-5.0,-0.55) -- (arduino.north);
+\draw[dep] (root.south) -- (proxy.north);
+\draw[dep] (root.south east) -- ++(4.9,-0.55) -- (rejeu.north);
+
+\draw[dep] ([yshift=1.7mm]proxy.west) -- ([yshift=1.7mm]arduino.east);
+\draw[dep] ([yshift=-1.7mm]arduino.east) -- ([yshift=-1.7mm]proxy.west);
+\draw[dep] (proxy.east) -- (rejeu.west);
+
+\draw[dep] (rejeu.south west) -- (ivy.north);
+\draw[dep] (rejeu.south) -- (codec.north);
+\draw[dep] (rejeu.south east) -- (order.north);
+
+\draw[dep] (ivy.south east) -- (model.north west);
+\draw[dep] (codec.south west) -- (model.north east);
+\draw[dep] (order.west) -- (codec.east);
+\end{tikzpicture}
+\end{center}
+\newpage
+
+% ---------------------------------------------------------------------------
+\diagramtitle{Command Routing Sequence Diagram}
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\path[use as bounding box] (0,0) rectangle (27.4,16.0);
+
+\node[smallbox,minimum width=1.95cm] (ground) at (0.95,14.2) {Ground\\Station};
+\node[smallbox,minimum width=2.65cm] (bridge) at (3.55,14.2) {AirborneIvy\\Bridge};
+\node[smallbox,minimum width=2.0cm] (frame) at (6.25,14.2) {ProxyFrame};
+\node[smallbox,minimum width=2.35cm] (service) at (8.9,14.2) {RejeuService};
+\node[smallbox,minimum width=2.55cm] (dispatcher) at (11.65,14.2) {GroundOrder\\Dispatcher};
+\node[smallbox,minimum width=2.45cm] (rejeuEncoder) at (14.45,14.2) {RejeuOrder\\Encoder};
+\node[smallbox,minimum width=2.35cm] (ivy) at (17.15,14.2) {IvySession\\Rejeu};
+\node[smallbox,minimum width=2.2cm] (arduino) at (19.85,14.2) {Arduino\\Bridge};
+\node[smallbox,minimum width=2.45cm] (arduinoEncoder) at (22.45,14.2) {ArduinoCommand\\Encoder};
+\node[smallbox,minimum width=2.55cm] (serial) at (25.25,14.2) {ArduinoSerialLink\\WUCAM};
+
+\foreach \n in {ground,bridge,frame,service,dispatcher,rejeuEncoder,ivy,arduino,arduinoEncoder,serial} {
+  \draw[lifeline] (\n.south) -- ++(0,-12.45);
+}
+
+\draw[assoc] (0.95,13.2) -- node[msg,above] {GroundToAir ORDER} (3.55,13.2);
+\draw[assoc] (3.55,12.45) -- node[msg,above] {parse(line)} (6.25,12.45);
+\draw[ret] (6.25,11.7) -- node[msg,above] {ORDER frame} (3.55,11.7);
+
+\node[msg,anchor=west] at (7.85,10.65) {IVY route};
+\draw[assoc] (3.55,10.05) -- node[msg,above] {sendGroundOrder(kind, fields)} (8.9,10.05);
+\draw[assoc] (8.9,9.25) -- node[msg,above] {dispatch(kind, fields)} (11.65,9.25);
+\draw[assoc] (11.65,8.45) -- node[msg,above] {encode order} (14.45,8.45);
+\draw[ret] (14.45,7.65) -- node[msg,above] {RejeuOutboundMessage} (11.65,7.65);
+\draw[assoc] (11.65,6.85) -- node[msg,above] {CommandSender.send} (8.9,6.85);
+\draw[assoc] (8.9,6.05) -- node[msg,above] {send(message)} (17.15,6.05);
+
+\node[msg,anchor=west] at (18.95,5.55) {ARDUINO route};
+\draw[assoc] (3.55,4.75) -- node[msg,above] {sendGroundOrder(kind, fields)} (19.85,4.75);
+\draw[assoc] (19.85,3.95) -- node[msg,above] {encode(kind, fields)} (22.45,3.95);
+\draw[ret] (22.45,3.15) -- node[msg,above] {CMD line} (19.85,3.15);
+\draw[assoc] (19.85,2.35) -- node[msg,above] {writeLine(CMD)} (25.25,2.35);
+\draw[ret] (25.25,1.55) -- node[msg,above] {TX / ACK / status} (19.85,1.55);
+\draw[ret] (19.85,0.85) -- node[msg,above] {ProxyFrame.line} (3.55,0.85);
+
+\draw[ret] (17.15,5.25) -- node[msg,above] {raw command accepted} (3.55,5.25);
+\draw[assoc] (3.55,0.25) -- node[msg,above] {AirToGround ACK / status} (0.95,0.25);
+\end{tikzpicture}
+\end{center}
+\newpage
+
+% ---------------------------------------------------------------------------
+\diagramtitle{Downlink Data / Event Flow Diagram}
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\path[use as bounding box] (0,0) rectangle (27.4,16.0);
+
+\node[flowbox,minimum width=3.0cm,minimum height=0.9cm] (rejeuEvent) at (2.0,12.7) {Rejeu Ivy event};
+\node[flowbox,minimum width=3.0cm,minimum height=0.9cm] (ivySession) at (6.0,12.7) {IvySession};
+\node[flowbox,minimum width=3.0cm,minimum height=0.9cm] (rejeuService) at (10.0,12.7) {RejeuService};
+\node[flowbox,minimum width=3.2cm,minimum height=0.9cm] (decoder) at (14.25,12.7) {RejeuEventDecoder};
+\node[flowbox,minimum width=3.5cm,minimum height=0.9cm] (formatter) at (18.9,12.7) {ProxyNotification\\Formatter};
+
+\node[flowbox,minimum width=3.0cm,minimum height=0.9cm] (serialLine) at (2.0,6.9) {Serial line};
+\node[flowbox,minimum width=3.0cm,minimum height=0.9cm] (arduinoBridge) at (6.0,6.9) {ArduinoBridge};
+\node[flowbox,minimum width=3.5cm,minimum height=0.9cm] (arduinoFormatter) at (10.55,6.9) {ArduinoProxyFrame\\Formatter};
+\node[flowbox,minimum width=3.1cm,minimum height=0.9cm] (arduinoFrame) at (15.0,6.9) {ProxyFrame};
+
+\node[flowbox,minimum width=3.05cm,minimum height=1.05cm] (filter) at (22.4,9.95) {activeMode\\filter};
+\node[flowbox,minimum width=3.3cm,minimum height=1.0cm] (broadcast) at (22.4,6.7) {AirborneIvyBridge\\broadcast};
+\node[flowbox,minimum width=2.6cm,minimum height=0.9cm] (airToGround) at (25.7,6.7) {AirToGround};
+\node[flowbox,minimum width=2.4cm,minimum height=0.9cm] (ground) at (25.7,4.3) {Ground\\Station};
+
+\draw[assoc] (rejeuEvent) -- (ivySession);
+\draw[assoc] (ivySession) -- (rejeuService);
+\draw[assoc] (rejeuService) -- (decoder);
+\draw[assoc] (decoder) -- (formatter);
+\draw[assoc] (formatter.east) -- ++(1.1,0) |- (filter.north west);
+
+\draw[assoc] (serialLine) -- (arduinoBridge);
+\draw[assoc] (arduinoBridge) -- (arduinoFormatter);
+\draw[assoc] (arduinoFormatter) -- (arduinoFrame);
+\draw[assoc] (arduinoFrame.east) -- ++(1.4,0) |- (filter.south west);
+
+\draw[assoc] (filter.south) -- (broadcast.north);
+\draw[assoc] (broadcast) -- (airToGround);
+\draw[assoc] (airToGround.south) -- (ground.north);
+
+\node[msg,anchor=west] at (20.65,11.15) {IVY mode: Rejeu events};
+\node[msg,anchor=west] at (20.65,8.75) {ARDUINO mode: Arduino events};
+\end{tikzpicture}
+\end{center}
+\newpage
+
+% ---------------------------------------------------------------------------
+\diagramtitle{Airborne Bridge Core Class Diagram}
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\path[use as bounding box] (0,0) rectangle (27.4,16.0);
+
+\node[box] (main) at (13.7,13.4)
+  {\umlclass{3.15cm}{Main}
+  { }
+  {+ main(args)}};
+
+\node[box] (formatter) at (21.4,13.4)
+  {\umlclass{4.25cm}{ProxyNotificationFormatter}
+  { }
+  {+ eventLine(event)}};
+
+\node[box] (service) at (4.95,8.55)
+  {\umlclass{5.35cm}{RejeuService}
+  {- ivySession : IvySession\\- groundOrders : GroundOrderDispatcher\\- listeners : List\textless RejeuListener\textgreater}
+  {+ connect()\\+ disconnect()\\+ subscribe(listener)\\+ sendGroundOrder(kind, fields)}};
+
+\node[box] (bridge) at (13.7,8.55)
+  {\umlclass{5.05cm}{AirborneIvyBridge}
+  {- service : RejeuService\\- arduinoBridge : ArduinoBridge\\- activeMode : String\\- bus : Ivy}
+  {+ start()\\+ stop()\\+ broadcast(line)\\+ setArduinoBridge(bridge)}};
+
+\node[box] (arduino) at (22.65,8.55)
+  {\umlclass{5.45cm}{ArduinoBridge}
+  {- formatter : ArduinoProxyFrameFormatter\\- commandEncoder : ArduinoCommandEncoder\\- serialLink : ArduinoSerialLink}
+  {+ start()\\+ stop()\\+ sendGroundOrder(kind, fields)\\+ requestFlightPlanSnapshot()}};
+
+\node[box] (listener) at (4.95,3.45)
+  {\umlclass{3.85cm}{\textless\textless interface\textgreater\textgreater\\RejeuListener}
+  { }
+  {+ onEvent(event)\\+ onStatus(status)}};
+
+\draw[dep] (main.south west) -- (service.north east);
+\draw[dep] (main.south) -- (bridge.north);
+\draw[dep] (main.south east) -- (arduino.north west);
+\draw[dep] (main.east) -- (formatter.west);
+
+\draw[plain] (bridge.west) -- (service.east);
+\node[mult] at (10.75,8.9) {1};
+\node[mult] at (8.0,8.9) {1};
+
+\draw[plain] (bridge.east) -- (arduino.west);
+\node[mult] at (16.85,8.9) {1};
+\node[mult] at (19.65,8.9) {0..1};
+
+\draw[plain] (service.south) -- (listener.north);
+\node[mult] at (5.4,6.2) {1};
+\node[mult] at (5.5,4.95) {0..*};
+
+\end{tikzpicture}
+\end{center}
+
+\end{document}

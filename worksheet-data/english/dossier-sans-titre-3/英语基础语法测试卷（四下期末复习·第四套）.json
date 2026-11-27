@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.0",
+  "title": "英语基础语法测试卷（四下期末复习·第四套）",
+  "set_label": "第四套",
+  "rendering": {
+    "fontsize": "11pt",
+    "geometry": "margin=1.65cm",
+    "linestretch": 1.28,
+    "option_layout": "two_per_line"
+  },
+  "generation_rules": {
+    "mcq_option_order": "fixed_within_knowledge_point",
+    "notes": "Based on the available pages 1-5 and 9-10 from source-materials/english/dossier-sans-titre-3."
+  },
+  "knowledge_points": [
+    {
+      "title": "Thank you for... 的用法",
+      "mcq": [
+        {
+          "number": 1,
+          "question": "Thank you for ______ me.",
+          "options": [
+            "help",
+            "helping",
+            "helps",
+            "helped"
+          ],
+          "answer_index": 1,
+          "answer_text": "helping",
+          "answer_sentence": "Thank you for helping me."
+        },
+        {
+          "number": 2,
+          "question": "Thank you for your ______.",
+          "options": [
+            "help",
+            "helping",
+            "helps",
+            "helped"
+          ],
+          "answer_index": 0,
+          "answer_text": "help",
+          "answer_sentence": "Thank you for your help."
+        },
+        {
+          "number": 3,
+          "question": "Thank you for ______ with me.",
+          "options": [
+            "play",
+            "plays",
+            "playing",
+            "played"
+          ],
+          "answer_index": 2,
+          "answer_text": "playing",
+          "answer_sentence": "Thank you for playing with me."
+        },
+        {
+          "number": 4,
+          "question": "Thank you for ______ care of us.",
+          "options": [
+            "take",
+            "takes",
+            "taking",
+            "took"
+          ],
+          "answer_index": 2,
+          "answer_text": "taking",
+          "answer_sentence": "Thank you for taking care of us."
+        },
+        {
+          "number": 5,
+          "question": "Thank you for ______ my bike.",
+          "options": [
+            "fix",
+            "fixing",
+            "fixes",
+            "fixed"
+          ],
+          "answer_index": 1,
+          "answer_text": "fixing",
+          "answer_sentence": "Thank you for fixing my bike."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 11,
+          "question": "Thank you for (helping / help) me carry the box.",
+          "choices": [
+            "helping",
+            "help"
+          ],
+          "answer_index": 0,
+          "answer_text": "helping",
+          "answer_sentence": "Thank you for helping me carry the box."
+        },
+        {
+          "number": 12,
+          "question": "Thank you for your (help / helping).",
+          "choices": [
+            "help",
+            "helping"
+          ],
+          "answer_index": 0,
+          "answer_text": "help",
+          "answer_sentence": "Thank you for your help."
+        },
+        {
+          "number": 13,
+          "question": "Thank you for (making / make) a cake for us.",
+          "choices": [
+            "making",
+            "make"
+          ],
+          "answer_index": 0,
+          "answer_text": "making",
+          "answer_sentence": "Thank you for making a cake for us."
+        },
+        {
+          "number": 14,
+          "question": "Thanks for (come / coming) today.",
+          "choices": [
+            "come",
+            "coming"
+          ],
+          "answer_index": 1,
+          "answer_text": "coming",
+          "answer_sentence": "Thanks for coming today."
+        },
+        {
+          "number": 15,
+          "question": "Thank you for (reading / read) my card.",
+          "choices": [
+            "reading",
+            "read"
+          ],
+          "answer_index": 0,
+          "answer_text": "reading",
+          "answer_sentence": "Thank you for reading my card."
+        }
+      ],
+      "point_number": 1
+    },
+    {
+      "title": "share 的用法",
+      "mcq": [
+        {
+          "number": 6,
+          "question": "Let's share the books ______ our friends.",
+          "options": [
+            "to",
+            "with",
+            "in",
+            "for"
+          ],
+          "answer_index": 1,
+          "answer_text": "with",
+          "answer_sentence": "Let's share the books with our friends."
+        },
+        {
+          "number": 7,
+          "question": "Would you mind sharing a table ______ me?",
+          "options": [
+            "in",
+            "to",
+            "with",
+            "of"
+          ],
+          "answer_index": 2,
+          "answer_text": "with",
+          "answer_sentence": "Would you mind sharing a table with me?"
+        },
+        {
+          "number": 8,
+          "question": "She shares her cake ______ her brother.",
+          "options": [
+            "with",
+            "to",
+            "at",
+            "in"
+          ],
+          "answer_index": 0,
+          "answer_text": "with",
+          "answer_sentence": "She shares her cake with her brother."
+        },
+        {
+          "number": 9,
+          "question": "We can share the apples ______ them.",
+          "options": [
+            "for",
+            "of",
+            "with",
+            "to"
+          ],
+          "answer_index": 2,
+          "answer_text": "with",
+          "answer_sentence": "We can share the apples with them."
+        },
+        {
+          "number": 10,
+          "question": "Don't forget to share your toys ______ others.",
+          "options": [
+            "with",
+            "to",
+            "in",
+            "at"
+          ],
+          "answer_index": 0,
+          "answer_text": "with",
+          "answer_sentence": "Don't forget to share your toys with others."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 16,
+          "question": "Share your pencils (with / to) me.",
+          "choices": [
+            "with",
+            "to"
+          ],
+          "answer_index": 0,
+          "answer_text": "with",
+          "answer_sentence": "Share your pencils with me."
+        },
+        {
+          "number": 17,
+          "question": "They share dinner (with / in) their grandparents.",
+          "choices": [
+            "with",
+            "in"
+          ],
+          "answer_index": 0,
+          "answer_text": "with",
+          "answer_sentence": "They share dinner with their grandparents."
+        },
+        {
+          "number": 18,
+          "question": "Would you mind sharing the sofa (with / to) us?",
+          "choices": [
+            "with",
+            "to"
+          ],
+          "answer_index": 0,
+          "answer_text": "with",
+          "answer_sentence": "Would you mind sharing the sofa with us?"
+        },
+        {
+          "number": 19,
+          "question": "Let's share this room (with / for) Jane.",
+          "choices": [
+            "with",
+            "for"
+          ],
+          "answer_index": 0,
+          "answer_text": "with",
+          "answer_sentence": "Let's share this room with Jane."
+        },
+        {
+          "number": 20,
+          "question": "He shares his story (with / of) the class.",
+          "choices": [
+            "with",
+            "of"
+          ],
+          "answer_index": 0,
+          "answer_text": "with",
+          "answer_sentence": "He shares his story with the class."
+        }
+      ],
+      "point_number": 2
+    }
+  ]
+}

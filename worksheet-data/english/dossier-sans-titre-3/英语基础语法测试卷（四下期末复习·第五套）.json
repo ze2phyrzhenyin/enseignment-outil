@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.0",
+  "title": "英语基础语法测试卷（四下期末复习·第五套）",
+  "set_label": "第五套",
+  "rendering": {
+    "fontsize": "11pt",
+    "geometry": "margin=1.65cm",
+    "linestretch": 1.28,
+    "option_layout": "two_per_line"
+  },
+  "generation_rules": {
+    "mcq_option_order": "fixed_within_knowledge_point",
+    "notes": "Based on the available pages 1-5 and 9-10 from source-materials/english/dossier-sans-titre-3."
+  },
+  "knowledge_points": [
+    {
+      "title": "序数词 first, second, third 的用法",
+      "mcq": [
+        {
+          "number": 1,
+          "question": "She is the ______ student in the line.",
+          "options": [
+            "two",
+            "second",
+            "three",
+            "five"
+          ],
+          "answer_index": 1,
+          "answer_text": "second",
+          "answer_sentence": "She is the second student in the line."
+        },
+        {
+          "number": 2,
+          "question": "There are ______ birds in the tree.",
+          "options": [
+            "five",
+            "fifth",
+            "second",
+            "first"
+          ],
+          "answer_index": 0,
+          "answer_text": "five",
+          "answer_sentence": "There are five birds in the tree."
+        },
+        {
+          "number": 3,
+          "question": "Thursday is the ______ day of the week.",
+          "options": [
+            "five",
+            "fifth",
+            "second",
+            "three"
+          ],
+          "answer_index": 1,
+          "answer_text": "fifth",
+          "answer_sentence": "Thursday is the fifth day of the week."
+        },
+        {
+          "number": 4,
+          "question": "I live on the ______ floor.",
+          "options": [
+            "three",
+            "third",
+            "two",
+            "one"
+          ],
+          "answer_index": 1,
+          "answer_text": "third",
+          "answer_sentence": "I live on the third floor."
+        },
+        {
+          "number": 5,
+          "question": "Today is my sister's ______ birthday.",
+          "options": [
+            "three",
+            "fifth",
+            "third",
+            "two"
+          ],
+          "answer_index": 2,
+          "answer_text": "third",
+          "answer_sentence": "Today is my sister's third birthday."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 11,
+          "question": "There are (three / third) rooms on this floor.",
+          "choices": [
+            "three",
+            "third"
+          ],
+          "answer_index": 0,
+          "answer_text": "three",
+          "answer_sentence": "There are three rooms on this floor."
+        },
+        {
+          "number": 12,
+          "question": "Mr Brown is my (one / first) teacher.",
+          "choices": [
+            "one",
+            "first"
+          ],
+          "answer_index": 1,
+          "answer_text": "first",
+          "answer_sentence": "Mr Brown is my first teacher."
+        },
+        {
+          "number": 13,
+          "question": "The (two / second) one is my classmate.",
+          "choices": [
+            "two",
+            "second"
+          ],
+          "answer_index": 1,
+          "answer_text": "second",
+          "answer_sentence": "The second one is my classmate."
+        },
+        {
+          "number": 14,
+          "question": "Monday is the (second / two) day of the week.",
+          "choices": [
+            "second",
+            "two"
+          ],
+          "answer_index": 0,
+          "answer_text": "second",
+          "answer_sentence": "Monday is the second day of the week."
+        },
+        {
+          "number": 15,
+          "question": "The library is on the (third / three) floor.",
+          "choices": [
+            "third",
+            "three"
+          ],
+          "answer_index": 0,
+          "answer_text": "third",
+          "answer_sentence": "The library is on the third floor."
+        }
+      ],
+      "point_number": 1
+    },
+    {
+      "title": "help 的用法",
+      "mcq": [
+        {
+          "number": 6,
+          "question": "Let's ______ the old man carry the heavy bag.",
+          "options": [
+            "help",
+            "helps",
+            "helping",
+            "to help"
+          ],
+          "answer_index": 0,
+          "answer_text": "help",
+          "answer_sentence": "Let's help the old man carry the heavy bag."
+        },
+        {
+          "number": 7,
+          "question": "A helpful student always ______ his classmates.",
+          "options": [
+            "help",
+            "helps",
+            "helping",
+            "helped"
+          ],
+          "answer_index": 1,
+          "answer_text": "helps",
+          "answer_sentence": "A helpful student always helps his classmates."
+        },
+        {
+          "number": 8,
+          "question": "My mother helps me ______ my homework.",
+          "options": [
+            "to",
+            "with",
+            "for",
+            "of"
+          ],
+          "answer_index": 1,
+          "answer_text": "with",
+          "answer_sentence": "My mother helps me with my homework."
+        },
+        {
+          "number": 9,
+          "question": "Can you ______ me?",
+          "options": [
+            "help",
+            "helps",
+            "helping",
+            "helped"
+          ],
+          "answer_index": 0,
+          "answer_text": "help",
+          "answer_sentence": "Can you help me?"
+        },
+        {
+          "number": 10,
+          "question": "I help my mum ______ dinner.",
+          "options": [
+            "cook",
+            "cooks",
+            "cooking",
+            "cooked"
+          ],
+          "answer_index": 0,
+          "answer_text": "cook",
+          "answer_sentence": "I help my mum cook dinner."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 16,
+          "question": "Can you (help / helps) me?",
+          "choices": [
+            "help",
+            "helps"
+          ],
+          "answer_index": 0,
+          "answer_text": "help",
+          "answer_sentence": "Can you help me?"
+        },
+        {
+          "number": 17,
+          "question": "She (help / helps) her grandma every day.",
+          "choices": [
+            "help",
+            "helps"
+          ],
+          "answer_index": 1,
+          "answer_text": "helps",
+          "answer_sentence": "She helps her grandma every day."
+        },
+        {
+          "number": 18,
+          "question": "Let's help him (carry / carries) the bag.",
+          "choices": [
+            "carry",
+            "carries"
+          ],
+          "answer_index": 0,
+          "answer_text": "carry",
+          "answer_sentence": "Let's help him carry the bag."
+        },
+        {
+          "number": 19,
+          "question": "My dad helps me (with / to) English.",
+          "choices": [
+            "with",
+            "to"
+          ],
+          "answer_index": 0,
+          "answer_text": "with",
+          "answer_sentence": "My dad helps me with English."
+        },
+        {
+          "number": 20,
+          "question": "We want to (help / helps) the little girl.",
+          "choices": [
+            "help",
+            "helps"
+          ],
+          "answer_index": 0,
+          "answer_text": "help",
+          "answer_sentence": "We want to help the little girl."
+        }
+      ],
+      "point_number": 2
+    }
+  ]
+}

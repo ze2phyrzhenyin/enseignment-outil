@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.0",
+  "title": "英语基础语法测试卷（四下期末复习·第三套）",
+  "set_label": "第三套",
+  "rendering": {
+    "fontsize": "11pt",
+    "geometry": "margin=1.65cm",
+    "linestretch": 1.28,
+    "option_layout": "two_per_line"
+  },
+  "generation_rules": {
+    "mcq_option_order": "fixed_within_knowledge_point",
+    "notes": "Based on the available pages 1-5 and 9-10 from source-materials/english/dossier-sans-titre-3."
+  },
+  "knowledge_points": [
+    {
+      "title": "现在进行时的句型",
+      "mcq": [
+        {
+          "number": 1,
+          "question": "She ______ washing the clothes now.",
+          "options": [
+            "is",
+            "are",
+            "am",
+            "be"
+          ],
+          "answer_index": 0,
+          "answer_text": "is",
+          "answer_sentence": "She is washing the clothes now."
+        },
+        {
+          "number": 2,
+          "question": "They ______ cleaning the room at the moment.",
+          "options": [
+            "is",
+            "are",
+            "am",
+            "do"
+          ],
+          "answer_index": 1,
+          "answer_text": "are",
+          "answer_sentence": "They are cleaning the room at the moment."
+        },
+        {
+          "number": 3,
+          "question": "______ your mother cooking soup in the kitchen?",
+          "options": [
+            "Are",
+            "Is",
+            "Does",
+            "Do"
+          ],
+          "answer_index": 1,
+          "answer_text": "Is",
+          "answer_sentence": "Is your mother cooking soup in the kitchen?"
+        },
+        {
+          "number": 4,
+          "question": "What ______ the boys doing beside the lake?",
+          "options": [
+            "is",
+            "are",
+            "do",
+            "does"
+          ],
+          "answer_index": 1,
+          "answer_text": "are",
+          "answer_sentence": "What are the boys doing beside the lake?"
+        },
+        {
+          "number": 5,
+          "question": "Are the twins buying snacks? Yes, ______.",
+          "options": [
+            "they are",
+            "they do",
+            "they aren't",
+            "we are"
+          ],
+          "answer_index": 0,
+          "answer_text": "they are",
+          "answer_sentence": "Are the twins buying snacks? Yes, they are."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 11,
+          "question": "My father (is / are) reading a newspaper now.",
+          "choices": [
+            "is",
+            "are"
+          ],
+          "answer_index": 0,
+          "answer_text": "is",
+          "answer_sentence": "My father is reading a newspaper now."
+        },
+        {
+          "number": 12,
+          "question": "The children are (play / playing) in the playground.",
+          "choices": [
+            "play",
+            "playing"
+          ],
+          "answer_index": 1,
+          "answer_text": "playing",
+          "answer_sentence": "The children are playing in the playground."
+        },
+        {
+          "number": 13,
+          "question": "(Is / Are) Mike making a cake now?",
+          "choices": [
+            "Is",
+            "Are"
+          ],
+          "answer_index": 0,
+          "answer_text": "Is",
+          "answer_sentence": "Is Mike making a cake now?"
+        },
+        {
+          "number": 14,
+          "question": "No, she (isn't / aren't) cooking dinner.",
+          "choices": [
+            "isn't",
+            "aren't"
+          ],
+          "answer_index": 0,
+          "answer_text": "isn't",
+          "answer_sentence": "No, she isn't cooking dinner."
+        },
+        {
+          "number": 15,
+          "question": "What are you (do / doing) now?",
+          "choices": [
+            "do",
+            "doing"
+          ],
+          "answer_index": 1,
+          "answer_text": "doing",
+          "answer_sentence": "What are you doing now?"
+        }
+      ],
+      "point_number": 1
+    },
+    {
+      "title": "情态动词 can 的用法",
+      "mcq": [
+        {
+          "number": 6,
+          "question": "The traffic light is red. We ______ cross the road now.",
+          "options": [
+            "can",
+            "can't",
+            "do",
+            "don't"
+          ],
+          "answer_index": 1,
+          "answer_text": "can't",
+          "answer_sentence": "The traffic light is red. We can't cross the road now."
+        },
+        {
+          "number": 7,
+          "question": "Birds ______ fly in the sky.",
+          "options": [
+            "can't",
+            "can",
+            "are",
+            "do"
+          ],
+          "answer_index": 1,
+          "answer_text": "can",
+          "answer_sentence": "Birds can fly in the sky."
+        },
+        {
+          "number": 8,
+          "question": "Can Helen draw pictures? Yes, ______.",
+          "options": [
+            "she can",
+            "he can",
+            "she does",
+            "he does"
+          ],
+          "answer_index": 0,
+          "answer_text": "she can",
+          "answer_sentence": "Can Helen draw pictures? Yes, she can."
+        },
+        {
+          "number": 9,
+          "question": "Can he ______?",
+          "options": [
+            "runs",
+            "running",
+            "skate",
+            "skates"
+          ],
+          "answer_index": 2,
+          "answer_text": "skate",
+          "answer_sentence": "Can he skate?"
+        },
+        {
+          "number": 10,
+          "question": "It's rainy. We ______ play football outside.",
+          "options": [
+            "can",
+            "can't",
+            "are",
+            "don't"
+          ],
+          "answer_index": 1,
+          "answer_text": "can't",
+          "answer_sentence": "It's rainy. We can't play football outside."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 16,
+          "question": "Ducks (can / can't) swim.",
+          "choices": [
+            "can",
+            "can't"
+          ],
+          "answer_index": 0,
+          "answer_text": "can",
+          "answer_sentence": "Ducks can swim."
+        },
+        {
+          "number": 17,
+          "question": "You (can / can't) run in the cinema.",
+          "choices": [
+            "can",
+            "can't"
+          ],
+          "answer_index": 1,
+          "answer_text": "can't",
+          "answer_sentence": "You can't run in the cinema."
+        },
+        {
+          "number": 18,
+          "question": "Can you (play / playing) the piano?",
+          "choices": [
+            "play",
+            "playing"
+          ],
+          "answer_index": 0,
+          "answer_text": "play",
+          "answer_sentence": "Can you play the piano?"
+        },
+        {
+          "number": 19,
+          "question": "He can't (dance / dancing).",
+          "choices": [
+            "dance",
+            "dancing"
+          ],
+          "answer_index": 0,
+          "answer_text": "dance",
+          "answer_sentence": "He can't dance."
+        },
+        {
+          "number": 20,
+          "question": "She can skate, but I (can / can't).",
+          "choices": [
+            "can",
+            "can't"
+          ],
+          "answer_index": 1,
+          "answer_text": "can't",
+          "answer_sentence": "She can skate, but I can't."
+        }
+      ],
+      "point_number": 2
+    }
+  ]
+}

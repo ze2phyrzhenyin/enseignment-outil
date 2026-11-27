@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.0",
+  "title": "英语基础语法测试卷（四下期末复习·第六套）",
+  "set_label": "第六套",
+  "rendering": {
+    "fontsize": "11pt",
+    "geometry": "margin=1.65cm",
+    "linestretch": 1.28,
+    "option_layout": "two_per_line"
+  },
+  "generation_rules": {
+    "mcq_option_order": "fixed_within_knowledge_point",
+    "notes": "Based on the available pages 1-5 and 9-10 from source-materials/english/dossier-sans-titre-3."
+  },
+  "knowledge_points": [
+    {
+      "title": "let 的用法",
+      "mcq": [
+        {
+          "number": 1,
+          "question": "Let's ______ a fruit salad at home.",
+          "options": [
+            "make",
+            "makes",
+            "making",
+            "to make"
+          ],
+          "answer_index": 0,
+          "answer_text": "make",
+          "answer_sentence": "Let's make a fruit salad at home."
+        },
+        {
+          "number": 2,
+          "question": "Let ______ have a look.",
+          "options": [
+            "I",
+            "me",
+            "my",
+            "mine"
+          ],
+          "answer_index": 1,
+          "answer_text": "me",
+          "answer_sentence": "Let me have a look."
+        },
+        {
+          "number": 3,
+          "question": "Let ______ dance with us.",
+          "options": [
+            "she",
+            "her",
+            "hers",
+            "he"
+          ],
+          "answer_index": 1,
+          "answer_text": "her",
+          "answer_sentence": "Let her dance with us."
+        },
+        {
+          "number": 4,
+          "question": "Let ______ go home. It's late.",
+          "options": [
+            "him",
+            "he",
+            "his",
+            "they"
+          ],
+          "answer_index": 0,
+          "answer_text": "him",
+          "answer_sentence": "Let him go home. It's late."
+        },
+        {
+          "number": 5,
+          "question": "Let us ______ the room.",
+          "options": [
+            "clean",
+            "cleans",
+            "cleaning",
+            "to clean"
+          ],
+          "answer_index": 0,
+          "answer_text": "clean",
+          "answer_sentence": "Let us clean the room."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 11,
+          "question": "Let's (have / to have) a music lesson.",
+          "choices": [
+            "have",
+            "to have"
+          ],
+          "answer_index": 0,
+          "answer_text": "have",
+          "answer_sentence": "Let's have a music lesson."
+        },
+        {
+          "number": 12,
+          "question": "Let (me / I) help you.",
+          "choices": [
+            "me",
+            "I"
+          ],
+          "answer_index": 0,
+          "answer_text": "me",
+          "answer_sentence": "Let me help you."
+        },
+        {
+          "number": 13,
+          "question": "Let (they / them) go to the library.",
+          "choices": [
+            "they",
+            "them"
+          ],
+          "answer_index": 1,
+          "answer_text": "them",
+          "answer_sentence": "Let them go to the library."
+        },
+        {
+          "number": 14,
+          "question": "Let her (dance / dancing).",
+          "choices": [
+            "dance",
+            "dancing"
+          ],
+          "answer_index": 0,
+          "answer_text": "dance",
+          "answer_sentence": "Let her dance."
+        },
+        {
+          "number": 15,
+          "question": "Let's (help / helping) the little girl.",
+          "choices": [
+            "help",
+            "helping"
+          ],
+          "answer_index": 0,
+          "answer_text": "help",
+          "answer_sentence": "Let's help the little girl."
+        }
+      ],
+      "point_number": 1
+    },
+    {
+      "title": "It's time to... 和 It's time for... 的用法",
+      "mcq": [
+        {
+          "number": 6,
+          "question": "It's time ______ play basketball.",
+          "options": [
+            "for",
+            "to",
+            "with",
+            "of"
+          ],
+          "answer_index": 1,
+          "answer_text": "to",
+          "answer_sentence": "It's time to play basketball."
+        },
+        {
+          "number": 7,
+          "question": "It's time ______ lunch.",
+          "options": [
+            "to",
+            "for",
+            "with",
+            "of"
+          ],
+          "answer_index": 1,
+          "answer_text": "for",
+          "answer_sentence": "It's time for lunch."
+        },
+        {
+          "number": 8,
+          "question": "It's time ______ English class.",
+          "options": [
+            "to",
+            "for",
+            "at",
+            "of"
+          ],
+          "answer_index": 1,
+          "answer_text": "for",
+          "answer_sentence": "It's time for English class."
+        },
+        {
+          "number": 9,
+          "question": "It's time ______ swim. Come on!",
+          "options": [
+            "for",
+            "to",
+            "with",
+            "in"
+          ],
+          "answer_index": 1,
+          "answer_text": "to",
+          "answer_sentence": "It's time to swim. Come on!"
+        },
+        {
+          "number": 10,
+          "question": "Is it time ______ go home?",
+          "options": [
+            "for",
+            "to",
+            "with",
+            "of"
+          ],
+          "answer_index": 1,
+          "answer_text": "to",
+          "answer_sentence": "Is it time to go home?"
+        }
+      ],
+      "either_or": [
+        {
+          "number": 16,
+          "question": "It's time (to / for) breakfast.",
+          "choices": [
+            "to",
+            "for"
+          ],
+          "answer_index": 1,
+          "answer_text": "for",
+          "answer_sentence": "It's time for breakfast."
+        },
+        {
+          "number": 17,
+          "question": "It's time (to / for) get up.",
+          "choices": [
+            "to",
+            "for"
+          ],
+          "answer_index": 0,
+          "answer_text": "to",
+          "answer_sentence": "It's time to get up."
+        },
+        {
+          "number": 18,
+          "question": "It's time (to / for) school.",
+          "choices": [
+            "to",
+            "for"
+          ],
+          "answer_index": 1,
+          "answer_text": "for",
+          "answer_sentence": "It's time for school."
+        },
+        {
+          "number": 19,
+          "question": "It's time (to / for) have dinner.",
+          "choices": [
+            "to",
+            "for"
+          ],
+          "answer_index": 0,
+          "answer_text": "to",
+          "answer_sentence": "It's time to have dinner."
+        },
+        {
+          "number": 20,
+          "question": "Is it time (to / for) bed?",
+          "choices": [
+            "to",
+            "for"
+          ],
+          "answer_index": 1,
+          "answer_text": "for",
+          "answer_sentence": "Is it time for bed?"
+        }
+      ],
+      "point_number": 2
+    }
+  ]
+}

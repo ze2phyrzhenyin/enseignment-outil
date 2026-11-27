@@ -1,0 +1,193 @@
+\documentclass{article}
+\usepackage[paperwidth=20.48cm,paperheight=13.79cm,margin=0cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+\renewcommand{\familydefault}{\sfdefault}
+\pagestyle{empty}
+
+\definecolor{enacblue}{HTML}{08A9DD}
+\definecolor{annred}{HTML}{A00000}
+\definecolor{softgray}{HTML}{E7E7E7}
+\definecolor{textdark}{HTML}{1C2B35}
+
+\newcommand{\ann}[1]{\textcolor{annred}{\itshape #1}}
+\tikzset{
+  annarrow/.style={annred,-{Stealth[length=3mm,width=2mm]},line width=0.7pt},
+  umlbox/.style={draw=black,line width=0.85pt,fill=white},
+  relline/.style={draw=black,line width=0.75pt},
+  faint/.style={draw=softgray,line width=0.7pt,opacity=0.55},
+  dot/.style={circle,fill=softgray,inner sep=1.7pt,opacity=0.75}
+}
+
+\begin{document}
+\noindent
+\begin{tikzpicture}[x=1cm,y=1cm]
+\path[use as bounding box] (0,0) rectangle (20.48,13.79);
+\fill[white] (0,0) rectangle (20.48,13.79);
+
+% Pale network background motifs.
+\begin{scope}
+  \foreach \xa/\ya/\xb/\yb in {
+    15.90/13.45/17.25/13.18,17.25/13.18/18.50/12.72,
+    18.50/12.72/19.95/12.95,16.35/12.78/17.55/12.35,
+    17.55/12.35/18.65/12.72,18.65/12.72/19.25/11.55,
+    17.55/12.35/17.85/10.90,17.85/10.90/18.85/10.75,
+    18.85/10.75/19.25/11.55,19.25/11.55/20.05/10.35,
+    18.85/10.75/18.55/9.72,18.55/9.72/19.35/9.40,
+    19.35/9.40/20.05/10.35,16.35/12.78/15.90/13.45,
+    15.90/13.45/17.55/12.35,17.25/13.18/17.55/12.35,
+    18.50/12.72/18.85/10.75,19.95/12.95/20.05/10.35}
+    \draw[faint] (\xa,\ya) -- (\xb,\yb);
+  \foreach \x/\y in {15.90/13.45,16.35/12.78,17.25/13.18,17.55/12.35,
+    18.50/12.72,18.65/12.72,19.95/12.95,19.25/11.55,
+    17.85/10.90,18.85/10.75,20.05/10.35,18.55/9.72,19.35/9.40}
+    \node[dot] at (\x,\y) {};
+\end{scope}
+\begin{scope}
+  \foreach \xa/\ya/\xb/\yb in {
+    0.25/2.55/1.05/1.05,1.05/1.05/2.20/2.15,
+    2.20/2.15/3.15/0.70,3.15/0.70/4.55/1.15,
+    4.55/1.15/6.55/0.60,0.25/2.55/1.85/4.85,
+    1.85/4.85/3.15/3.55,3.15/3.55/5.05/2.55,
+    5.05/2.55/6.55/0.60,1.05/1.05/3.15/0.70,
+    2.20/2.15/5.05/2.55,1.85/4.85/2.20/2.15,
+    3.15/3.55/3.15/0.70,4.55/1.15/5.05/2.55}
+    \draw[faint] (\xa,\ya) -- (\xb,\yb);
+  \foreach \x/\y in {0.25/2.55,1.05/1.05,2.20/2.15,3.15/0.70,
+    4.55/1.15,6.55/0.60,1.85/4.85,3.15/3.55,5.05/2.55}
+    \node[dot] at (\x,\y) {};
+\end{scope}
+
+% Header and footer branding approximations.
+\fill[enacblue] (0,13.79) -- (2.35,13.79) -- (2.83,12.42) -- (0,12.42) -- cycle;
+\node[white,font=\bfseries\fontsize{24}{24}\selectfont] at (1.15,13.02) {ENAC};
+\foreach \i in {0,...,7}
+  \draw[white,line width=1.1pt] (0.55,13.58-0.08*\i) .. controls (0.95,13.70-0.07*\i) and (1.45,13.65-0.10*\i) .. (1.92,13.36-0.07*\i);
+\foreach \i in {0,...,5}
+  \draw[white,line width=1.0pt] (0.55,13.58-0.08*\i) -- (0.35,12.96-0.08*\i);
+\node[gray!65,font=\fontsize{11}{11}\selectfont] at (17.60,13.58) {La reference aeronautique};
+\fill[enacblue] (17.95,0) -- (20.48,0) -- (20.48,0.53) -- (17.72,0.53) -- cycle;
+\node[white,font=\bfseries\fontsize{8}{8}\selectfont] at (19.38,0.20) {www.enac.fr};
+
+% Title.
+\draw[black,line width=3.8pt,line cap=round,dash pattern=on 0.2pt off 7pt] (5.85,12.45) -- (8.78,12.45);
+\node[black,font=\fontsize{42}{42}\selectfont] at (11.35,12.50) {diagram};
+
+% Order class.
+\draw[umlbox] (3.10,6.28) rectangle (6.63,10.78);
+\draw[relline] (3.10,10.10) -- (6.63,10.10);
+\draw[relline] (3.10,7.55) -- (6.63,7.55);
+\node[textdark,font=\fontsize{16}{16}\selectfont] at (4.865,10.42) {Order};
+\node[anchor=north west,textdark,font=\fontsize{11}{12.5}\selectfont,align=left] at (3.20,9.77)
+  {- date : string\\[-1mm]- prepaid : boolean\\[-1mm]- number : string\\[-1mm]- price : float};
+\node[anchor=north west,textdark,font=\fontsize{12}{13.5}\selectfont,align=left] at (3.20,7.25)
+  {+ send()\\[-1mm]+ end()};
+
+% Customer class.
+\draw[umlbox] (10.85,7.42) rectangle (15.60,10.70);
+\draw[relline] (10.85,9.96) -- (15.60,9.96);
+\draw[relline] (10.85,8.58) -- (15.60,8.58);
+\node[textdark,font=\fontsize{16}{16}\selectfont] at (13.225,10.28) {Customer};
+\node[anchor=north west,textdark,font=\fontsize{12}{13.5}\selectfont,align=left] at (11.15,9.75)
+  {- name: string\\[-1mm]- address: string};
+\node[anchor=north west,textdark,font=\fontsize{12}{13.5}\selectfont,align=left] at (11.15,8.25)
+  {+ credit\_amount() : int};
+
+% Association between Order and Customer.
+\draw[relline] (6.63,9.15) -- (10.85,9.15);
+\node[textdark,font=\fontsize{16}{16}\selectfont] at (6.93,9.55) {*};
+\node[textdark,font=\fontsize{16}{16}\selectfont] at (10.42,9.56) {1};
+
+% Order line class.
+\draw[umlbox] (2.95,0.90) rectangle (7.80,3.48);
+\draw[relline] (2.95,2.86) -- (7.80,2.86);
+\draw[relline] (2.95,1.56) -- (7.80,1.56);
+\node[textdark,font=\fontsize{15}{15}\selectfont] at (5.375,3.17) {Order line};
+\node[anchor=north west,textdark,font=\fontsize{11}{12.5}\selectfont,align=left] at (3.15,2.55)
+  {- quantity: int\\[-1mm]- price: int};
+\node[anchor=north west,textdark,font=\fontsize{10}{11.5}\selectfont,align=left] at (3.15,1.32)
+  {+ is\_satisfied() : boolean};
+
+% Association from Order to Order line.
+\draw[relline] (4.865,6.28) -- (4.865,3.48);
+\node[textdark,font=\fontsize{15}{15}\selectfont] at (5.25,5.74) {1};
+\node[textdark,font=\fontsize{15}{15}\selectfont] at (4.45,3.84) {*};
+\node[textdark,font=\fontsize{12}{12}\selectfont] at (5.55,3.84) {Articles};
+
+% Product class and association.
+\draw[umlbox] (9.58,0.70) rectangle (11.84,2.05);
+\draw[relline] (9.58,1.36) -- (11.84,1.36);
+\node[textdark,font=\fontsize{14}{14}\selectfont] at (10.71,1.70) {Product};
+\draw[relline] (7.80,1.72) -- (9.58,1.72);
+\node[textdark,font=\fontsize{15}{15}\selectfont] at (8.05,2.05) {*};
+\node[textdark,font=\fontsize{15}{15}\selectfont] at (9.25,2.10) {1};
+
+% Generalisation tree.
+\draw[relline] (12.92,7.42) -- (12.92,7.08);
+\draw[umlbox,fill=white] (12.60,6.93) -- (13.24,6.93) -- (12.92,7.55) -- cycle;
+\draw[relline] (12.92,6.93) -- (12.92,6.58);
+\draw[relline] (11.18,6.58) -- (15.82,6.58);
+\draw[relline] (11.18,6.58) -- (11.18,5.90);
+\draw[relline] (15.82,6.58) -- (15.82,5.42);
+
+% CompanyCustomer class.
+\draw[umlbox] (8.40,2.92) rectangle (13.35,5.90);
+\draw[relline] (8.40,5.16) -- (13.35,5.16);
+\draw[relline] (8.40,4.35) -- (13.35,4.35);
+\node[textdark,font=\fontsize{14}{14}\selectfont] at (10.875,5.50) {CompanyCustomer};
+\node[anchor=north west,textdark,font=\fontsize{11}{12.5}\selectfont,align=left] at (8.75,4.96)
+  {- contact\_name: string};
+\node[anchor=north west,textdark,font=\fontsize{11}{12.5}\selectfont,align=left] at (8.75,4.12)
+  {+ credit\_amount() : int\\[-1mm]+ credit\_limit() : int\\[-1mm]+ monthly\_invoice(int)};
+
+% IndividualCustomer class.
+\draw[umlbox] (14.10,4.50) rectangle (18.08,5.75);
+\draw[relline] (14.10,5.10) -- (18.08,5.10);
+\node[textdark,font=\fontsize{13}{13}\selectfont] at (16.09,5.40) {IndividualCustomer};
+\node[anchor=north west,textdark,font=\fontsize{10}{11.5}\selectfont,align=left] at (14.55,4.98)
+  {- card\_no: int};
+
+% Note and constraint.
+\draw[relline] (16.09,4.50) -- (16.09,3.63);
+\draw[umlbox] (13.82,2.48) -- (18.95,2.48) -- (18.95,3.63) -- (18.58,4.02) -- (13.82,4.02) -- cycle;
+\draw[relline] (18.58,4.02) -- (18.58,3.63) -- (18.95,3.63);
+\node[anchor=west,textdark,font=\fontsize{13}{13}\selectfont] at (14.10,3.12)
+  {\{ credit\_amount() = 0 \}};
+
+% Red explanatory annotations.
+\node[anchor=west,font=\fontsize{14}{14}\selectfont] at (0.38,10.04) {\ann{Attribute}};
+\draw[annarrow] (2.05,10.08) -- (3.36,9.40);
+
+\node[anchor=west,font=\fontsize{14}{14}\selectfont] at (0.42,9.08) {\ann{Visibility}};
+\draw[annarrow] (2.02,9.03) -- (3.10,7.98);
+
+\node[anchor=west,font=\fontsize{14}{14}\selectfont] at (0.38,7.30) {\ann{Operation}};
+\draw[annarrow] (2.38,7.26) -- (3.12,7.10);
+
+\node[anchor=west,font=\fontsize{13}{13}\selectfont] at (1.66,5.72) {\ann{Class}};
+\draw[annarrow] (2.70,5.72) -- (3.10,6.28);
+
+\node[anchor=west,font=\fontsize{13}{13}\selectfont] at (0.92,4.84) {\ann{Association role}};
+\draw[annarrow] (4.06,4.88) -- (5.15,3.82);
+
+\node[anchor=west,font=\fontsize{15}{15}\selectfont] at (7.38,10.65) {\ann{Association}};
+\draw[annarrow] (8.75,10.55) -- (8.75,9.15);
+
+\node[anchor=west,font=\fontsize{15}{15}\selectfont] at (7.42,8.45) {\ann{Cardinality}};
+\draw[annarrow] (7.42,8.80) -- (6.93,9.52);
+\draw[annarrow] (9.60,8.78) -- (10.28,9.52);
+
+\node[anchor=west,font=\fontsize{15}{15}\selectfont] at (14.80,6.98) {\ann{Generalisation}};
+\draw[annarrow] (14.68,6.95) -- (13.10,7.23);
+
+\node[anchor=west,font=\fontsize{14}{14}\selectfont] at (12.85,1.55) {\ann{Constraint}};
+\draw[annarrow] (14.24,1.90) -- (14.55,3.12);
+
+\node[anchor=west,font=\fontsize{14}{14}\selectfont] at (16.35,1.45) {\ann{Note}};
+\draw[annarrow] (16.50,1.82) -- (16.12,2.48);
+
+\end{tikzpicture}
+\end{document}

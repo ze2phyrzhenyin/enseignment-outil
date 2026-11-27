@@ -1,0 +1,137 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,landscape,margin=12mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+\renewcommand{\familydefault}{\sfdefault}
+\pagestyle{empty}
+
+\definecolor{umlborder}{HTML}{000000}
+\definecolor{umltext}{HTML}{000000}
+\definecolor{umlhead}{HTML}{FFFFFF}
+\definecolor{umlfill}{HTML}{FFFFFF}
+\definecolor{note}{HTML}{FFFFFF}
+\definecolor{linegray}{HTML}{000000}
+
+\tikzset{
+  umlbox/.style={draw=umlborder,line width=0.75pt,fill=umlfill},
+  umlheader/.style={fill=umlhead,draw=none},
+  umlline/.style={draw=umlborder,line width=0.75pt},
+  relation/.style={draw=linegray,line width=0.8pt},
+  notebox/.style={draw=umlborder,line width=0.75pt,fill=note},
+  class title/.style={font=\fontsize{15}{17}\selectfont,text=umltext},
+  class body/.style={font=\fontsize{10.8}{13.2}\selectfont,text=umltext,align=left},
+  multi/.style={font=\fontsize{13}{13}\selectfont,text=umltext},
+}
+
+\begin{document}
+\noindent
+\vspace*{\fill}
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\path[use as bounding box] (0,0) rectangle (25.8,13.4);
+
+% Order
+\draw[umlbox] (0.9,8.0) rectangle (6.7,13.0);
+\fill[umlheader] (0.9,12.22) rectangle (6.7,13.0);
+\draw[umlline] (0.9,12.22) -- (6.7,12.22);
+\draw[umlline] (0.9,9.45) -- (6.7,9.45);
+\node[class title] at (3.8,12.61) {Order};
+\node[class body,anchor=north west] at (1.25,11.85)
+  {- date : string\\
+   - prepaid : boolean\\
+   - number : string\\
+   - price : float};
+\node[class body,anchor=north west] at (1.25,9.08)
+  {+ send()\\
+   + end()};
+
+% Customer
+\draw[umlbox] (14.0,8.7) rectangle (20.4,12.9);
+\fill[umlheader] (14.0,12.12) rectangle (20.4,12.9);
+\draw[umlline] (14.0,12.12) -- (20.4,12.12);
+\draw[umlline] (14.0,10.35) -- (20.4,10.35);
+\node[class title] at (17.2,12.51) {Customer};
+\node[class body,anchor=north west] at (14.38,11.73)
+  {- name: string\\
+   - address: string};
+\node[class body,anchor=north west] at (14.38,9.95)
+  {+ credit\_amount() : int};
+
+% Main association: Order - Customer
+\draw[relation] (6.7,10.55) -- (14.0,10.55);
+\node[multi,anchor=south west] at (6.90,10.62) {*};
+\node[multi,anchor=south east] at (13.78,10.62) {1};
+
+% Order line
+\draw[umlbox] (0.9,1.0) rectangle (7.4,4.85);
+\fill[umlheader] (0.9,4.08) rectangle (7.4,4.85);
+\draw[umlline] (0.9,4.08) -- (7.4,4.08);
+\draw[umlline] (0.9,2.20) -- (7.4,2.20);
+\node[class title] at (4.15,4.46) {Order line};
+\node[class body,anchor=north west] at (1.25,3.72)
+  {- quantity: int\\
+   - price: int};
+\node[class body,anchor=north west] at (1.25,1.83)
+  {+ is\_satisfied() : boolean};
+
+% Association: Order - Order line
+\draw[relation] (3.8,8.0) -- (3.8,4.85);
+\node[multi,anchor=west] at (4.05,7.30) {1};
+\node[multi,anchor=east] at (3.55,5.15) {*};
+\node[class body,anchor=west] at (4.05,5.18) {Articles};
+
+% Product
+\draw[umlbox] (12.15,0.35) rectangle (16.45,2.35);
+\fill[umlheader] (12.15,1.67) rectangle (16.45,2.35);
+\draw[umlline] (12.15,1.67) -- (16.45,1.67);
+\node[class title] at (14.30,2.01) {Product};
+
+% Association: Order line - Product
+\draw[relation] (7.4,1.45) -- (12.15,1.45);
+\node[multi,anchor=south west] at (7.62,1.52) {*};
+\node[multi,anchor=south east] at (11.92,1.52) {1};
+
+% Generalisation from Customer to subclasses
+\draw[relation] (17.2,8.7) -- (17.2,8.18);
+\draw[umlbox,fill=white] (16.78,8.18) -- (17.62,8.18) -- (17.2,8.98) -- cycle;
+\draw[relation] (17.2,8.18) -- (17.2,7.45);
+\draw[relation] (11.7,7.45) -- (22.6,7.45);
+\draw[relation] (11.7,7.45) -- (11.7,6.55);
+\draw[relation] (22.6,7.45) -- (22.6,6.55);
+
+% CompanyCustomer
+\draw[umlbox] (8.2,2.70) rectangle (15.2,6.55);
+\fill[umlheader] (8.2,5.78) rectangle (15.2,6.55);
+\draw[umlline] (8.2,5.78) -- (15.2,5.78);
+\draw[umlline] (8.2,4.62) -- (15.2,4.62);
+\node[class title] at (11.7,6.16) {CompanyCustomer};
+\node[class body,anchor=north west] at (8.55,5.43)
+  {- contact\_name: string};
+\node[class body,anchor=north west] at (8.55,4.26)
+  {+ credit\_amount() : int\\
+   + credit\_limit() : int\\
+   + monthly\_invoice(int)};
+
+% IndividualCustomer
+\draw[umlbox] (19.2,4.55) rectangle (25.2,6.55);
+\fill[umlheader] (19.2,5.78) rectangle (25.2,6.55);
+\draw[umlline] (19.2,5.78) -- (25.2,5.78);
+\node[class title] at (22.2,6.16) {IndividualCustomer};
+\node[class body,anchor=north west] at (19.55,5.43)
+  {- card\_no: int};
+
+% Constraint note
+\draw[relation] (22.2,4.55) -- (22.2,3.78);
+\draw[notebox] (18.4,1.45) -- (25.25,1.45) -- (25.25,3.78) --
+  (24.72,4.32) -- (18.4,4.32) -- cycle;
+\draw[umlline] (24.72,4.32) -- (24.72,3.78) -- (25.25,3.78);
+\node[class body,font=\fontsize{12.5}{14.5}\selectfont,anchor=west] at (18.92,2.88)
+  {\{ credit\_amount() = 0 \}};
+
+\end{tikzpicture}
+\end{center}
+\vspace*{\fill}
+\end{document}

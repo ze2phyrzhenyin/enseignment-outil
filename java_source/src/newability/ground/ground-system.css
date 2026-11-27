@@ -1,0 +1,166 @@
+.app-root {
+    -fx-background-color: #0B111A;
+}
+
+.transport-box {
+    -fx-background-color: linear-gradient(to bottom, #0D1724, #09131D);
+    -fx-background-radius: 14;
+    -fx-border-color: rgba(120, 170, 220, 0.16);
+    -fx-border-radius: 14;
+    -fx-padding: 10;
+}
+
+.transport-label {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #C8D4E3;
+}
+
+.combo-box {
+    -fx-background-color: linear-gradient(to bottom, #1E88FF, #1565C0);
+    -fx-border-color: rgba(255, 255, 255, 0.18);
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.combo-box .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+}
+
+.combo-box .arrow-button {
+    -fx-background-color: transparent;
+}
+
+.combo-box .arrow {
+    -fx-background-color: white;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: #081521;
+    -fx-border-color: rgba(46, 168, 255, 0.42);
+}
+
+.combo-box-popup .list-cell {
+    -fx-background-color: #081521;
+    -fx-text-fill: white;
+}
+
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: #1565C0;
+}
+
+.guidance-field-label {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #E6EAF0;
+}
+
+.nd-container {
+    -fx-background-color: #07111B;
+    -fx-background-radius: 16;
+    -fx-border-color: rgba(120, 170, 220, 0.16);
+    -fx-border-radius: 16;
+}
+
+.radar-view {
+    -fx-background-color: radial-gradient(center 50% 50%, radius 100%, #07192B, #040A11);
+}
+
+.flight-parameters-panel {
+    -fx-background-color: linear-gradient(to bottom, #09131D, #060D15);
+    -fx-background-radius: 16;
+    -fx-border-color: rgba(120, 170, 220, 0.16);
+    -fx-border-radius: 16;
+}
+
+.flight-parameters-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.parameter-section-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2EA8FF;
+}
+
+.parameter-section-header {
+    -fx-alignment: center-left;
+}
+
+.parameter-scroller {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
+
+.parameter-scroller > .viewport {
+    -fx-background-color: transparent;
+}
+
+.parameter-label {
+    -fx-font-size: 16px;
+    -fx-text-fill: #D6DDE5;
+}
+
+.parameter-data {
+    -fx-font-size: 16px;
+    -fx-text-fill: white;
+}
+
+.guidance-order {
+    -fx-background-color: linear-gradient(to bottom, #02111D, #041D35);
+    -fx-border-color: rgba(46, 168, 255, 0.42);
+    -fx-border-width: 1.5;
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+}
+
+.guidance-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2EA8FF;
+}
+
+.guidance-constraint {
+    -fx-font-size: 14px;
+    -fx-text-fill: #B8C2CC;
+}
+
+.guidance-title-row {
+    -fx-alignment: center-left;
+}
+
+.guidance-input {
+    -fx-background-color: #081521;
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #7A8794;
+    -fx-border-color: rgba(255, 255, 255, 0.15);
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-font-size: 15px;
+}
+
+.send-button,
+.wucam-command-button {
+    -fx-background-color: linear-gradient(to bottom, #1E88FF, #1565C0);
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+}
+
+.wucam-command-button {
+    -fx-min-height: 34;
+}
+
+.heading-slider-hit-area {
+    -fx-background-color: transparent;
+}
+
+.beacon-label {
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+}

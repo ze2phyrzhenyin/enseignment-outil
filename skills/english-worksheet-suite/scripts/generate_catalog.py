@@ -131,12 +131,12 @@ def build_catalog(base_dir: Path, data_dir: Path) -> str:
 
 
 def main() -> int:
-    if len(sys.argv) != 2:
-        print("usage: generate_catalog.py <output.md>", file=sys.stderr)
+    if len(sys.argv) not in {2, 3}:
+        print("usage: generate_catalog.py <output.md> [data-dir]", file=sys.stderr)
         return 1
     output = Path(sys.argv[1])
     base_dir = output.parent
-    data_dir = base_dir / "worksheet-data"
+    data_dir = Path(sys.argv[2]) if len(sys.argv) == 3 else Path.cwd() / "worksheet-data"
     output.write_text(build_catalog(base_dir, data_dir), encoding="utf-8")
     return 0
 

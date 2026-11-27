@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.0",
+  "title": "英语基础语法测试卷（四下期末复习·第二套）",
+  "set_label": "第二套",
+  "rendering": {
+    "fontsize": "11pt",
+    "geometry": "margin=1.65cm",
+    "linestretch": 1.28,
+    "option_layout": "two_per_line"
+  },
+  "generation_rules": {
+    "mcq_option_order": "fixed_within_knowledge_point",
+    "notes": "Based on the available pages 1-5 and 9-10 from source-materials/english/dossier-sans-titre-3."
+  },
+  "knowledge_points": [
+    {
+      "title": "some 和 any 的用法",
+      "mcq": [
+        {
+          "number": 1,
+          "question": "I have ______ stickers in my bag.",
+          "options": [
+            "any",
+            "some",
+            "much",
+            "a"
+          ],
+          "answer_index": 1,
+          "answer_text": "some",
+          "answer_sentence": "I have some stickers in my bag."
+        },
+        {
+          "number": 2,
+          "question": "Do you have ______ crayons?",
+          "options": [
+            "some",
+            "any",
+            "a",
+            "an"
+          ],
+          "answer_index": 1,
+          "answer_text": "any",
+          "answer_sentence": "Do you have any crayons?"
+        },
+        {
+          "number": 3,
+          "question": "There isn't ______ rice in the bowl.",
+          "options": [
+            "some",
+            "any",
+            "many",
+            "a"
+          ],
+          "answer_index": 1,
+          "answer_text": "any",
+          "answer_sentence": "There isn't any rice in the bowl."
+        },
+        {
+          "number": 4,
+          "question": "Would you like ______ juice?",
+          "options": [
+            "any",
+            "some",
+            "many",
+            "an"
+          ],
+          "answer_index": 1,
+          "answer_text": "some",
+          "answer_sentence": "Would you like some juice?"
+        },
+        {
+          "number": 5,
+          "question": "There are ______ eggs, but there isn't ______ milk.",
+          "options": [
+            "some; any",
+            "any; some",
+            "some; some",
+            "any; any"
+          ],
+          "answer_index": 0,
+          "answer_text": "some; any",
+          "answer_sentence": "There are some eggs, but there isn't any milk."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 11,
+          "question": "I don't have (some / any) pens.",
+          "choices": [
+            "some",
+            "any"
+          ],
+          "answer_index": 1,
+          "answer_text": "any",
+          "answer_sentence": "I don't have any pens."
+        },
+        {
+          "number": 12,
+          "question": "Can I have (some / any) water?",
+          "choices": [
+            "some",
+            "any"
+          ],
+          "answer_index": 0,
+          "answer_text": "some",
+          "answer_sentence": "Can I have some water?"
+        },
+        {
+          "number": 13,
+          "question": "There are (some / any) fish in the river.",
+          "choices": [
+            "some",
+            "any"
+          ],
+          "answer_index": 0,
+          "answer_text": "some",
+          "answer_sentence": "There are some fish in the river."
+        },
+        {
+          "number": 14,
+          "question": "Are there (some / any) mangoes in the box?",
+          "choices": [
+            "some",
+            "any"
+          ],
+          "answer_index": 1,
+          "answer_text": "any",
+          "answer_sentence": "Are there any mangoes in the box?"
+        },
+        {
+          "number": 15,
+          "question": "She needs (some / any) paper for her card.",
+          "choices": [
+            "some",
+            "any"
+          ],
+          "answer_index": 0,
+          "answer_text": "some",
+          "answer_sentence": "She needs some paper for her card."
+        }
+      ],
+      "point_number": 1
+    },
+    {
+      "title": "现在分词的构成",
+      "mcq": [
+        {
+          "number": 6,
+          "question": "What is the -ing form of \"play\"?",
+          "options": [
+            "plaing",
+            "playing",
+            "played",
+            "plays"
+          ],
+          "answer_index": 1,
+          "answer_text": "playing",
+          "answer_sentence": "The -ing form of play is playing."
+        },
+        {
+          "number": 7,
+          "question": "What is the -ing form of \"make\"?",
+          "options": [
+            "makeing",
+            "making",
+            "makes",
+            "makking"
+          ],
+          "answer_index": 1,
+          "answer_text": "making",
+          "answer_sentence": "The -ing form of make is making."
+        },
+        {
+          "number": 8,
+          "question": "What is the -ing form of \"run\"?",
+          "options": [
+            "runing",
+            "running",
+            "runs",
+            "runned"
+          ],
+          "answer_index": 1,
+          "answer_text": "running",
+          "answer_sentence": "The -ing form of run is running."
+        },
+        {
+          "number": 9,
+          "question": "What is the -ing form of \"swim\"?",
+          "options": [
+            "swiming",
+            "swimming",
+            "swims",
+            "swimmed"
+          ],
+          "answer_index": 1,
+          "answer_text": "swimming",
+          "answer_sentence": "The -ing form of swim is swimming."
+        },
+        {
+          "number": 10,
+          "question": "What is the -ing form of \"watch\"?",
+          "options": [
+            "watching",
+            "watchhing",
+            "watched",
+            "watches"
+          ],
+          "answer_index": 0,
+          "answer_text": "watching",
+          "answer_sentence": "The -ing form of watch is watching."
+        }
+      ],
+      "either_or": [
+        {
+          "number": 16,
+          "question": "The -ing form of take is (taking / takeing).",
+          "choices": [
+            "taking",
+            "takeing"
+          ],
+          "answer_index": 0,
+          "answer_text": "taking",
+          "answer_sentence": "The -ing form of take is taking."
+        },
+        {
+          "number": 17,
+          "question": "The -ing form of cook is (cooking / cookking).",
+          "choices": [
+            "cooking",
+            "cookking"
+          ],
+          "answer_index": 0,
+          "answer_text": "cooking",
+          "answer_sentence": "The -ing form of cook is cooking."
+        },
+        {
+          "number": 18,
+          "question": "The -ing form of have is (having / haveing).",
+          "choices": [
+            "having",
+            "haveing"
+          ],
+          "answer_index": 0,
+          "answer_text": "having",
+          "answer_sentence": "The -ing form of have is having."
+        },
+        {
+          "number": 19,
+          "question": "The -ing form of cut is (cutting / cuting).",
+          "choices": [
+            "cutting",
+            "cuting"
+          ],
+          "answer_index": 0,
+          "answer_text": "cutting",
+          "answer_sentence": "The -ing form of cut is cutting."
+        },
+        {
+          "number": 20,
+          "question": "The -ing form of wash is (washing / washhing).",
+          "choices": [
+            "washing",
+            "washhing"
+          ],
+          "answer_index": 0,
+          "answer_text": "washing",
+          "answer_sentence": "The -ing form of wash is washing."
+        }
+      ],
+      "point_number": 2
+    }
+  ]
+}
